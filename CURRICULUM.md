@@ -1,0 +1,55 @@
+# 전체 커리큘럼 | Curriculum
+
+- 시험: Claude Certified Architect – Foundations
+- 목표 시험일: **2026년 12월 18일**
+- 학습 형태: 상세 이론 → 영어 예상문제 → 오답 분석 → 최종 키워드
+- 각 영역의 출제 범위와 세부 조건은 **시험 시점의 Anthropic 공식 Exam Guide**를 최우선으로 확인합니다.
+
+## 이론 강의 (6강)
+
+| 번호 | 목표 날짜 | 주제 (KR / EN) | 핵심 항목 | 상태 |
+|---|---|---|---|---|
+| 01 | 12/02 | 에이전트 아키텍처 I / Agent Architecture I | Agent, Workflow, Agentic Loop, Prompt Chaining, Routing, Stopping Conditions | 대기 |
+| 02 | 12/03 | 멀티 에이전트 / Multi-Agent Architecture | Coordinator, Subagent, Orchestration, Parallelization, Task Delegation | 대기 |
+| 03 | 12/04 | MCP 및 도구 설계 / MCP & Tool Design | MCP, Tool Use, Tool Description, Validation, Error Handling | 대기 |
+| 04 | 12/05 | Claude Code | CLAUDE.md, Skills, Hooks, Subagents, Development Workflow | 대기 |
+| 05 | 12/06 | 프롬프트·구조화 출력 / Prompt & Structured Output | System Prompt, Few-shot, JSON Schema, Output Validation | 대기 |
+| 06 | 12/07 | 컨텍스트·신뢰성 / Context & Reliability | Context Window, Compaction, Retry, Recovery, Evaluation | 대기 |
+
+### 각 강의 기본 시간 구성 (약 150분)
+
+1. 학습 목표와 공식 출제 항목 — 10분
+2. 핵심 개념 상세 강의 — 40분
+3. 공식 문서 확인 및 근거 — 30분
+4. 새로운 가상 실무 사례와 설계·코드 — 30분
+5. 영어 예상문제 10~15문항 — 30분
+6. 오답 해설, 필수 키워드, 마무리 — 10분
+
+**시간은 권장값이며, 이해도에 따라 조정합니다.**
+
+## 예상문제·모의시험 (12/08 ~ 12/15)
+
+| 날짜 | 학습 내용 | 목표 |
+|---|---|---|
+| 12/08 | 진단 모의시험 60문항 + 오답 분석 | 취약 영역 파악 |
+| 12/09 | 2차 모의시험 60문항 | 65% 이상 목표 |
+| 12/10 | 3차 모의시험 60문항 | 70% 이상 목표 |
+| 12/11 | 4차 모의시험 60문항 | 75% 이상 목표 |
+| 12/12 | 오답 집중 학습 | 틀린 개념 설명 가능 |
+| 12/13 | 5차 실전 모의시험 60문항 | 80% 이상 목표 |
+| 12/14 | 취약 영역 집중 50문항 | 영역별 균형 개선 |
+| 12/15 | 6차 실전 모의시험 60문항 | 80~85% 목표 |
+
+## 최종 복습 (12/16 ~ 12/17)
+
+- 12/16: 핵심 개념 비교표, 전 영역 키워드, 반복 오답 복습
+- 12/17: 최종 요약, 시험 환경 점검, 가벼운 복습
+- 12/18: 시험 예정
+
+## 사용 자료
+
+- Anthropic 공식 Exam Guide (시험일 기준 최신 버전)
+- Anthropic 공식 API, MCP, Claude Code 문서
+- 공식 샘플 문제 및 검증 가능한 비공식 예상문제
+
+> 모의시험 정답률 80~85%는 **학습 목표**이지 공식 점수 환산 공식은 아닙니다.
