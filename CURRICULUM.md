@@ -11,7 +11,7 @@
 
 | 번호 | 목표 날짜 | 주제 (KR / EN) | 핵심 항목 | 상태 |
 |---|---|---|---|---|
-| 01 | 12/03 (목) | 에이전트 아키텍처 I / Agent Architecture I | Agent, Workflow, Agentic Loop, Prompt Chaining, Routing, Stopping Conditions | 대기 |
+| 01 | 12/03 (목) | 에이전트 아키텍처 I / Agent Architecture I | Agent, Workflow, Agentic Loop, Prompt Chaining, Routing, Stopping Conditions | 완료 (지속 복습) |
 | 02 | 12/04 (금) | 멀티 에이전트 / Multi-Agent Architecture | Coordinator, Subagent, Orchestration, Parallelization, Task Delegation | 대기 |
 | 03 | 12/05 (토) | MCP 및 도구 설계 / MCP & Tool Design | MCP, Tool Use, Tool Description, Validation, Error Handling | 대기 |
 | 04 | 12/06 (일) | Claude Code | CLAUDE.md, Skills, Hooks, Subagents, Development Workflow | 대기 |
