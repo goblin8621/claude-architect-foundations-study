@@ -4,7 +4,7 @@
 > 운영 방식: **강의 관리 세션**과 **강의 전용 세션**을 분리  
 > 문서 규칙: Markdown (`.md`)을 단일 원본(Single Source of Truth)으로 사용
 
-이 저장소는 **Claude Certified Architect – Foundations** 자격증 시험 대비를 위한 학습 자료 저장소입니다. 실제 강의를 시작하기 전 초기화된 구조입니다.
+이 저장소는 **Claude Certified Architect – Foundations** 자격증 시험 대비를 위한 학습 자료 저장소입니다. 회차별 강의 및 평가 기록을 관리합니다.
 
 ## 바로가기
 
@@ -36,4 +36,12 @@
 - 강의 종료 시 학습자가 **"오늘 강의 끝, 저장해줘"**라고 요청하면 `lessons/`에 전체 강의 내용을 기록하고, `PROGRESS.md`를 업데이트합니다.
 - 다른 세션으로 이동할 때는 최신 `CURRICULUM.md`, `STUDY_RULES.md`, `PROGRESS.md`를 읽고 이어갑니다.
 
-> 현재 상태: **강의 시작 전**. 각 강의 파일은 강의 완료 시 생성합니다.
+> 현재 상태: **01강 완료 (1/6), 02강 시작 대기**. 학습일 2026-12-03, 종료 2026-12-04 (KST).
+
+## 완료 강의
+
+| 강의 | 이론 및 보충 설명 | 문제 및 해설 | 평가 |
+|---|---|---|---|
+| 01 Agent Architecture I | [강의 기록](lessons/01-agent-architecture-i.md) | [51개 응시 문항 + 미응시 2문항](questions/01-agent-architecture-practice.md) | 영어 최초 7/15, 영어 재시험 각 4/8, 한영 종합 18/20 (90%) |
+
+지속 복습: Conversation History, Stopping Conditions. 영어 전용 실전 성적은 추가 검증 필요.
