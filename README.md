@@ -36,12 +36,13 @@
 - 강의 종료 시 학습자가 **"오늘 강의 끝, 저장해줘"**라고 요청하면 `lessons/`에 전체 강의 내용을 기록하고, `PROGRESS.md`를 업데이트합니다.
 - 다른 세션으로 이동할 때는 최신 `CURRICULUM.md`, `STUDY_RULES.md`, `PROGRESS.md`를 읽고 이어갑니다.
 
-> 현재 상태: **01강 완료 (1/6), 02강 시작 대기**. 학습일 2026-12-03, 종료 2026-12-04 (KST).
+> 현재 상태: **02강 완료 (2/6), 03강 시작 대기**. 최종 갱신 2026-12-04 (KST).
 
 ## 완료 강의
 
 | 강의 | 이론 및 보충 설명 | 문제 및 해설 | 평가 |
 |---|---|---|---|
 | 01 Agent Architecture I | [강의 기록](lessons/01-agent-architecture-i.md) | [51개 응시 문항 + 미응시 2문항](questions/01-agent-architecture-practice.md) | 영어 최초 7/15, 영어 재시험 각 4/8, 한영 종합 18/20 (90%) |
+| 02 Multi-Agent Architecture | [강의 기록](lessons/02-multi-agent-architecture.md) | [15개 응시 문항 + 미응시 6문항](questions/02-multi-agent-architecture-practice.md) | 한영 최초 12/15 (80%) |
 
-지속 복습: Conversation History, Stopping Conditions. 영어 전용 실전 성적은 추가 검증 필요.
+지속 복습: Conversation History, Stopping Conditions, Context Passing, Task Tool, Deterministic Control 및 Human Approval. 영어 전용 실전 성적은 추가 검증 필요.
