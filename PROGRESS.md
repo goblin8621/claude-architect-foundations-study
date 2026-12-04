@@ -1,6 +1,6 @@
 # 학습 진행 현황 | Progress Tracker
 
-> 기준일: 2026-12-04 (KST) / 01강 완료 (학습일 12/03) / 02강 시작 대기
+> 기준일: 2026-12-04 (KST) / 01~02강 완료 / 03강 시작 대기
 >
 > 일정 변경: 12/02 → **12/03** 학습 시작. 이론 12/03~12/08, 모의시험 12/09~12/15, 복습 12/16~12/17, 시험 12/18.
 
@@ -9,7 +9,7 @@
 | 강의 | 예정일 | 주제 | 상태 | 완료일 | 강의 링크 | 영어 예상문제 결과 |
 |---|---|---|---|---|---|---|
 | 01 | 12/03 | Agent Architecture I | 완료 (지속 복습) | 12/04 | [강의](lessons/01-agent-architecture-i.md) | 영어 최초 7/15; 한영 종합 18/20 |
-| 02 | 12/04 | Multi-Agent Architecture | 대기 | — | — | — |
+| 02 | 12/04 | Multi-Agent Architecture | 완료 (지속 복습) | 12/04 | [강의](lessons/02-multi-agent-architecture.md) | 한영 최초 12/15 (80%) |
 | 03 | 12/05 | MCP & Tool Design | 대기 | — | — | — |
 | 04 | 12/06 | Claude Code | 대기 | — | — | — |
 | 05 | 12/07 | Prompt & Structured Output | 대기 | — | — | — |
@@ -48,3 +48,18 @@
 | 마지막 확인 | 한영 병기 | 미응시 2문항 | — |
 
 영어 합산 15/31 (48.4%), 전체 응시 33/51 (64.7%). 한영 병기 학습 목표 달성, 영어 전용 목표 미달. [전체 문제·답안·해설](questions/01-agent-architecture-practice.md). 60문항 정규 모의시험과 별도 기록.
+
+## 02강 지속 복습 및 평가
+
+- 최우선: Deterministic Control / Human Approval / Approval Scope: Q15 오답 재발. 실제 영속 상태 및 실행 전 승인 파라미터 검증. 복구와 승인 요구 각각 충족.
+- Context Isolation / Explicit Context Passing / Provenance: Q05 오답. 부모 문맥 자동 상속 가정 금지, 선행 결과·근거·불확실성 전달. 01강 Conversation History와 연계.
+- Task Tool / Agent SDK: Q07 신규 오답. 시험 가이드 Task는 서브에이전트 호출; Read는 파일 읽기. SDK 버전별 Agent 명칭 확인.
+- 복수 선택형: 요구사항별 선택지 매핑과 독립 검증. 1/3 정답; 단일 선택형 11/12.
+- 개선 유지: Parallelization 및 Multiple Tool Calls (Q09/10), Routing, Integration, Business Task Status. Stopping Conditions 관련 예산 내 복구 Q13 정답이나 정상 종료 자체는 미재검증.
+
+| 평가 | 언어 | 정답/문항 | 정답률 |
+|---|---|---:|---:|
+| 02강 최초 예상문제 | 한영 병기 | 12/15 | 80.0% |
+| 02강 오답 확인 재시험 | 한영 병기 | 미응시 6문항 | — |
+
+누적 45/66 (68.2%), 한영 병기 30/35 (85.7%), 영어 전용 15/31 (48.4%). 영어 독해 개선은 별도 검증 필요. [02강 문제·해설](questions/02-multi-agent-architecture-practice.md). 정규 모의시험과 별도. 02강 종료 요청에 따라 재시험 미응시로 마무리.
