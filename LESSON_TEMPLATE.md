@@ -31,9 +31,28 @@
 
 ## 7. 혼동하기 쉬운 개념 | Frequently Confused Concepts
 
-## 8. 영어 예상문제 | English Practice Questions
+## 8. 한영 병기 예상문제 | Bilingual Practice Questions
 
-각 문제의 **영어 질문·선택지**, 학습자 답, 정답, 한국어 해설, 오답 이유를 기록합니다.
+각 문제의 **영어 원문 질문 + 한국어 번역**, **모든 영어 선택지 + 각 선택지의 한국어 번역**, 학습자 답, 채점 결과, 정답, 한국어 해설, 각 선택지의 오답 이유와 핵심 영어 시험 표현을 기록합니다. 정답은 학습자 답안 제출 전 공개하지 않습니다.
+
+### 문항 서식 예시
+
+**Q1. [English question stem]**  
+**문제 번역:** [자연스럽고 정확한 한국어 번역]
+
+- **A.** [English choice]  
+  **번역:** [한국어 번역]
+- **B.** [English choice]  
+  **번역:** [한국어 번역]
+- **C.** [English choice]  
+  **번역:** [한국어 번역]
+- **D.** [English choice]  
+  **번역:** [한국어 번역]
+
+**학습자 답안:** [답안 제출 후 기록]  
+**정답 및 해설:** [답안 제출·채점 후 기록]
+
+> 'NOT', 'EXCEPT', 'Select TWO'와 같은 시험 조건과 기술 용어는 영어와 한국어에서 의미가 정확히 일치해야 합니다.
 
 ## 9. 강의 중 질문 및 추가 설명 | Q&A and Supplementary Explanations
 
