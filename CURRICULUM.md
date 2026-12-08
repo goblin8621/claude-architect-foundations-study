@@ -14,7 +14,7 @@
 | 01 | 12/03 (목) | 에이전트 아키텍처 I / Agent Architecture I | Agent, Workflow, Agentic Loop, Prompt Chaining, Routing, Stopping Conditions | 완료 (지속 복습) |
 | 02 | 12/04 (금) | 멀티 에이전트 / Multi-Agent Architecture | Coordinator, Subagent, Orchestration, Parallelization, Task Delegation | 완료 (지속 복습) |
 | 03 | 12/05 (토) | MCP 및 도구 설계 / MCP & Tool Design | MCP, Tool Use, Tool Description, Validation, Error Handling | 완료 (지속 복습) |
-| 04 | 12/06 (일) | Claude Code | CLAUDE.md, Skills, Hooks, Subagents, Development Workflow | 대기 |
+| 04 | 12/06 (일) | Claude Code | CLAUDE.md, Skills, Hooks, Subagents, Development Workflow | 완료 (지속 복습) |
 | 05 | 12/07 (월) | 프롬프트·구조화 출력 / Prompt & Structured Output | System Prompt, Few-shot, JSON Schema, Output Validation | 대기 |
 | 06 | 12/08 (화) | 컨텍스트·신뢰성 / Context & Reliability | Context Window, Compaction, Retry, Recovery, Evaluation | 대기 |
 
