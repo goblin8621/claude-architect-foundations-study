@@ -1,6 +1,6 @@
 # 학습 진행 현황 | Progress Tracker
 
-> 기준일: 2026-12-06 (KST) / 01~03강 완료 / 04강 시작 대기
+> 기준일: 2026-12-08 (KST) / 01~04강 완료 / 05강 시작 대기
 >
 > 일정 변경: 12/02 → **12/03** 학습 시작. 이론 12/03~12/08, 모의시험 12/09~12/15, 복습 12/16~12/17, 시험 12/18.
 
@@ -11,7 +11,7 @@
 | 01 | 12/03 | Agent Architecture I | 완료 (지속 복습) | 12/04 | [강의](lessons/01-agent-architecture-i.md) | 영어 최초 7/15; 한영 종합 18/20 |
 | 02 | 12/04 | Multi-Agent Architecture | 완료 (지속 복습) | 12/04 | [강의](lessons/02-multi-agent-architecture.md) | 한영 최초 12/15 (80%) |
 | 03 | 12/05 | MCP & Tool Design | 완료 (지속 복습) | 12/06 | [강의](lessons/03-mcp-tool-design.md) | 한영 최초 13/15; 재시험 3/4; 합산 16/19 (84.2%) |
-| 04 | 12/06 | Claude Code | 대기 | — | — | — |
+| 04 | 12/06 | Claude Code | 완료 (지속 복습) | 12/08 | [강의](lessons/04-claude-code.md) | 한영 최초 14/15 (93.3%); 재시험 미응시 |
 | 05 | 12/07 | Prompt & Structured Output | 대기 | — | — | — |
 | 06 | 12/08 | Context & Reliability | 대기 | — | — | — |
 
@@ -80,3 +80,17 @@
 | 03강 합산 | 한영 병기 | 16/19 | 84.2% |
 
 최신 누적 61/85 (71.8%), 한영 병기 46/54 (85.2%), 영어 전용 15/31 (48.4%). 미응시 제외. 시험 조건이 달라 영어 독해 개선이나 합격 확률로 환산 불가. [03강 문제·해설](questions/03-mcp-tool-design-practice.md). 정규 모의시험과 별도. 예정일 12/05, 종료일 12/06; 이후 일정 유지.
+
+## 04강 지속 복습 및 평가
+
+- Secret Management / Individual Credentials: Q13 B→D 반복 오답. 개별 평문 토큰의 Git 저장은 금지. 공통 .mcp.json에는 참조만, 실제 토큰은 개인 환경 또는 비밀 저장소. 세 필수 조건을 AND로 검증. 재시험 4문항 미응시.
+- Context Isolation / Explicit Context Passing: Q04 A,C 정답, 직접 개선 확인. Task Tool / Agent SDK: Q07 B,D 정답, 직접 개선 확인. Project Scope 및 Deterministic Control/PreToolUse 개선 유지. Skills allowed-tools와 실제 권한 차단 구분 정확.
+- 복수 선택형 5/5 (100%), 단일 9/10 (90%). Plan Mode, Direct Execution, Iterative Refinement, CI/CD, Independent Review 및 Deduplication 양호.
+- Conversation History, Stopping Conditions, Multiple Tool Calls 직접 재검증 필요 (06강 연계). Authorization/Approval은 관련 개념 개선 유지, 독립 검증 필요. 영어 전용 실전 능력 별도 평가.
+
+| 평가 | 언어 | 정답/문항 | 정답률 |
+|---|---|---:|---:|
+| 04강 최초 예상문제 | 한영 병기 | 14/15 | 93.3% |
+| 04강 오답 확인 재시험 | 한영 병기 | 미응시 4문항 | — |
+
+최신 누적 75/100 (75.0%), 한영 병기 60/69 (87.0%), 영어 전용 15/31 (48.4%). 미응시 제외. 난이도/범위/학습 시점 차이로 공식 점수 및 영어 독해 능력 직접 환산 불가. [04강 문제·해설](questions/04-claude-code-practice.md). 정규 모의시험과 별도. 예정일 12/06, 종료일 12/08; 이후 커리큘럼 일정은 별도 요청 전 유지.
