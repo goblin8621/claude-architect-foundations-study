@@ -1,6 +1,6 @@
 # 학습 진행 현황 | Progress Tracker
 
-> 기준일: 2026-12-08 (KST) / 01~04강 완료 / 05강 시작 대기
+> 기준일: 2026-12-11 (KST) / 01~05강 완료 / 06강 시작 대기
 >
 > 일정 변경: 12/02 → **12/03** 학습 시작. 이론 12/03~12/08, 모의시험 12/09~12/15, 복습 12/16~12/17, 시험 12/18.
 
@@ -12,7 +12,7 @@
 | 02 | 12/04 | Multi-Agent Architecture | 완료 (지속 복습) | 12/04 | [강의](lessons/02-multi-agent-architecture.md) | 한영 최초 12/15 (80%) |
 | 03 | 12/05 | MCP & Tool Design | 완료 (지속 복습) | 12/06 | [강의](lessons/03-mcp-tool-design.md) | 한영 최초 13/15; 재시험 3/4; 합산 16/19 (84.2%) |
 | 04 | 12/06 | Claude Code | 완료 (지속 복습) | 12/08 | [강의](lessons/04-claude-code.md) | 한영 최초 14/15 (93.3%); 재시험 미응시 |
-| 05 | 12/07 | Prompt & Structured Output | 대기 | — | — | — |
+| 05 | 12/07 | Prompt & Structured Output | 완료 (지속 복습) | 12/11 | [강의](lessons/05-prompt-structured-output.md) | 한영 최초 12/15 (80%); 재시험 5/6 (83.3%); 합산 17/21 (81.0%) |
 | 06 | 12/08 | Context & Reliability | 대기 | — | — | — |
 
 ## 모의시험 성적 기록
@@ -94,3 +94,21 @@
 | 04강 오답 확인 재시험 | 한영 병기 | 미응시 4문항 | — |
 
 최신 누적 75/100 (75.0%), 한영 병기 60/69 (87.0%), 영어 전용 15/31 (48.4%). 미응시 제외. 난이도/범위/학습 시점 차이로 공식 점수 및 영어 독해 능력 직접 환산 불가. [04강 문제·해설](questions/04-claude-code-practice.md). 정규 모의시험과 별도. 예정일 12/06, 종료일 12/08; 이후 커리큘럼 일정은 별도 요청 전 유지.
+
+## 05강 지속 복습 및 평가
+
+- 최우선 신규 취약 개념: Batch End-to-end Processing Time. 최초 Q11 C→A, 재시험 R03 최대 제출 주기 36-24-3=9h 정답, R04 A→C 반복 오답(제출 대기 8h 누락). Worst-case 전체 시간 = 제출 주기 + 처리 시간 창 + 후처리, 최대 제출 주기 = 전체 기한 - 처리 - 후처리. 실제 성공 SLA 보장 아님. 마지막 확인 2문항 미응시.
+- Few-shot Generalization: 최초 Q04 AB→BD, 재시험 R01/R02 2/2 정답. 정확 문자열 일치 대신 정상/결함 대조 예시와 판단 기준으로 새 입력에 적용. 직접 개선 확인.
+- Batch Result Correlation: 최초 Q12 AD→BD, 재시험 R05/R06 2/2 정답. 반환 위치 대신 custom_id, 성공 결과 보존 및 실패 입력 수정 후 선별 재제출. 직접 개선 확인.
+- Secret Management / Individual Credentials: 최초 Q15 D 정답. 03~04강 반복 오답 개선 확인. 공유 설정, 개별 인증, Git 및 불필요한 프롬프트에서 비밀값 분리, 실행 계층 인증. 유지 여부 재검증.
+- Explicit Criteria, Structured Output, JSON Schema, Semantic Validation, Retry with Feedback, Independent/Multi-pass Review 양호. 최초 단일9/10 복수3/5, 재시험 단일3/4 복수2/2. Context Passing, Task Tool, Deterministic Control 개선 유지 또는 연계 확인.
+- 06강 직접 재검증: Conversation History, Stopping Conditions, Multiple Tool Calls. 영어 전용 실전 평가 필요. 05강 Batch Time 추가 복습.
+
+| 평가 | 언어 | 정답/문항 | 정답률 |
+|---|---|---:|---:|
+| 05강 최초 예상문제 | 한영 병기 | 12/15 | 80.0% |
+| 05강 오답 확인 재시험 | 한영 병기 | 5/6 | 83.3% |
+| 05강 최종 확인 | 한영 병기 | 미응시 2문항 | — |
+| 05강 합산 | 한영 병기 | 17/21 | 81.0% |
+
+최신 누적 92/121 (76.0%), 한영 병기 77/90 (85.6%), 영어 전용 15/31 (48.4%). 미응시 제외. 02~05 최초 단일39/43 (90.7%), 복수12/17 (70.6%). 난이도/범위/시점이 달라 공식 점수 또는 영어 독해 능력으로 직접 환산 불가. [05강 문제·해설](questions/05-prompt-structured-output-practice.md). 정규 모의시험과 별도. 예정일 12/07, 종료일 12/11. 시험 12/18 D-7. 기존 일정은 별도 요청 전 유지.
