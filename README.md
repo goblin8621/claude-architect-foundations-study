@@ -36,7 +36,7 @@
 - 강의 종료 시 학습자가 **"오늘 강의 끝, 저장해줘"**라고 요청하면 `lessons/`에 전체 강의 내용을 기록하고, `PROGRESS.md`를 업데이트합니다.
 - 다른 세션으로 이동할 때는 최신 `CURRICULUM.md`, `STUDY_RULES.md`, `PROGRESS.md`를 읽고 이어갑니다.
 
-> 현재 상태: **04강 완료 (4/6), 05강 시작 대기**. 최종 갱신 2026-12-08 (KST).
+> 현재 상태: **05강 완료 (5/6), 06강 시작 대기**. 최종 갱신 2026-12-11 (KST).
 
 ## 완료 강의
 
@@ -46,5 +46,6 @@
 | 02 Multi-Agent Architecture | [강의 기록](lessons/02-multi-agent-architecture.md) | [15개 응시 문항 + 미응시 6문항](questions/02-multi-agent-architecture-practice.md) | 한영 최초 12/15 (80%) |
 | 03 MCP & Tool Design | [강의 기록](lessons/03-mcp-tool-design.md) | [19개 응시 문항 + 미응시 2문항](questions/03-mcp-tool-design-practice.md) | 한영 최초 13/15 (86.7%), 재시험 3/4 (75%), 합산 16/19 (84.2%) |
 | 04 Claude Code | [강의 기록](lessons/04-claude-code.md) | [15개 응시 문항 + 미응시 4문항](questions/04-claude-code-practice.md) | 한영 최초 14/15 (93.3%), 복수 선택 5/5 (100%) |
+| 05 Prompt & Structured Output | [강의 기록](lessons/05-prompt-structured-output.md) | [21개 응시 문항 + 미응시 2문항](questions/05-prompt-structured-output-practice.md) | 한영 최초 12/15 (80%), 재시험 5/6 (83.3%), 합산 17/21 (81.0%) |
 
-지속 복습: Secret Management 및 Individual Credentials(최우선), Conversation History, Stopping Conditions, Multiple Tool Calls. Context Passing, Task Tool, Project Scope, Deterministic Control 및 복수 선택형 개선 확인(추후 재검증). 영어 전용 실전 성적은 추가 검증 필요. 최신 누적 75/100 (75.0%), 한영 60/69 (87.0%).
+지속 복습: Batch End-to-end Processing Time(최우선), Conversation History, Stopping Conditions, Multiple Tool Calls. Secret Management, Few-shot Generalization, Batch Result Correlation, Context Passing, Task Tool, Project Scope, Deterministic Control 개선 확인(추후 재검증). 영어 전용 실전 성적은 추가 검증 필요. 최신 누적 92/121 (76.0%), 한영 77/90 (85.6%).
