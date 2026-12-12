@@ -1,6 +1,6 @@
 # 학습 진행 현황 | Progress Tracker
 
-> 기준일: 2026-12-12 (KST) / 01~05강 완료 / 06강 시작 대기 / **첨부 문제은행 169문항 일정 확정(아직 미풀이)**
+> 기준일: 2026-12-12 (KST) / 01~06강 완료 / 이론 6/6 완료 / **첨부 문제은행 169문항 일정 확정(아직 미풀이)**
 >
 > 일정 변경: 12/12까지 06강 완료 후 **12/12~14 원본 1~169번 순차 풀이**, **12/15·16 무작위 60문항씩 실전 모의시험**, 12/17 복습, 12/18 시험.
 
@@ -13,11 +13,11 @@
 | 03 | 12/05 | MCP & Tool Design | 완료 (지속 복습) | 12/06 | [강의](lessons/03-mcp-tool-design.md) | 한영 최초 13/15; 재시험 3/4; 합산 16/19 (84.2%) |
 | 04 | 12/06 | Claude Code | 완료 (지속 복습) | 12/08 | [강의](lessons/04-claude-code.md) | 한영 최초 14/15 (93.3%); 재시험 미응시 |
 | 05 | 12/07 | Prompt & Structured Output | 완료 (지속 복습) | 12/11 | [강의](lessons/05-prompt-structured-output.md) | 한영 최초 12/15 (80%); 재시험 5/6 (83.3%); 합산 17/21 (81.0%) |
-| 06 | 12/08 | Context & Reliability | 대기 | — | — | — |
+| 06 | 12/08 | Context & Reliability | 완료 (지속 복습) | 12/12 | [강의](lessons/06-context-reliability.md) | 한영 최초 14/15 (93.3%); 재시험 미응시 4문항 |
 
 ## 06강 이후 169문항 순차 풀이 (첨부 JSON 기준)
 
-**현재 상태:** 진행 전. 06강 아직 미수강으로 기록되어 있음. 06강 완료 후 시작.
+**현재 상태:** 06강 완료. 169문항 순차 풀이 시작 대기 (0/169).
 
 | 날짜 | 문제 번호 | 문항 수 | 완료 수 | 상태 |
 |---|---|---:|---:|---|
@@ -123,3 +123,13 @@
 | 05강 합산 | 한영 병기 | 17/21 | 81.0% |
 
 최신 누적 92/121 (76.0%), 한영 병기 77/90 (85.6%), 영어 전용 15/31 (48.4%). 미응시 제외. 02~05 최초 단일39/43 (90.7%), 복수12/17 (70.6%). 난이도/범위/시점이 달라 공식 점수 또는 영어 독해 능력으로 직접 환산 불가. [05강 문제·해설](questions/05-prompt-structured-output-practice.md). 정규 모의시험과 별도. 예정일 12/07, 종료일 12/11. 시험 12/18 D-7. 기존 일정은 별도 요청 전 유지.
+
+## 06강 최종 평가 및 전체 이론 종료
+
+- 2026-12-12 KST 종료. 한영 최초 14/15 (93.3%), 단일 10/10, 복수 4/5. Q07 BD→CD 유일 오답. 재시험 4문항 미응시, 성적 제외.
+- Idempotency / Uncertain Execution / Reconciliation 지속 복습: timeout은 실제 실행 실패 확정이 아니다. 상태 변경 재시도 전 가능한 경우 authoritative state 조회, 동일 logical operation ID 및 idempotency key 유지와 backend dedup, attempt ID는 개별 시도별 변경 가능. 안전한 재시도 미지원 시 불확실 상태로 사람 검토.
+- 기존 핵심 취약 4/4 직접 재검증: Q12 Conversation History, Q13 Multiple Tool Calls, Q14 Stopping Conditions, Q15 Batch End-to-end Time (7+24+3=34h) 모두 정답. 이전 절의 취약 기록은 당시 평가 이력이며 최신 상태는 이 절을 우선한다.
+- Persistent Case Facts, Context Filtering, Lost in the Middle, Human Escalation, Ambiguity, Structured Error Propagation, Durable State Recovery, Segmented Evaluation, Calibration/Sampling, Provenance 양호. 승인 범위와 Secret Management 등의 유지 여부는 영어 실전에서 재검증.
+- 전체 이론 누적 106/136 (77.9%), 한영 91/105 (86.7%), 영어 전용 15/31 (48.4%, 01강 평가). 02~06 최초 65/75 (86.7%), 단일 49/53 (92.5%), 복수 16/22 (72.7%). 미응시 제외. 학습 시점/언어/난이도 차이로 실제 합격점수 및 영어 능력으로 직접 환산 불가.
+- 다음: 기존 관리 세션 확정 일정 유지, 12/12 1~40, 12/13 41~105, 12/14 106~169, 12/15·16 고정 랜덤 60문항씩, 12/17 복습, 12/18 시험. 문제은행 실제 응시 0/169, 모의시험 0/2. 순차 풀이 영어 원문 한 문제씩, 답 후 원본 한국어 해설·오답·영단어 기록. 이론 예상문제와 별도 집계.
+- [06강 전체 문제·해설](questions/06-context-reliability-practice.md).
