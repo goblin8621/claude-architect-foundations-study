@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 17/169 — 정답 11, 오답 6 (64.7%)**
-- **다음 문제 번호: 18**
+- **현재 답안 기록: 18/169 — 정답 12, 오답 6 (66.7%)**
+- **다음 문제 번호: 19**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -11,7 +11,7 @@
 
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
-| 12/12 (토) | 1~40 | 40 | 17 | 진행 중 |
+| 12/12 (토) | 1~40 | 40 | 18 | 진행 중 |
 | 12/13 (일) | 41~105 | 65 | 0 | 대기 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
@@ -38,7 +38,7 @@
 | 15 | A | X | 정답 B. Holdout Evaluation & Prompt Overfitting: independent labeled data not used for prompt refinement or example selection; development improvement does not establish generalization | handwritten, repeatedly inspected, refine, revised prompt, reliable, labeled holdout set, overfitting, generalization, unseen data |
 | 16 | C | O | Iterative Feedback Loop: structured evidence gaps, targeted search, re-analysis, coverage criteria and bounded stopping conditions | evidence gap, lack depth, actionable, targeted search, coverage criteria, invoke again, iterative refinement |
 | 17 | A | O | Path-scoped Rules; Q003 동일 문항, 원본 주석에 B-D 복원 명시. 독립 신규 문항 검증과 구분 | convention, unnecessarily, relevant guidance, path-scoping, matching files, glob pattern, modular rules, conditionally |
-| 18 | — | — | — | — |
+| 18 | D | O | Architecture-first Progressive Exploration: imports and class hierarchy, base interface, targeted invalidation implementations | caching layer, invalidation, trigger, span, class hierarchy, base class, context constraints, progressive exploration |
 | 19 | — | — | — | — |
 | 20 | — | — | — | — |
 | 21 | — | — | — | — |
