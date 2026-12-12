@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 11/169 — 정답 8, 오답 3 (72.7%)**
-- **다음 문제 번호: 12**
+- **현재 답안 기록: 12/169 — 정답 8, 오답 4 (66.7%)**
+- **다음 문제 번호: 13**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -11,7 +11,7 @@
 
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
-| 12/12 (토) | 1~40 | 40 | 11 | 진행 중 |
+| 12/12 (토) | 1~40 | 40 | 12 | 진행 중 |
 | 12/13 (일) | 41~105 | 65 | 0 | 대기 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
@@ -32,7 +32,7 @@
 | 9 | B | X | 정답 A. Segmented Evaluation before threshold optimization: aggregate accuracy masks weak document types/fields; 06강 Q09 개선 유지 재검증 필요 | aggregate, across all segments, consistently, optimal cutoff, threshold, reviewer workload, most critical |
 | 10 | A | O | Custom Slash Command/Skill: reusable task-specific on-demand checklist | checklist, extensively, paste, invoked, dedicated, embedded, reusable, task-specific, on-demand |
 | 11 | B | O | Structured Source Metadata and Provenance: preserve explicit claim-source mapping through agent handoffs | synthesis, consolidated summary, factual claim, source attribution, provenance, relocate, raw output, embed inline, traceability, grounding |
-| 12 | — | — | — | — |
+| 12 | D | X | 정답 A. Session Forking vs Structured State Export: preserve existing session context while independently exploring alternatives; export may lose details | independently, trade-offs, resume, fork, fresh session, export key findings, before committing to one |
 | 13 | — | — | — | — |
 | 14 | — | — | — | — |
 | 15 | — | — | — | — |
