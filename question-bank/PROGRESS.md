@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 7/169 — 정답 5, 오답 2 (71.4%)**
-- **다음 문제 번호: 8**
+- **현재 답안 기록: 8/169 — 정답 6, 오답 2 (75.0%)**
+- **다음 문제 번호: 9**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -11,7 +11,7 @@
 
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
-| 12/12 (토) | 1~40 | 40 | 7 | 진행 중 |
+| 12/12 (토) | 1~40 | 40 | 8 | 진행 중 |
 | 12/13 (일) | 41~105 | 65 | 0 | 대기 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
@@ -28,7 +28,7 @@
 | 5 | C | O | Turn-limited agentic review: just-in-time repository search and cross-file verification | actionable feedback, false positive, static prompt, diff, unchanged files, cross-file bug, caller, argument order, account for, originate from, dependency graph, dependency hop, turn-limited, follow references, direct dependants, deduplicate, consolidation pass |
 | 6 | B | X | 정답 C. Batch API Selection: latency tolerance and actionable delayed feedback are adoption criteria; custom_id result correlation is an implementation concern | approximately, security-focused, synchronous, asynchronous, non-blocking, merge, follow-up commit, cost reduction, per-review latency, near-instant, appropriate, determines, remains actionable, multi-turn refinement, latency tolerance, trade-off |
 | 7 | D | X | 정답 B. Explicit Instructions vs Few-shot: enumerate every conditional branch and exception path, verify corresponding assertions; direct procedural instruction preserves single-call pipeline | corresponding, implementation, untested code path, conditional branch, error-handling path, lack coverage, branch-level, gap detection, overcomplicate, interleave, enumerate, exception path, assertion, cross-reference, uncovered branch |
-| 8 | — | — | — | — |
+| 8 | B | O | Tool Consolidation: eliminate semantic overlap via action parameter and optional tracking flag | semantically overlapping, structurally eliminates, consolidate, compensation, fold into, optional flag, deferred loading |
 | 9 | — | — | — | — |
 | 10 | — | — | — | — |
 | 11 | — | — | — | — |
