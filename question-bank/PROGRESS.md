@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 21/169 — 정답 13, 오답 8 (61.9%)**
-- **다음 문제 번호: 22**
+- **현재 답안 기록: 22/169 — 정답 13, 오답 9 (59.1%)**
+- **다음 문제 번호: 23**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -11,7 +11,7 @@
 
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
-| 12/12 (토) | 1~40 | 40 | 21 | 진행 중 |
+| 12/12 (토) | 1~40 | 40 | 22 | 진행 중 |
 | 12/13 (일) | 41~105 | 65 | 0 | 대기 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
@@ -42,7 +42,7 @@
 | 19 | A | X | 정답 B. System Prompt Replacement vs Extension: append-system-prompt preserves default code navigation guidance; tool permission is distinct from behavior guidance | invocation, piped diff, broader context, non-interactive, overwrite, append, built-in guidance, incompatible, standard input |
 | 20 | A | X | 정답 D. Persistent Project Context vs Post-processing: CLAUDE.md supplies accepted conventions before review; keyword filters suppress already generated findings and may hide real defects | intentionally, established architecture, internally maintained, deprecated, dismiss, false positive, suppress, post-processing, in the first place, persistent context |
 | 21 | A | O | Independent Review & Context Bias; Q014 유사 문항, writer-reviewer independence | discrepancy, prior reasoning, retain context, question its own decisions, tailored to, thorough analysis |
-| 22 | — | — | — | — |
+| 22 | A | X | 정답 D. Deterministic Policy Enforcement vs Probabilistic Guidance: intercept and block refunds exceeding $500, invoke automatic human escalation; backend defense in depth | compliance, exceeding, model discretion, guaranteed compliance, intercept, threshold, escalate |
 | 23 | — | — | — | — |
 | 24 | — | — | — | — |
 | 25 | — | — | — | — |
