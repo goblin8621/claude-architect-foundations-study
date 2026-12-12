@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 19/169 — 정답 12, 오답 7 (63.2%)**
-- **다음 문제 번호: 20**
+- **현재 답안 기록: 20/169 — 정답 12, 오답 8 (60.0%)**
+- **다음 문제 번호: 21**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -11,7 +11,7 @@
 
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
-| 12/12 (토) | 1~40 | 40 | 19 | 진행 중 |
+| 12/12 (토) | 1~40 | 40 | 20 | 진행 중 |
 | 12/13 (일) | 41~105 | 65 | 0 | 대기 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
@@ -40,7 +40,7 @@
 | 17 | A | O | Path-scoped Rules; Q003 동일 문항, 원본 주석에 B-D 복원 명시. 독립 신규 문항 검증과 구분 | convention, unnecessarily, relevant guidance, path-scoping, matching files, glob pattern, modular rules, conditionally |
 | 18 | D | O | Architecture-first Progressive Exploration: imports and class hierarchy, base interface, targeted invalidation implementations | caching layer, invalidation, trigger, span, class hierarchy, base class, context constraints, progressive exploration |
 | 19 | A | X | 정답 B. System Prompt Replacement vs Extension: append-system-prompt preserves default code navigation guidance; tool permission is distinct from behavior guidance | invocation, piped diff, broader context, non-interactive, overwrite, append, built-in guidance, incompatible, standard input |
-| 20 | — | — | — | — |
+| 20 | A | X | 정답 D. Persistent Project Context vs Post-processing: CLAUDE.md supplies accepted conventions before review; keyword filters suppress already generated findings and may hide real defects | intentionally, established architecture, internally maintained, deprecated, dismiss, false positive, suppress, post-processing, in the first place, persistent context |
 | 21 | — | — | — | — |
 | 22 | — | — | — | — |
 | 23 | — | — | — | — |
