@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 27/169 — 정답 16, 오답 11 (59.3%)**
-- **다음 문제 번호: 28**
+- **현재 답안 기록: 28/169 — 정답 16, 오답 12 (57.1%)**
+- **다음 문제 번호: 29**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -11,7 +11,7 @@
 
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
-| 12/12 (토) | 1~40 | 40 | 27 | 진행 중 |
+| 12/12 (토) | 1~40 | 40 | 28 | 진행 중 |
 | 12/13 (일) | 41~105 | 65 | 0 | 대기 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
@@ -48,7 +48,7 @@
 | 25 | A | O | Role-Tool Alignment: restrict tool access to subagent specialization; number alone does not establish reliable selection threshold | specialization, primary cause, conflict with, misrouted tasks, decision complexity, least privilege |
 | 26 | D | X | 정답 A. Goal-oriented Delegation vs Procedural Instructions: specify goals and quality criteria while allowing adaptive search strategy; classification adds complexity without directly resolving rigidity | adaptability, pre-specified, emerging topics, tangential sources, coverage breadth, source diversity, recency, fallback directives |
 | 27 | B | O | Parallel Agent Tool Calls: emit independent Agent calls in one response; runtime must execute concurrently; fan-out/fan-in and branch-specific recovery | concurrently, independent, neither, emit, conversation turns, asynchronous, aggregate, fan-out/fan-in |
-| 28 | — | — | — | — |
+| 28 | B | X | 정답 C. Data Representation vs Output Presentation: render financial data as tables, news as prose, technology as lists; preserve provenance independently | executive briefing, revenue, margin, prose, tabular clarity, narrative flow, render, intermediate representation |
 | 29 | — | — | — | — |
 | 30 | — | — | — | — |
 | 31 | — | — | — | — |
