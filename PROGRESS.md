@@ -1,6 +1,6 @@
 # 학습 진행 현황 | Progress Tracker
 
-> 기준일: 2026-12-12 (KST) / 01~06강 완료 / 이론 6/6 완료 / **첨부 문제은행 순차 풀이 진행 중 (29/169)**
+> 기준일: 2026-12-12 (KST) / 01~06강 완료 / 이론 6/6 완료 / **첨부 문제은행 순차 풀이 진행 중 (30/169)**
 >
 > 일정 변경: 12/12까지 06강 완료 후 **12/12~14 원본 1~169번 순차 풀이**, **12/15·16 무작위 60문항씩 실전 모의시험**, 12/17 복습, 12/18 시험.
 
@@ -17,14 +17,14 @@
 
 ## 06강 이후 169문항 순차 풀이 (첨부 JSON 기준)
 
-**현재 상태:** 06강 완료. 169문항 순차 풀이 진행 중 (29/169), 정답 17, 오답 12 (58.6%). 다음 30번.
+**현재 상태:** 06강 완료. 169문항 순차 풀이 진행 중 (30/169), 정답 17, 오답 13 (56.7%). 다음 31번.
 
 | 날짜 | 문제 번호 | 문항 수 | 완료 수 | 상태 |
 |---|---|---:|---:|---|
-| 12/12 (토) | 1~40 | 40 | 29 | 진행 중 |
+| 12/12 (토) | 1~40 | 40 | 30 | 진행 중 |
 | 12/13 (일) | 41~105 | 65 | 0 | 예정 |
 | 12/14 (월) | 106~169 | 64 | 0 | 예정 |
-| **합계** | **1~169** | **169** | **29** | **진행 중** |
+| **합계** | **1~169** | **169** | **30** | **진행 중** |
 
 - 원본 질문·선택지·정답·영한 해설: [문제은행 안내](question-bank/README.md)
 - 문제 번호별 사용자 답안·오답·영단어 기록: [문제풀이 진행 기록](question-bank/PROGRESS.md)
@@ -131,7 +131,7 @@
 - 기존 핵심 취약 4/4 직접 재검증: Q12 Conversation History, Q13 Multiple Tool Calls, Q14 Stopping Conditions, Q15 Batch End-to-end Time (7+24+3=34h) 모두 정답. 이전 절의 취약 기록은 당시 평가 이력이며 최신 상태는 이 절을 우선한다.
 - Persistent Case Facts, Context Filtering, Lost in the Middle, Human Escalation, Ambiguity, Structured Error Propagation, Durable State Recovery, Segmented Evaluation, Calibration/Sampling, Provenance 양호. 승인 범위와 Secret Management 등의 유지 여부는 영어 실전에서 재검증.
 - 전체 이론 누적 106/136 (77.9%), 한영 91/105 (86.7%), 영어 전용 15/31 (48.4%, 01강 평가). 02~06 최초 65/75 (86.7%), 단일 49/53 (92.5%), 복수 16/22 (72.7%). 미응시 제외. 학습 시점/언어/난이도 차이로 실제 합격점수 및 영어 능력으로 직접 환산 불가.
-- 다음: 기존 관리 세션 확정 일정 유지, 12/12 1~40, 12/13 41~105, 12/14 106~169, 12/15·16 고정 랜덤 60문항씩, 12/17 복습, 12/18 시험. 문제은행 실제 응시 29/169, 모의시험 0/2. 순차 풀이 영어 원문 한 문제씩, 답 후 원본 한국어 해설·오답·영단어 기록. 이론 예상문제와 별도 집계.
+- 다음: 기존 관리 세션 확정 일정 유지, 12/12 1~40, 12/13 41~105, 12/14 106~169, 12/15·16 고정 랜덤 60문항씩, 12/17 복습, 12/18 시험. 문제은행 실제 응시 30/169, 모의시험 0/2. 순차 풀이 영어 원문 한 문제씩, 답 후 원본 한국어 해설·오답·영단어 기록. 이론 예상문제와 별도 집계.
 - [06강 전체 문제·해설](questions/06-context-reliability-practice.md).
 
 - 문제은행 Q006 오답(B→C): Batch API Selection. 지연 허용 여부 및 늦은 피드백의 조치 가능성이 도입 판단의 핵심이며, 반환 순서 문제는 custom_id로 해결할 구현 사항. 영어 표현 most determines / remains actionable 복습.
@@ -171,3 +171,6 @@
 - 문제은행 Q028 오답(B→C): Data Representation vs Output Presentation. 금융 표, 뉴스 산문, 기술 목록 등 콘텐츠별 렌더링. Q011의 구조화된 출처 보존과는 다른 설계 계층이며 서로 보완 가능. tabular clarity / narrative flow / render appropriately 복습.
 
 - 문제은행 Q029 정답 C: Bare Mode + Explicit System Prompt Extension. 자동 탐색 생략 및 루트 CLAUDE.md 명시적 추가, 기본 시스템 프롬프트 유지. Q019 System Prompt Replacement vs Extension 관련 응용 문항에서 개선 징후 확인, 완전 숙달은 미확정. 필수 Hook 및 MCP 제외 여부는 별도 확인 필요.
+
+- 문제은행 Q030 오답(A→C): Symbol-aware Exploration. Read로 원본 라이브러리/래퍼의 별칭 및 재노출 관계를 파악하고 모든 이름을 Grep으로 검색. 간접/동적 참조 추가 검증. Q018 architecture-first exploration 응용 복습.
+- Q001~030 중간 평가: 17/30 (56.7%), 오답 6,7,9,12,13,15,19,20,22,24,26,28,30. 5문항 구간별 5/5, 2/5, 2/5, 3/5, 3/5, 2/5. Multi-Agent/Session, Prompt/Output 각 3개, Claude Code 설정 및 Evaluation 각 2개, Batch/Deterministic Enforcement/Codebase Exploration 각 1개. 핵심 조건과 가장 직접적인 해결책 판별 복습. Q019 관련 Q029 개선 징후 유지.
