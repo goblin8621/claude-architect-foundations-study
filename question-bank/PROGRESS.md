@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 38/169 — 정답 22, 오답 16 (57.9%)**
-- **다음 문제 번호: 39**
+- **현재 답안 기록: 39/169 — 정답 22, 오답 17 (56.4%)**
+- **다음 문제 번호: 40**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -11,7 +11,7 @@
 
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
-| 12/12 (토) | 1~40 | 40 | 38 | 진행 중 |
+| 12/12 (토) | 1~40 | 40 | 39 | 진행 중 |
 | 12/13 (일) | 41~105 | 65 | 0 | 대기 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
@@ -59,7 +59,7 @@
 | 36 | B | X | 정답 D. System Prompt Extension vs Tool Permissions: append default prompt and explicitly request repository exploration; non-interactive mode does not disable filesystem tools | invocation, piped diff, checked-out repository, broader context, non-interactive, incompatible, append |
 | 37 | B | O | Structured Handoff: preserve verified customer/order details, identified issue, completed checks and required approval at authorization boundary | billing dispute, promotional pricing error, authorization level, mid-process escalation, structured handoff, compile, persist |
 | 38 | B | O | Adaptive Task Decomposition: map structure using Glob/Grep, prioritize high-impact modules, revise plan as dependencies emerge | open-ended task, decompose, comprehensive tests, heavily-coupled modules, high-impact areas, prioritized plan |
-| 39 | — | — | — | — |
+| 39 | C | X | 정답 A. Managed Code Review configuration: REVIEW.md for scoped skip rules and evidence requirements; distinguish general CLAUDE.md and custom GitHub Actions | managed code review, unwanted noise, generated code, intentional conventions, verification requirement, preserve detection |
 | 40 | — | — | — | — |
 | 41 | — | — | — | — |
 | 42 | — | — | — | — |
