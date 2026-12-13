@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 48/169 — 정답 27, 오답 21 (56.3%)**
-- **다음 문제 번호: 49**
+- **현재 답안 기록: 49/169 — 정답 28, 오답 21 (57.1%)**
+- **다음 문제 번호: 50**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 8 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 9 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -69,7 +69,7 @@
 | 46 | A | O | Explicit Inclusion/Exclusion Criteria: report bugs/security defects, skip minor style and accepted patterns; confidence differs from actionability | dismissed, not worth addressing, technically accurate, minor style preferences, explicit criteria, infrastructure complexity, genuine issues |
 | 47 | D | X | 정답 C. Dependency-aware Incremental Iteration: fix column widths then date formatting then page breaks, verify each change; example output alone does not address dependencies | content truncation, page break, interact, depend on, iterate, upfront, testing after each change |
 | 48 | A | X | 정답 C. Explicit Null Handling / Source Grounding: existing nullable schema supports absent values; instruct return null unless directly supported by source; model upgrade does not address missing extraction rule | nullable fields, plausible but incorrect, hallucination, directly stated, verifiable data, false extraction, source grounding |
-| 49 | — | — | — | — |
+| 49 | A | O | Explicit Tool Dependencies and Parameter Provenance: require verified order_id from prior lookup_order in tool description; server validation is complementary and necessary for enforcement | fabricated value, plausible-looking, populate, prior tool call, root cause, parameter provenance |
 | 50 | — | — | — | — |
 | 51 | — | — | — | — |
 | 52 | — | — | — | — |
