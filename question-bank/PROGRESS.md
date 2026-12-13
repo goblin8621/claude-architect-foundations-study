@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 59/169 — 정답 35, 오답 24 (59.3%)**
-- **다음 문제 번호: 60**
+- **현재 답안 기록: 60/169 — 정답 35, 오답 25 (58.3%)**
+- **다음 문제 번호: 61**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 19 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 20 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -80,7 +80,7 @@
 | 57 | A | O | MCP Tool Error Handling: return tool result content with isError=true, actionable sanitized error; distinguish execution from protocol errors | tool-result content, error flag, temporary failure, throw exception, actionable error, protocol-level error |
 | 58 | D | O | Few-shot Prompting / Semantic Normalization: representative complete input-output pairs standardize material extraction, retain source evidence and missing-value policy; temperature zero does not guarantee determinism | well-defined schema, inconsistently, omitting, extraction consistency, standardized format, input-output pairs, semantic normalization |
 | 59 | B | O | Targeted Few-shot from Production Feedback: preserve informal measurements verbatim without inventing quantities or omitting; evaluate on independent holdout | recurring pattern, informal measurements, verbatim, invent specific amounts, accounting for, human reviewers, production feedback |
-| 60 | — | — | — | — |
+| 60 | C | X | 정답 A. Structured Uncertainty Reporting: separate established and contested findings, preserve source attribution and methodology; do not average incompatible uncertainty estimates | conflicting findings, nuance, over-hedge, contested, peer-reviewed, confidence interval, corroborated |
 | 61 | — | — | — | — |
 | 62 | — | — | — | — |
 | 63 | — | — | — | — |
@@ -204,3 +204,5 @@
 - Q001~040 1차 구간 완료 (12/13 KST, 기존 12/12 계획 구간 유지): 22/40 (55.0%), 오답 6,7,9,12,13,15,19,20,22,24,26,28,30,31,35,36,39,40. 10문항별 7/10,5/10,5/10,5/10. Q040 B→C: 세션 재개와 변경된 외부 상태 반영 동시 필요. 오답 자체 분류: Multi-Agent/Session 4, Claude Code Configuration 4, Prompt/Structured Output 4, Evaluation 2, Policy/Escalation 2, Batch 1, Exploration 1. Q006→Q032/Q034 개선 징후, Q019→Q029→Q036 재오답. Q017 정확 중복 제외 21/39 (53.8%); Q021/Q034 유사 중복. 한영 이론 91/105 (86.7%)와 영어 문제은행 55% 차이는 난이도 차이도 고려. 다음 Q041, 일정 변경 없음.
 
 - Q050 정답 D: Unique Context Matching, Edit old_string에 구별되는 주변 코드 포함하여 정확히 1회 매칭, 전체 파일 덮어쓰기보다 최소 변경. Q001~050 중간점검 29/50(58.0%), 오답 21. 10문항별 7/10,5/10,5/10,5/10,7/10. 2차 구간 7/10(70%), 오답 Q044/Q047/Q048. Batch API/Structured Handoff/사전 프로젝트 지침 개선 징후, 결정론적 제어와 구조화 데이터 추출 우선 복습 유지. 다음 Q051. 일정 변경 없음.
+
+- 문제은행 Q060 오답(C→A): Structured Uncertainty Reporting. 입증된 결과와 이견 있는 결과를 구분하고 출처별 추정치/방법론/신뢰구간 보존. 서로 다른 불확실성을 임의 확률로 정규화하거나 가중평균하지 않음. Q011 및 06강 Q011 정답과 대비해 복습 추가. Q001~060 중간점검 35/60(58.3%), 오답 25, 10문항별 7/10,5/10,5/10,5/10,7/10,6/10. 2차 구간 13/20(65%), 1차 22/40(55%) 대비 +10%p, 중복 복습 포함. 주요 복습 Structured Output, Deterministic Enforcement, Agentic Loop, Test-driven Iteration, Uncertainty Reporting. 다음 Q061. 12/13 23:25 KST 응답, 일정 변경 없음.
