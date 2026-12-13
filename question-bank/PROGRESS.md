@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 39/169 — 정답 22, 오답 17 (56.4%)**
-- **다음 문제 번호: 40**
+- **현재 답안 기록: 40/169 — 정답 22, 오답 18 (55.0%)**
+- **다음 문제 번호: 41**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -11,7 +11,7 @@
 
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
-| 12/12 (토) | 1~40 | 40 | 39 | 진행 중 |
+| 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 0 | 대기 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
@@ -60,7 +60,7 @@
 | 37 | B | O | Structured Handoff: preserve verified customer/order details, identified issue, completed checks and required approval at authorization boundary | billing dispute, promotional pricing error, authorization level, mid-process escalation, structured handoff, compile, persist |
 | 38 | B | O | Adaptive Task Decomposition: map structure using Glob/Grep, prioritize high-impact modules, revise plan as dependencies emerge | open-ended task, decompose, comprehensive tests, heavily-coupled modules, high-impact areas, prioritized plan |
 | 39 | C | X | 정답 A. Managed Code Review configuration: REVIEW.md for scoped skip rules and evidence requirements; distinguish general CLAUDE.md and custom GitHub Actions | managed code review, unwanted noise, generated code, intentional conventions, verification requirement, preserve detection |
-| 40 | — | — | — | — |
+| 40 | B | X | 정답 C. Session Resumption with Updated Context: preserve transcript and inform agent of renamed functions; verify current references | resume, transcript, interrupted, renamed functions, prior findings, stale context |
 | 41 | — | — | — | — |
 | 42 | — | — | — | — |
 | 43 | — | — | — | — |
@@ -200,3 +200,5 @@
 - 학습 세션이 바뀌더라도 다음 번호와 이전 정답 여부를 유지한다.
 - GitHub에 저장되지 않은 대화 속 풀이가 있을 경우 완료한 것으로 추정하지 않고 세션에서 확인한다.
 - 전체 169문항 완료 여부는 본 파일과 [상위 PROGRESS.md](../PROGRESS.md)에서 일치하도록 관리한다.
+
+- Q001~040 1차 구간 완료 (12/13 KST, 기존 12/12 계획 구간 유지): 22/40 (55.0%), 오답 6,7,9,12,13,15,19,20,22,24,26,28,30,31,35,36,39,40. 10문항별 7/10,5/10,5/10,5/10. Q040 B→C: 세션 재개와 변경된 외부 상태 반영 동시 필요. 오답 자체 분류: Multi-Agent/Session 4, Claude Code Configuration 4, Prompt/Structured Output 4, Evaluation 2, Policy/Escalation 2, Batch 1, Exploration 1. Q006→Q032/Q034 개선 징후, Q019→Q029→Q036 재오답. Q017 정확 중복 제외 21/39 (53.8%); Q021/Q034 유사 중복. 한영 이론 91/105 (86.7%)와 영어 문제은행 55% 차이는 난이도 차이도 고려. 다음 Q041, 일정 변경 없음.
