@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 31/169 — 정답 17, 오답 14 (54.8%)**
-- **다음 문제 번호: 32**
+- **현재 답안 기록: 32/169 — 정답 18, 오답 14 (56.3%)**
+- **다음 문제 번호: 33**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -11,7 +11,7 @@
 
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
-| 12/12 (토) | 1~40 | 40 | 31 | 진행 중 |
+| 12/12 (토) | 1~40 | 40 | 32 | 진행 중 |
 | 12/13 (일) | 41~105 | 65 | 0 | 대기 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
@@ -52,7 +52,7 @@
 | 29 | C | O | Bare Mode + Explicit System Prompt Extension: skip automatic discovery while explicitly appending root CLAUDE.md; Q019 related concept improvement | initialize, profiling, automatically discovering, nested, startup time, bypass, prompt assembly, explicitly load |
 | 30 | A | X | 정답 C. Symbol-aware Exploration: Read library and wrappers to identify aliases/re-exports, then Grep all exposed names; verify indirect and dynamic references | caller, core library, wrapper module, exposed names, domain-specific, alias, re-export |
 | 31 | B | X | 정답 C. Immediate Human Escalation: explicit request overrides optional account investigation; handoff with conversation history | frustrating, real person, immediately, escalate, handoff, gather account context, targeted question |
-| 32 | — | — | — | — |
+| 32 | B | O | Latency-aware Hybrid Processing: standard reports via Batch API, urgent reports via real-time Messages API, shared schema; Q006 improvement signal | archived, urgent exception reports, within 30 minutes of receipt, latency requirements, expedited handling, priority-based routing |
 | 33 | — | — | — | — |
 | 34 | — | — | — | — |
 | 35 | — | — | — | — |
