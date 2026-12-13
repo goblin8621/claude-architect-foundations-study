@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 42/169 — 정답 24, 오답 18 (57.1%)**
-- **다음 문제 번호: 43**
+- **현재 답안 기록: 43/169 — 정답 25, 오답 18 (58.1%)**
+- **다음 문제 번호: 44**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 2 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 3 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -63,7 +63,7 @@
 | 40 | B | X | 정답 C. Session Resumption with Updated Context: preserve transcript and inform agent of renamed functions; verify current references | resume, transcript, interrupted, renamed functions, prior findings, stale context |
 | 41 | C | O | Plan Mode for Complex Migration: explore usage and dependencies, map affected code paths, plan before implementation and validate | security audit, migration guide, breaking changes, deprecated methods, restructured fields, affected code paths, direct execution |
 | 42 | C | O | Structured Context Handoff: preserve decision-critical customer and transaction identifiers, verified cause, refund amount, attempted actions and next action | duplicate charges, authorization limit, verified root cause, transcript, verbatim, attempted actions, recommended next action |
-| 43 | — | — | — | — |
+| 43 | B | O | Message Batches API per-token cost optimization with unchanged model/prompts and unique custom_id; 12h deadline not guaranteed by 24h processing window | release notes, acceptable latency, per-token cost, retaining, concurrently, concatenate, satisfy all constraints |
 | 44 | — | — | — | — |
 | 45 | — | — | — | — |
 | 46 | — | — | — | — |
