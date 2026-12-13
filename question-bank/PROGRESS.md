@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 58/169 — 정답 34, 오답 24 (58.6%)**
-- **다음 문제 번호: 59**
+- **현재 답안 기록: 59/169 — 정답 35, 오답 24 (59.3%)**
+- **다음 문제 번호: 60**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 18 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 19 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -79,7 +79,7 @@
 | 56 | D | X | 정답 C. Test-driven Iteration: executable test suite before implementation covering behavior, edge cases and performance; iterate using objective test failures and regression checks rather than manual review | graph traversal, disconnected nodes, weighted edges, iterative refinement, progressive improvement, test suite, descriptive feedback |
 | 57 | A | O | MCP Tool Error Handling: return tool result content with isError=true, actionable sanitized error; distinguish execution from protocol errors | tool-result content, error flag, temporary failure, throw exception, actionable error, protocol-level error |
 | 58 | D | O | Few-shot Prompting / Semantic Normalization: representative complete input-output pairs standardize material extraction, retain source evidence and missing-value policy; temperature zero does not guarantee determinism | well-defined schema, inconsistently, omitting, extraction consistency, standardized format, input-output pairs, semantic normalization |
-| 59 | — | — | — | — |
+| 59 | B | O | Targeted Few-shot from Production Feedback: preserve informal measurements verbatim without inventing quantities or omitting; evaluate on independent holdout | recurring pattern, informal measurements, verbatim, invent specific amounts, accounting for, human reviewers, production feedback |
 | 60 | — | — | — | — |
 | 61 | — | — | — | — |
 | 62 | — | — | — | — |
