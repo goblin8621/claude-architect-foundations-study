@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 45/169 — 정답 26, 오답 19 (57.8%)**
-- **다음 문제 번호: 46**
+- **현재 답안 기록: 46/169 — 정답 27, 오답 19 (58.7%)**
+- **다음 문제 번호: 47**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 5 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 6 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -66,7 +66,7 @@
 | 43 | B | O | Message Batches API per-token cost optimization with unchanged model/prompts and unique custom_id; 12h deadline not guaranteed by 24h processing window | release notes, acceptable latency, per-token cost, retaining, concurrently, concatenate, satisfy all constraints |
 | 44 | A | X | 정답 C. Deterministic Post-loop Outcome Validation: host verifies resolved/escalated state after every termination and invokes idempotent fallback; tool calls are not turns | exhaust, loop termination, regardless of, orchestration layer, accumulated context, programmatically, guarantee |
 | 45 | C | O | Persistent Project Instructions: CLAUDE.md testing standards, fixtures and meaningful examples guide generation before output; distinguish post-filtering and line coverage | low-value tests, trivial assertions, fixture conventions, behavioural tests, post-generation, in the first place |
-| 46 | — | — | — | — |
+| 46 | A | O | Explicit Inclusion/Exclusion Criteria: report bugs/security defects, skip minor style and accepted patterns; confidence differs from actionability | dismissed, not worth addressing, technically accurate, minor style preferences, explicit criteria, infrastructure complexity, genuine issues |
 | 47 | — | — | — | — |
 | 48 | — | — | — | — |
 | 49 | — | — | — | — |
