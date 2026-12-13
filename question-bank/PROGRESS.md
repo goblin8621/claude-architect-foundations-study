@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 35/169 — 정답 20, 오답 15 (57.1%)**
-- **다음 문제 번호: 36**
+- **현재 답안 기록: 36/169 — 정답 20, 오답 16 (55.6%)**
+- **다음 문제 번호: 37**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -11,7 +11,7 @@
 
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
-| 12/12 (토) | 1~40 | 40 | 35 | 진행 중 |
+| 12/12 (토) | 1~40 | 40 | 36 | 진행 중 |
 | 12/13 (일) | 41~105 | 65 | 0 | 대기 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
@@ -56,7 +56,7 @@
 | 33 | C | O | Sectioning: separate focused review prompts for competing objectives, consolidate and deduplicate findings; evaluate each pass and merged results | trade-off, business-logic correctness, edge cases, focused prompts, dedicated examples, consolidate findings, competing objectives |
 | 34 | C | O | Batch API Selection: delayed feedback remains actionable; Q006 near-duplicate, reordered options, improvement signal with Q032 | non-blocking, follow-up commits, remain actionable, synchronous, asynchronous, determining factor, multi-turn refinement |
 | 35 | D | X | 정답 B. Provenance-aware Schema Design: preserve multiple contract values with source locations and effective dates; manual review flags are complementary, not root-cause fix | amendment, original terms, superseded, effective date, source location, provenance, flag for manual review |
-| 36 | — | — | — | — |
+| 36 | B | X | 정답 D. System Prompt Extension vs Tool Permissions: append default prompt and explicitly request repository exploration; non-interactive mode does not disable filesystem tools | invocation, piped diff, checked-out repository, broader context, non-interactive, incompatible, append |
 | 37 | — | — | — | — |
 | 38 | — | — | — | — |
 | 39 | — | — | — | — |
