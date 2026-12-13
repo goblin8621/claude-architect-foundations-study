@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 49/169 — 정답 28, 오답 21 (57.1%)**
-- **다음 문제 번호: 50**
+- **현재 답안 기록: 50/169 — 정답 29, 오답 21 (58.0%)**
+- **다음 문제 번호: 51**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 9 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 10 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -70,7 +70,7 @@
 | 47 | D | X | 정답 C. Dependency-aware Incremental Iteration: fix column widths then date formatting then page breaks, verify each change; example output alone does not address dependencies | content truncation, page break, interact, depend on, iterate, upfront, testing after each change |
 | 48 | A | X | 정답 C. Explicit Null Handling / Source Grounding: existing nullable schema supports absent values; instruct return null unless directly supported by source; model upgrade does not address missing extraction rule | nullable fields, plausible but incorrect, hallucination, directly stated, verifiable data, false extraction, source grounding |
 | 49 | A | O | Explicit Tool Dependencies and Parameter Provenance: require verified order_id from prior lookup_order in tool description; server validation is complementary and necessary for enforcement | fabricated value, plausible-looking, populate, prior tool call, root cause, parameter provenance |
-| 50 | — | — | — | — |
+| 50 | D | O | Unique Context Matching: extend Edit old_string with distinctive surrounding context until exactly one match; minimize changes rather than overwrite file | insert, repetitive patterns, distinctive, surrounding context, intended insertion point, exactly once, overwrite |
 | 51 | — | — | — | — |
 | 52 | — | — | — | — |
 | 53 | — | — | — | — |
@@ -202,3 +202,5 @@
 - 전체 169문항 완료 여부는 본 파일과 [상위 PROGRESS.md](../PROGRESS.md)에서 일치하도록 관리한다.
 
 - Q001~040 1차 구간 완료 (12/13 KST, 기존 12/12 계획 구간 유지): 22/40 (55.0%), 오답 6,7,9,12,13,15,19,20,22,24,26,28,30,31,35,36,39,40. 10문항별 7/10,5/10,5/10,5/10. Q040 B→C: 세션 재개와 변경된 외부 상태 반영 동시 필요. 오답 자체 분류: Multi-Agent/Session 4, Claude Code Configuration 4, Prompt/Structured Output 4, Evaluation 2, Policy/Escalation 2, Batch 1, Exploration 1. Q006→Q032/Q034 개선 징후, Q019→Q029→Q036 재오답. Q017 정확 중복 제외 21/39 (53.8%); Q021/Q034 유사 중복. 한영 이론 91/105 (86.7%)와 영어 문제은행 55% 차이는 난이도 차이도 고려. 다음 Q041, 일정 변경 없음.
+
+- Q050 정답 D: Unique Context Matching, Edit old_string에 구별되는 주변 코드 포함하여 정확히 1회 매칭, 전체 파일 덮어쓰기보다 최소 변경. Q001~050 중간점검 29/50(58.0%), 오답 21. 10문항별 7/10,5/10,5/10,5/10,7/10. 2차 구간 7/10(70%), 오답 Q044/Q047/Q048. Batch API/Structured Handoff/사전 프로젝트 지침 개선 징후, 결정론적 제어와 구조화 데이터 추출 우선 복습 유지. 다음 Q051. 일정 변경 없음.
