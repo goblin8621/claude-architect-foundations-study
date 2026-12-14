@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 62/169 — 정답 35, 오답 27 (56.5%)**
-- **다음 문제 번호: 63**
+- **현재 답안 기록: 63/169 — 정답 36, 오답 27 (57.1%)**
+- **다음 문제 번호: 64**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 22 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 23 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -83,7 +83,7 @@
 | 60 | C | X | 정답 A. Structured Uncertainty Reporting: separate established and contested findings, preserve source attribution and methodology; do not average incompatible uncertainty estimates | conflicting findings, nuance, over-hedge, contested, peer-reviewed, confidence interval, corroborated |
 | 61 | B | X | 정답 A. Flexible Schema and Post-extraction Normalization: open domain, preserve raw string and normalize independently. D other+detail also defensible depending on downstream constraints; bank key A retained | enum, free-form string, uncommon property types, normalization, open vocabulary, forward compatibility |
 | 62 | C | X | 정답 D. Pre-generation Project Guidance: CLAUDE.md testing standards, fixtures and meaningful behavioral tests; Q045 near duplicate with reordered options, recurring weakness | in the first place, low-value tests, trivial assertions, fixture conventions, acceptance rates, substantial editing |
-| 63 | — | — | — | — |
+| 63 | C | O | Strict Tool Use / Schema-constrained Output: define input_schema and strict true to constrain tool inputs; distinguish structural validity from semantic accuracy | malformed output, schema-compliant, constrain, strict tool use, surrounding text, downstream processing, valid JSON |
 | 64 | — | — | — | — |
 | 65 | — | — | — | — |
 | 66 | — | — | — | — |
