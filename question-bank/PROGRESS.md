@@ -2,7 +2,7 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 65/169 — 정답 36, 오답 29 (55.4%)**
+- **현재 답안 기록: 65/169 — 정답 37, 오답 28 (56.9%)**
 - **다음 문제 번호: 66**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
@@ -85,7 +85,7 @@
 | 62 | C | X | 정답 D. Pre-generation Project Guidance: CLAUDE.md testing standards, fixtures and meaningful behavioral tests; Q045 near duplicate with reordered options, recurring weakness | in the first place, low-value tests, trivial assertions, fixture conventions, acceptance rates, substantial editing |
 | 63 | C | O | Strict Tool Use / Schema-constrained Output: define input_schema and strict true to constrain tool inputs; distinguish structural validity from semantic accuracy | malformed output, schema-compliant, constrain, strict tool use, surrounding text, downstream processing, valid JSON |
 | 64 | A | X | 정답 B. Optional Fields / Schema Design: allow omission of potentially absent values; required nullable is alternative if keys must exist. Q048 already nullable needs prompt instruction instead | fabricate, plausible-sounding, satisfy required fields, optional, omit, placeholder text, schema design change |
-| 65 | A | X | 정답 D. Cross-field Validation / Human Review: preserve stated total, calculate total independently with deterministic decimal arithmetic including applicable taxes/discounts, flag discrepancies without inventing corrections | invoice, line items, subtotal, grand total, reconcile discrepancies, proportionally, flag for human review |
+| 65 | D | O | Cross-field Validation / Human Review: preserve stated total, calculate total independently with deterministic decimal arithmetic including applicable taxes/discounts, flag discrepancies without inventing corrections | invoice, line items, subtotal, grand total, reconcile discrepancies, proportionally, flag for human review |
 | 66 | — | — | — | — |
 | 67 | — | — | — | — |
 | 68 | — | — | — | — |
