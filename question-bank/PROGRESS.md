@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 66/169 — 정답 38, 오답 28 (57.6%)**
-- **다음 문제 번호: 67**
+- **현재 답안 기록: 67/169 — 정답 39, 오답 28 (58.2%)**
+- **다음 문제 번호: 68**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 26 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 27 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -87,7 +87,7 @@
 | 64 | A | X | 정답 B. Optional Fields / Schema Design: allow omission of potentially absent values; required nullable is alternative if keys must exist. Q048 already nullable needs prompt instruction instead | fabricate, plausible-sounding, satisfy required fields, optional, omit, placeholder text, schema design change |
 | 65 | D | O | Cross-field Validation / Human Review: preserve stated total, calculate total independently with deterministic decimal arithmetic including applicable taxes/discounts, flag discrepancies without inventing corrections | invoice, line items, subtotal, grand total, reconcile discrepancies, proportionally, flag for human review |
 | 66 | D | O | Context Window Budget / Tool Definition Overhead: count document, tool definitions, system instructions, messages and output headroom; chunk/retrieve as needed; near-limit degradation is not proof of truncation | context window, consume input tokens, overhead, context limit, degradation, final third, token budget |
-| 67 | — | — | — | — |
+| 67 | A | O | Coordinator-mediated Context Passing: receive search results and explicitly include relevant sources, findings and analysis task in next subagent invocation; no automatic full context inheritance | specialized subagents, information flow, coordinator, invoke, discovered sources, context handoff, shared memory store |
 | 68 | — | — | — | — |
 | 69 | — | — | — | — |
 | 70 | — | — | — | — |
