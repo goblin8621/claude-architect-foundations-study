@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 76/169 — 정답 46, 오답 30 (60.5%)**
-- **다음 문제 번호: 77**
+- **현재 답안 기록: 77/169 — 정답 46, 오답 31 (59.7%)**
+- **다음 문제 번호: 78**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 36 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 37 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -97,7 +97,7 @@
 | 74 | A | X | 정답 C. Explicit Source Precedence Rules: historical detailed-table accuracy 90%, retain single-value schema and specify precedence; A defensible for provenance/audit, not bank key; contrast Q035 | take precedence, conflicting values, detailed specifications, historical analysis, retain, single-value schema, source location |
 | 75 | C | O | Message Batches API: same model/prompts, 50% token discount per bank, unique custom_id; Q043 near duplicate; 12h strict SLA not guaranteed with up-to-24h batch window | acceptable latency, per-token cost, concurrent connections, concatenate, asynchronous processing, satisfy constraints |
 | 76 | C | X | 정답 B. Explicit Context Passing: include relevant findings in synthesis prompt, preserve sources; no automatic context inheritance; large artifacts can be explicitly referenced | spawn, synthesize findings, context inheritance, rely on, reference identifiers, isolated context |
-| 77 | — | — | — | — |
+| 77 | D | X | 정답 B. Explicit Context Passing: subagents do not automatically inherit coordinator context; Q076 near duplicate, repeated misconception; explicit findings and source metadata | isolated context, context inheritance, relevant findings, explicitly, synthesis |
 | 78 | — | — | — | — |
 | 79 | — | — | — | — |
 | 80 | — | — | — | — |
