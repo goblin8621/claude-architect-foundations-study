@@ -2,7 +2,7 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 79/169 — 정답 47, 오답 32 (59.5%)**
+- **현재 답안 기록: 79/169 — 정답 48, 오답 31 (60.8%)**
 - **다음 문제 번호: 80**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
@@ -99,7 +99,7 @@
 | 76 | C | X | 정답 B. Explicit Context Passing: include relevant findings in synthesis prompt, preserve sources; no automatic context inheritance; large artifacts can be explicitly referenced | spawn, synthesize findings, context inheritance, rely on, reference identifiers, isolated context |
 | 77 | D | X | 정답 B. Explicit Context Passing: subagents do not automatically inherit coordinator context; Q076 near duplicate, repeated misconception; explicit findings and source metadata | isolated context, context inheritance, relevant findings, explicitly, synthesis |
 | 78 | B | O | Context Engineering / Claim-level Provenance: synthesis draft + structured source index mapping claims to URLs and excerpts; retain evidence while reducing token overhead | raw content, key insights, coherent narrative draft, proper source citations, completeness, efficiency, structured source index, map claims, relevant excerpts, accumulated context |
-| 79 | D | X | 정답 A. Structured Provenance: preserve claim-to-source metadata at every handoff; D reactive source rediscovery risks mismatched evidence, C inline citations less robust | consolidated summary, factual claims, proper citations, attribute A to B, source attribution, metadata was lost, summarization steps, separating A from B, embed, inline, relocate sources, durable provenance |
+| 79 | A | O | Structured Output Contract / Source Provenance: preserve claim-evidence mapping across summaries and validate citation fields | consolidated summary, factual claims, source attribution, metadata was lost, structured data, embed, inline, relocate, provenance |
 | 80 | — | — | — | — |
 | 81 | — | — | — | — |
 | 82 | — | — | — | — |
@@ -219,3 +219,5 @@
 - 12/14 신규 Q078 완료: B 정답, 누적 47/78 (60.3%), 다음 신규 Q079. 문제 표시 형식 개선: 영어 원문 보존, 문단/선택지 간격 및 질문 강조, 번역은 요청 시.
 
 - 12/14 Q079 신규 오답 D→A: Structured Provenance, 출처 재검색보다 모든 인계 단계에서 주장-출처 매핑을 구조화하여 보존. Q078 정답과 구분하여 복습. 누적 47/79 (59.5%), 다음 Q080.
+
+- Q079 기록 정정: 직전 D/X 기록은 선택 UI 상태와 명시 제출 답안 불일치로 발생한 기록 오류. 사용자가 제출한 메시지 A를 기준으로 A/O로 정정. 이전 오류 기록은 위에 감사 이력으로 유지하며 성적에는 미반영. 누적 48/79 (60.8%), 다음 Q080.
