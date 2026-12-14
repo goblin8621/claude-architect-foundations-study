@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 85/169 — 정답 52, 오답 33 (61.2%)**
-- **다음 문제 번호: 86**
+- **현재 답안 기록: 86/169 — 정답 52, 오답 34 (60.5%)**
+- **다음 문제 번호: 87**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 45 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 46 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -106,7 +106,7 @@
 | 83 | C | O | Tool Description Optimization: specify purpose, when preferable to Write/Bash, inputs, outputs and constraints; distinguish Q080 tool scoping | unfamiliar codebase, legacy systems, boilerplate code, repetitive tasks, refactoring, text manipulation, connected and healthy, minimal description, adoption, enhance, preferable to, clarify, expected inputs and outputs, syntax-aware |
 | 84 | B | X | 정답 D. Dynamic Task Decomposition / Adaptive Exploration: use intermediate evidence to choose next investigation tasks; fixed sequence regardless of findings is inappropriate for unknown error paths; parallel exploration useful only for sufficiently independent tasks | investigate, intermittently, components involved, trace, task decomposition, comprehensive plan, fixed sequence, upfront, regardless of, intermediate findings, simultaneously, originate, dynamically, adapt, emerge |
 | 85 | C | O | Content-aware Formatting: preserve information structure by rendering financial data as tables, news as prose, patent areas as structured lists; distinguish Q079 source provenance from final presentation | expand beyond, revenue, margins, growth rates, prose, executive briefing, bullet points, tabular clarity, narrative flow, standardize, intermediate representation, render, appropriately |
-| 86 | — | — | — | — |
+| 86 | A | X | 정답 B. Detection vs Filtering: remove suppressive reporting instruction; preserve confidence and severity tags and defer filtering. Extended thinking does not remove reporting restrictions. Q081 near duplicate, prior correct now incorrect; review priority | genuine logic errors, investigated, chose not to report, suppressed findings, remain structured, both A and B, extended thinking, confidence, severity, defer filtering, recall, enforcement |
 | 87 | — | — | — | — |
 | 88 | — | — | — | — |
 | 89 | — | — | — | — |
@@ -234,3 +234,5 @@
 - 12/14 Q084 신규 오답 B→D: Dynamic Task Decomposition / Adaptive Exploration. 간헐적 500 오류의 미확인 실행 경로를 중간 발견 근거에 따라 동적으로 추적. B의 regardless of intermediate findings는 고정 절차의 한계. 체계적 계획 자체가 문제가 아니라 새 근거에 따라 수정하지 않는 점이 문제. 병렬 조사는 독립 작업에 보완적으로 활용 가능. Q038 사전 탐색 및 적응형 계획 정답 이후 관련 개념 복습 필요. 누적 51/84 (60.7%), 다음 Q085, 남은 85문항.
 
 - 12/14 Q085 신규 정답 C: Content-aware Formatting. 재무 지표는 표, 뉴스는 서술형, 특허 분야는 구조화된 목록으로 표현하여 각 콘텐츠의 정보 구조와 전달 목적 보존. Q079 에이전트 간 출처 보존과 최종 출력 형식 구분. 누적 52/85 (61.2%), 다음 Q086, 남은 84문항.
+
+- 12/14 Q086 신규 오답 A→B: Detection vs Filtering / Enforcement. 이미 조사한 실제 버그를 보고하지 말라는 제약이 원인. Extended Thinking은 보고 제한을 제거하지 못함. 모든 발견 사항에 confidence/severity 태그를 부여하고 downstream filtering 수행. Q081 유사 문항 정답 후 재오답 발생, 최종 복습 우선 대상 추가. 누적 52/86 (60.5%), 다음 Q087, 남은 83문항.
