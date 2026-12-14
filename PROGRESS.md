@@ -244,3 +244,5 @@
 - 문제은행 Q064 오답(A→B): Optional Fields / Schema Design. 원문 정보 부재 시 필수 non-nullable 제약이 값 생성 압력을 주므로 optional로 변경. 모든 키가 필요하면 required+nullable 및 명시적 누락 처리 지시. Q048은 이미 nullable이므로 prompt 개선과 구분. Q035/Q061/Q064 스키마 표현력 취약점 반복, 추출 관련 Q024/Q035/Q048/Q054/Q058/Q059/Q061/Q063/Q064 3/9(33.3%). 2차 구간 14/24(58.3%), 누적 36/64(56.25%, 표시 56.3%).
 
 - 문제은행 Q065 오답(A→D): Cross-field Validation / Human Review. stated_total 원문 보존, calculated_total 독립 계산, 불일치 시 검토. Few-shot만으로 OCR/산술 일관성 보장 불가. 원본 정답 D는 모델 계산을 제안하지만 실제 운영은 코드 기반 십진수 계산 및 세금/할인/반올림 반영 권장. Q024/Q035/Q048/Q054/Q058/Q059/Q061/Q063/Q064/Q065 추출 관련 3/10(30%), 우선 복습 유지. 2차 구간 14/25(56%), 누적 36/65(55.4%). 일정 변경 없음.
+
+- 문제은행 Q065 정답 D: Deterministic Validation / Human Review. stated_total 원문 보존 및 calculated_total 독립 계산, 불일치 시 검토 대상으로 지정. 실제 운영은 모델 산술보다 Decimal 기반 코드 계산, 세금/할인 등 반영. 임의 금액 보정 금지. 구조화 추출 관련 Q024/Q035/Q048/Q054/Q058/Q059/Q061/Q063/Q064/Q065 4/10(40%), 스키마 표현력 취약점 유지. 2차 구간 15/25(60%), 누적 37/65(56.9%).
