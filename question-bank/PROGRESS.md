@@ -213,3 +213,5 @@
 ## 오답 재복습 기록 (2026-12-14)
 
 - Q076 복습: 사용자 B / O (정답 B), 기존 C 오답 기록 유지. Explicit Context Passing: 독립 컨텍스트, 코디네이터가 조사 결과와 출처를 명시적으로 전달; 자동 상속 오해 개선. Keywords: coordinator, delegate, spawn, synthesize findings, directly, rely on, automatic context inheritance, deposit results, isolated context. 복습 1/2 완료, 다음 복습 Q077, 다음 신규 Q078. 기존 누적 46/77 (59.7%) 유지.
+
+- Q077 복습: 사용자 B / O (정답 B), 기존 D 오답 기록 유지. Explicit Context Passing: 서브에이전트 독립 컨텍스트, 자동 상속 없음, 코디네이터가 관련 결과와 출처를 명시적으로 전달. 공유 저장소 방식은 필요 시 명시적 파일/데이터 인계로 활용 가능. Keywords: complete their tasks, spawn, synthesize the findings, reference identifiers, shared memory store, read access, brief task description, automatic context inheritance, explicitly supply. Q076~077 복습 2/2 정답 (100%), 유사 중복 문항이므로 독립 숙달로 과대 해석하지 않음. 기존 누적 46/77 (59.7%) 유지. 복습 완료, 다음 신규 Q078.
