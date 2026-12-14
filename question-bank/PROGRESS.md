@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 83/169 — 정답 51, 오답 32 (61.4%)**
-- **다음 문제 번호: 84**
+- **현재 답안 기록: 84/169 — 정답 51, 오답 33 (60.7%)**
+- **다음 문제 번호: 85**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 43 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 44 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -104,7 +104,7 @@
 | 81 | B | O | Detection vs Enforcement: report findings with confidence and severity tags, defer filtering to deterministic downstream policy; remove suppression instruction | genuine bugs, actionable feedback, false positives, flag, critical issues, definitely, uncertain, chose not to report, suppressed findings, confidence, severity, defer, downstream filtering, preserve |
 | 82 | A | X | 정답 D. Prompt Caching / Extended TTL: late batch cache misses suggest expiry of shared prefix; extend TTL to 1h, keep shared breakpoint. A sequential batches violate no-added-latency constraint; B prewarming alone does not prevent expiry; C variable prefix reduces reuse | approximately, shared system prompt, followed by, breakpoint, cache-hit rate, misses concentrated among, batch window, root cause, without adding, sequential, latency, cache prewarming, extended, TTL, default |
 | 83 | C | O | Tool Description Optimization: specify purpose, when preferable to Write/Bash, inputs, outputs and constraints; distinguish Q080 tool scoping | unfamiliar codebase, legacy systems, boilerplate code, repetitive tasks, refactoring, text manipulation, connected and healthy, minimal description, adoption, enhance, preferable to, clarify, expected inputs and outputs, syntax-aware |
-| 84 | — | — | — | — |
+| 84 | B | X | 정답 D. Dynamic Task Decomposition / Adaptive Exploration: use intermediate evidence to choose next investigation tasks; fixed sequence regardless of findings is inappropriate for unknown error paths; parallel exploration useful only for sufficiently independent tasks | investigate, intermittently, components involved, trace, task decomposition, comprehensive plan, fixed sequence, upfront, regardless of, intermediate findings, simultaneously, originate, dynamically, adapt, emerge |
 | 85 | — | — | — | — |
 | 86 | — | — | — | — |
 | 87 | — | — | — | — |
@@ -230,3 +230,5 @@
 - 12/14 Q082 신규 오답 A→D: Prompt Caching / Extended TTL. 배치 후반의 캐시 미스는 공유 접두부 캐시 만료가 주원인으로 제시되며 1h TTL로 개선. 순차 배치 분할은 without adding sequential-processing latency 조건 위반, prewarming만으로 만료 해결 불가. 공유 접두부 위치 유지, cache_read_input_tokens 모니터링. 실제 적중률 보장 없음. 신규 4연속 정답 종료. 누적 50/82 (61.0%), 다음 Q083, 남은 87문항.
 
 - 12/14 Q083 신규 정답 C: Tool Description Optimization. 정상 연결된 전문 MCP 도구의 설명에 목적, 사용 시점, 범용 도구 대비 적합성, 입출력 및 제약을 명시. 불필요한 분류기나 범용 도구 제거보다 직접적인 개선. Q080 역할별 도구 범위 제한과 구분. 누적 51/83 (61.4%), 다음 Q084, 남은 86문항.
+
+- 12/14 Q084 신규 오답 B→D: Dynamic Task Decomposition / Adaptive Exploration. 간헐적 500 오류의 미확인 실행 경로를 중간 발견 근거에 따라 동적으로 추적. B의 regardless of intermediate findings는 고정 절차의 한계. 체계적 계획 자체가 문제가 아니라 새 근거에 따라 수정하지 않는 점이 문제. 병렬 조사는 독립 작업에 보완적으로 활용 가능. Q038 사전 탐색 및 적응형 계획 정답 이후 관련 개념 복습 필요. 누적 51/84 (60.7%), 다음 Q085, 남은 85문항.
