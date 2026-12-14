@@ -2,7 +2,7 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 71/169 — 정답 42, 오답 29 (59.2%)**
+- **현재 답안 기록: 71/169 — 정답 43, 오답 28 (60.6%)**
 - **다음 문제 번호: 72**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
@@ -91,7 +91,7 @@
 | 68 | C | O | Grep / Content-based Code Search: search source contents for import patterns, distinguish Glob paths and Read inspection; dependency declaration is not actual usage | monorepo, built-in tool, dependency declaration, import-statement pattern, file contents, trace dependencies |
 | 69 | B | O | Structured State Export / Coordinator Manifest: durable validated artifacts, committed completion manifest, restore relevant state and skip completed work; Q001 near duplicate | information fidelity, context efficiency, persist, structured export, manifest, on resumption, inject relevant state |
 | 70 | A | O | Explicit Tool Dependencies / Parameter Provenance: require prior lookup_order result in process_refund description; Q049 near duplicate; server authorization and validation complementary | fabricated value, populate, prior tool call, root cause, parameter provenance, tool dependency |
-| 71 | D | X | 정답 A. Purpose-specific Tools / Explicit Contracts: split overloaded generic tool into extraction, summary, verification with independent input/output contracts; distinguish Q008 consolidation of overlapping tools | generic tool, purpose-specific tool, input and output contracts, free-text instruction, narrative summary, overloaded interface, clarified instructions |
+| 71 | A | O | Purpose-specific Tools / Explicit Contracts: split overloaded generic tool into extraction, summary, verification with independent input/output contracts; distinguish Q008 consolidation of overlapping tools | generic tool, purpose-specific tool, input and output contracts, free-text instruction, narrative summary, overloaded interface, clarified instructions |
 | 72 | — | — | — | — |
 | 73 | — | — | — | — |
 | 74 | — | — | — | — |
