@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 71/169 — 정답 43, 오답 28 (60.6%)**
-- **다음 문제 번호: 72**
+- **현재 답안 기록: 72/169 — 정답 44, 오답 28 (61.1%)**
+- **다음 문제 번호: 73**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 31 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 32 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -92,7 +92,7 @@
 | 69 | B | O | Structured State Export / Coordinator Manifest: durable validated artifacts, committed completion manifest, restore relevant state and skip completed work; Q001 near duplicate | information fidelity, context efficiency, persist, structured export, manifest, on resumption, inject relevant state |
 | 70 | A | O | Explicit Tool Dependencies / Parameter Provenance: require prior lookup_order result in process_refund description; Q049 near duplicate; server authorization and validation complementary | fabricated value, populate, prior tool call, root cause, parameter provenance, tool dependency |
 | 71 | A | O | Purpose-specific Tools / Explicit Contracts: split overloaded generic tool into extraction, summary, verification with independent input/output contracts; distinguish Q008 consolidation of overlapping tools | generic tool, purpose-specific tool, input and output contracts, free-text instruction, narrative summary, overloaded interface, clarified instructions |
-| 72 | — | — | — | — |
+| 72 | B | O | Strict Schema + Format Normalization Rules: constrain structure and types, explicitly map equivalent representations using source context; do not infer unknown icon meaning or currency | inconsistent formatting, dietary tags, format normalization, as-is, post-processing, strict output schema |
 | 73 | — | — | — | — |
 | 74 | — | — | — | — |
 | 75 | — | — | — | — |
