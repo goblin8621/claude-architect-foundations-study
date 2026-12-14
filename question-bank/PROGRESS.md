@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 86/169 — 정답 52, 오답 34 (60.5%)**
-- **다음 문제 번호: 87**
+- **현재 답안 기록: 87/169 — 정답 52, 오답 35 (59.8%)**
+- **다음 문제 번호: 88**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 46 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 47 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -107,7 +107,7 @@
 | 84 | B | X | 정답 D. Dynamic Task Decomposition / Adaptive Exploration: use intermediate evidence to choose next investigation tasks; fixed sequence regardless of findings is inappropriate for unknown error paths; parallel exploration useful only for sufficiently independent tasks | investigate, intermittently, components involved, trace, task decomposition, comprehensive plan, fixed sequence, upfront, regardless of, intermediate findings, simultaneously, originate, dynamically, adapt, emerge |
 | 85 | C | O | Content-aware Formatting: preserve information structure by rendering financial data as tables, news as prose, patent areas as structured lists; distinguish Q079 source provenance from final presentation | expand beyond, revenue, margins, growth rates, prose, executive briefing, bullet points, tabular clarity, narrative flow, standardize, intermediate representation, render, appropriately |
 | 86 | A | X | 정답 B. Detection vs Filtering: remove suppressive reporting instruction; preserve confidence and severity tags and defer filtering. Extended thinking does not remove reporting restrictions. Q081 near duplicate, prior correct now incorrect; review priority | genuine logic errors, investigated, chose not to report, suppressed findings, remain structured, both A and B, extended thinking, confidence, severity, defer filtering, recall, enforcement |
-| 87 | — | — | — | — |
+| 87 | C | X | 정답 A. Validation Feedback Loop / Error-informed Retry: send previous output and specific Pydantic error with correction instructions, revalidate with bounded retries; preprocessing is preventive, not direct recovery; preserve semantic accuracy and explicit range rules | structured data extraction, unstructured documents, validate, edge cases, gracefully, expected float, without modification, identical failures, recover from, follow-up request, eliminate variability, pre-process, reprocess, larger model tier, bounded retry |
 | 88 | — | — | — | — |
 | 89 | — | — | — | — |
 | 90 | — | — | — | — |
@@ -236,3 +236,5 @@
 - 12/14 Q085 신규 정답 C: Content-aware Formatting. 재무 지표는 표, 뉴스는 서술형, 특허 분야는 구조화된 목록으로 표현하여 각 콘텐츠의 정보 구조와 전달 목적 보존. Q079 에이전트 간 출처 보존과 최종 출력 형식 구분. 누적 52/85 (61.2%), 다음 Q086, 남은 84문항.
 
 - 12/14 Q086 신규 오답 A→B: Detection vs Filtering / Enforcement. 이미 조사한 실제 버그를 보고하지 말라는 제약이 원인. Extended Thinking은 보고 제한을 제거하지 못함. 모든 발견 사항에 confidence/severity 태그를 부여하고 downstream filtering 수행. Q081 유사 문항 정답 후 재오답 발생, 최종 복습 우선 대상 추가. 누적 52/86 (60.5%), 다음 Q087, 남은 83문항.
+
+- 12/14 Q087 신규 오답 C→A: Validation Feedback Loop / Error-informed Retry. 구체적 Pydantic 검증 오류와 기존 출력을 전달하고 수정 요청, 재검증 및 제한적 재시도. 전처리는 예방이며 이미 발생한 검증 실패의 직접 복구가 아님. 범위 값을 임의 단일 수치로 변환하지 않고 명시적 업무 규칙 또는 스키마 개선 필요. recover from, without modification, identical failures 표현 복습. 누적 52/87 (59.8%), 다음 Q088, 남은 82문항.
