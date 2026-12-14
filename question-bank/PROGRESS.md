@@ -208,3 +208,8 @@
 - 문제은행 Q060 오답(C→A): Structured Uncertainty Reporting. 입증된 결과와 이견 있는 결과를 구분하고 출처별 추정치/방법론/신뢰구간 보존. 서로 다른 불확실성을 임의 확률로 정규화하거나 가중평균하지 않음. Q011 및 06강 Q011 정답과 대비해 복습 추가. Q001~060 중간점검 35/60(58.3%), 오답 25, 10문항별 7/10,5/10,5/10,5/10,7/10,6/10. 2차 구간 13/20(65%), 1차 22/40(55%) 대비 +10%p, 중복 복습 포함. 주요 복습 Structured Output, Deterministic Enforcement, Agentic Loop, Test-driven Iteration, Uncertainty Reporting. 다음 Q061. 12/13 23:25 KST 응답, 일정 변경 없음.
 
 - 문제은행 Q070 정답 A: Explicit Tool Dependencies / Parameter Provenance. Q049 사실상 동일 문항 모두 정답. 선행 lookup_order 결과만 process_refund 입력으로 사용하도록 도구 설명에 명시, 서버 권한/소유권 검증 별도. Q065~070 6연속 정답. Q001~070 중간점검 42/70(60.0%), 오답 28. 10문항별 7/10,5/10,5/10,5/10,7/10,6/10,7/10. 1차 22/40(55%), 2차 20/30(66.7%), +11.7%p, 중복 복습 포함. 스키마 설계/생성 전 프로젝트 지침/결정론적 제어 우선 복습 유지. 다음 Q071. 일정 변경 없음.
+
+
+## 오답 재복습 기록 (2026-12-14)
+
+- Q076 복습: 사용자 B / O (정답 B), 기존 C 오답 기록 유지. Explicit Context Passing: 독립 컨텍스트, 코디네이터가 조사 결과와 출처를 명시적으로 전달; 자동 상속 오해 개선. Keywords: coordinator, delegate, spawn, synthesize findings, directly, rely on, automatic context inheritance, deposit results, isolated context. 복습 1/2 완료, 다음 복습 Q077, 다음 신규 Q078. 기존 누적 46/77 (59.7%) 유지.
