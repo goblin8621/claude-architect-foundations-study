@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 80/169 — 정답 49, 오답 31 (61.3%)**
-- **다음 문제 번호: 81**
+- **현재 답안 기록: 81/169 — 정답 50, 오답 31 (61.7%)**
+- **다음 문제 번호: 82**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 40 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 41 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -101,7 +101,7 @@
 | 78 | B | O | Context Engineering / Claim-level Provenance: synthesis draft + structured source index mapping claims to URLs and excerpts; retain evidence while reducing token overhead | raw content, key insights, coherent narrative draft, proper source citations, completeness, efficiency, structured source index, map claims, relevant excerpts, accumulated context |
 | 79 | A | O | Structured Output Contract / Source Provenance: preserve claim-evidence mapping across summaries and validate citation fields | consolidated summary, factual claims, source attribution, metadata was lost, structured data, embed, inline, relocate, provenance |
 | 80 | C | O | Tool Scoping / Role Alignment: role prompts conflict with unrestricted tool access; use role-specific allowlists and least privilege; no universal numerical selection threshold | specialized, complete set of tools, outside their specialization, primary cause, insufficient, decision complexity, reliable selection thresholds, conflict with, role description, capability, misrouted tasks, tool allowlist, least privilege |
-| 81 | — | — | — | — |
+| 81 | B | O | Detection vs Enforcement: report findings with confidence and severity tags, defer filtering to deterministic downstream policy; remove suppression instruction | genuine bugs, actionable feedback, false positives, flag, critical issues, definitely, uncertain, chose not to report, suppressed findings, confidence, severity, defer, downstream filtering, preserve |
 | 82 | — | — | — | — |
 | 83 | — | — | — | — |
 | 84 | — | — | — | — |
@@ -224,3 +224,5 @@
 
 - 12/14 Q080 신규 정답 C (명시 제출 및 UI 일치): Tool Scoping / Role Alignment, 역할과 도구 접근 범위 충돌, 최소 권한 및 도구 허용 목록. 18개 도구라는 숫자 자체가 보편적인 임계값은 아님. 누적 49/80 (61.3%), 다음 Q081.
 - Q001~080 중간점검: 49/80 (61.3%), 오답 31. 10문항별 7/10, 5/10, 5/10, 5/10, 7/10, 6/10, 7/10, 7/10. 71~80 오답 Q074, Q076, Q077; Q076~077 별도 복습 2/2 정답. Q078~080 신규 3연속 정답. 2차 구간 27/40 (67.5%), 1차 22/40 (55.0%). 남은 신규 89문항. 다음 Q081.
+
+- 12/14 Q081 신규 정답 B: Detection vs Enforcement, 과도한 보고 제한 제거, 신뢰도와 심각도 태그를 독립적으로 보존하고 후속 결정론적 정책에 필터링 위임. 신규 Q078~081 4연속 정답, 복습 포함 6연속. 누적 50/81 (61.7%), 다음 Q082. 남은 88문항.
