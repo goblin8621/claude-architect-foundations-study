@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 87/169 — 정답 52, 오답 35 (59.8%)**
-- **다음 문제 번호: 88**
+- **현재 답안 기록: 88/169 — 정답 53, 오답 35 (60.2%)**
+- **다음 문제 번호: 89**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 47 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 48 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -108,7 +108,7 @@
 | 85 | C | O | Content-aware Formatting: preserve information structure by rendering financial data as tables, news as prose, patent areas as structured lists; distinguish Q079 source provenance from final presentation | expand beyond, revenue, margins, growth rates, prose, executive briefing, bullet points, tabular clarity, narrative flow, standardize, intermediate representation, render, appropriately |
 | 86 | A | X | 정답 B. Detection vs Filtering: remove suppressive reporting instruction; preserve confidence and severity tags and defer filtering. Extended thinking does not remove reporting restrictions. Q081 near duplicate, prior correct now incorrect; review priority | genuine logic errors, investigated, chose not to report, suppressed findings, remain structured, both A and B, extended thinking, confidence, severity, defer filtering, recall, enforcement |
 | 87 | C | X | 정답 A. Validation Feedback Loop / Error-informed Retry: send previous output and specific Pydantic error with correction instructions, revalidate with bounded retries; preprocessing is preventive, not direct recovery; preserve semantic accuracy and explicit range rules | structured data extraction, unstructured documents, validate, edge cases, gracefully, expected float, without modification, identical failures, recover from, follow-up request, eliminate variability, pre-process, reprocess, larger model tier, bounded retry |
-| 88 | — | — | — | — |
+| 88 | D | O | Structured Error Handling / Retryability: return machine-readable retriable=false and customer-friendly explanation for permanent business errors; bounded retry for transient errors, idempotency for side effects | high-ambiguity, billing disputes, first-contact resolution, transient, permanent, exceed, return window, already refunded, wasted retries, plain text message, retriable, distinguish A from B, eligibility, customer-friendly, customer-facing |
 | 89 | — | — | — | — |
 | 90 | — | — | — | — |
 | 91 | — | — | — | — |
@@ -238,3 +238,5 @@
 - 12/14 Q086 신규 오답 A→B: Detection vs Filtering / Enforcement. 이미 조사한 실제 버그를 보고하지 말라는 제약이 원인. Extended Thinking은 보고 제한을 제거하지 못함. 모든 발견 사항에 confidence/severity 태그를 부여하고 downstream filtering 수행. Q081 유사 문항 정답 후 재오답 발생, 최종 복습 우선 대상 추가. 누적 52/86 (60.5%), 다음 Q087, 남은 83문항.
 
 - 12/14 Q087 신규 오답 C→A: Validation Feedback Loop / Error-informed Retry. 구체적 Pydantic 검증 오류와 기존 출력을 전달하고 수정 요청, 재검증 및 제한적 재시도. 전처리는 예방이며 이미 발생한 검증 실패의 직접 복구가 아님. 범위 값을 임의 단일 수치로 변환하지 않고 명시적 업무 규칙 또는 스키마 개선 필요. recover from, without modification, identical failures 표현 복습. 누적 52/87 (59.8%), 다음 Q088, 남은 82문항.
+
+- 12/14 Q088 신규 정답 D: Structured Error Handling / Retryability. 영구적 비즈니스 오류에 retriable=false 및 고객용 설명 제공, 일시적 기술 오류는 제한적 재시도와 backoff, 상태 변경 작업의 멱등성 고려. 자연어 오류 추론보다 명시적 구조화 신호가 적합. Q087 검증 오류 피드백과 구분. 누적 53/88 (60.2%), 다음 Q089, 남은 81문항.
