@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 69/169 — 정답 41, 오답 28 (59.4%)**
-- **다음 문제 번호: 70**
+- **현재 답안 기록: 70/169 — 정답 42, 오답 28 (60.0%)**
+- **다음 문제 번호: 71**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 29 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 30 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -90,7 +90,7 @@
 | 67 | A | O | Coordinator-mediated Context Passing: receive search results and explicitly include relevant sources, findings and analysis task in next subagent invocation; no automatic full context inheritance | specialized subagents, information flow, coordinator, invoke, discovered sources, context handoff, shared memory store |
 | 68 | C | O | Grep / Content-based Code Search: search source contents for import patterns, distinguish Glob paths and Read inspection; dependency declaration is not actual usage | monorepo, built-in tool, dependency declaration, import-statement pattern, file contents, trace dependencies |
 | 69 | B | O | Structured State Export / Coordinator Manifest: durable validated artifacts, committed completion manifest, restore relevant state and skip completed work; Q001 near duplicate | information fidelity, context efficiency, persist, structured export, manifest, on resumption, inject relevant state |
-| 70 | — | — | — | — |
+| 70 | A | O | Explicit Tool Dependencies / Parameter Provenance: require prior lookup_order result in process_refund description; Q049 near duplicate; server authorization and validation complementary | fabricated value, populate, prior tool call, root cause, parameter provenance, tool dependency |
 | 71 | — | — | — | — |
 | 72 | — | — | — | — |
 | 73 | — | — | — | — |
@@ -206,3 +206,5 @@
 - Q050 정답 D: Unique Context Matching, Edit old_string에 구별되는 주변 코드 포함하여 정확히 1회 매칭, 전체 파일 덮어쓰기보다 최소 변경. Q001~050 중간점검 29/50(58.0%), 오답 21. 10문항별 7/10,5/10,5/10,5/10,7/10. 2차 구간 7/10(70%), 오답 Q044/Q047/Q048. Batch API/Structured Handoff/사전 프로젝트 지침 개선 징후, 결정론적 제어와 구조화 데이터 추출 우선 복습 유지. 다음 Q051. 일정 변경 없음.
 
 - 문제은행 Q060 오답(C→A): Structured Uncertainty Reporting. 입증된 결과와 이견 있는 결과를 구분하고 출처별 추정치/방법론/신뢰구간 보존. 서로 다른 불확실성을 임의 확률로 정규화하거나 가중평균하지 않음. Q011 및 06강 Q011 정답과 대비해 복습 추가. Q001~060 중간점검 35/60(58.3%), 오답 25, 10문항별 7/10,5/10,5/10,5/10,7/10,6/10. 2차 구간 13/20(65%), 1차 22/40(55%) 대비 +10%p, 중복 복습 포함. 주요 복습 Structured Output, Deterministic Enforcement, Agentic Loop, Test-driven Iteration, Uncertainty Reporting. 다음 Q061. 12/13 23:25 KST 응답, 일정 변경 없음.
+
+- 문제은행 Q070 정답 A: Explicit Tool Dependencies / Parameter Provenance. Q049 사실상 동일 문항 모두 정답. 선행 lookup_order 결과만 process_refund 입력으로 사용하도록 도구 설명에 명시, 서버 권한/소유권 검증 별도. Q065~070 6연속 정답. Q001~070 중간점검 42/70(60.0%), 오답 28. 10문항별 7/10,5/10,5/10,5/10,7/10,6/10,7/10. 1차 22/40(55%), 2차 20/30(66.7%), +11.7%p, 중복 복습 포함. 스키마 설계/생성 전 프로젝트 지침/결정론적 제어 우선 복습 유지. 다음 Q071. 일정 변경 없음.
