@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 77/169 — 정답 46, 오답 31 (59.7%)**
-- **다음 문제 번호: 78**
+- **현재 답안 기록: 78/169 — 정답 47, 오답 31 (60.3%)**
+- **다음 문제 번호: 79**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 37 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 38 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -98,7 +98,7 @@
 | 75 | C | O | Message Batches API: same model/prompts, 50% token discount per bank, unique custom_id; Q043 near duplicate; 12h strict SLA not guaranteed with up-to-24h batch window | acceptable latency, per-token cost, concurrent connections, concatenate, asynchronous processing, satisfy constraints |
 | 76 | C | X | 정답 B. Explicit Context Passing: include relevant findings in synthesis prompt, preserve sources; no automatic context inheritance; large artifacts can be explicitly referenced | spawn, synthesize findings, context inheritance, rely on, reference identifiers, isolated context |
 | 77 | D | X | 정답 B. Explicit Context Passing: subagents do not automatically inherit coordinator context; Q076 near duplicate, repeated misconception; explicit findings and source metadata | isolated context, context inheritance, relevant findings, explicitly, synthesis |
-| 78 | — | — | — | — |
+| 78 | B | O | Context Engineering / Claim-level Provenance: synthesis draft + structured source index mapping claims to URLs and excerpts; retain evidence while reducing token overhead | raw content, key insights, coherent narrative draft, proper source citations, completeness, efficiency, structured source index, map claims, relevant excerpts, accumulated context |
 | 79 | — | — | — | — |
 | 80 | — | — | — | — |
 | 81 | — | — | — | — |
@@ -215,3 +215,5 @@
 - Q076 복습: 사용자 B / O (정답 B), 기존 C 오답 기록 유지. Explicit Context Passing: 독립 컨텍스트, 코디네이터가 조사 결과와 출처를 명시적으로 전달; 자동 상속 오해 개선. Keywords: coordinator, delegate, spawn, synthesize findings, directly, rely on, automatic context inheritance, deposit results, isolated context. 복습 1/2 완료, 다음 복습 Q077, 다음 신규 Q078. 기존 누적 46/77 (59.7%) 유지.
 
 - Q077 복습: 사용자 B / O (정답 B), 기존 D 오답 기록 유지. Explicit Context Passing: 서브에이전트 독립 컨텍스트, 자동 상속 없음, 코디네이터가 관련 결과와 출처를 명시적으로 전달. 공유 저장소 방식은 필요 시 명시적 파일/데이터 인계로 활용 가능. Keywords: complete their tasks, spawn, synthesize the findings, reference identifiers, shared memory store, read access, brief task description, automatic context inheritance, explicitly supply. Q076~077 복습 2/2 정답 (100%), 유사 중복 문항이므로 독립 숙달로 과대 해석하지 않음. 기존 누적 46/77 (59.7%) 유지. 복습 완료, 다음 신규 Q078.
+
+- 12/14 신규 Q078 완료: B 정답, 누적 47/78 (60.3%), 다음 신규 Q079. 문제 표시 형식 개선: 영어 원문 보존, 문단/선택지 간격 및 질문 강조, 번역은 요청 시.
