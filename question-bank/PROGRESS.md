@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 140/169 — 정답 87, 오답 53 (62.1%)**
-- **다음 문제 번호: 141**
+- **현재 답안 기록: 141/169 — 정답 87, 오답 54 (61.7%)**
+- **다음 문제 번호: 142**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 35 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 36 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -161,7 +161,7 @@
 | 138 | A | X | 정답 B. Validation Retry vs Missing Source Evidence: retry with validation feedback repairs representation errors when facts exist; missing co-authors require authorized retrieval, explicit missing state or review, not repeated retries; distinguish LEAST effective | automatic retries, validation failure, appended, resolve, least effective, nested object, flat array, co-authors, et al., external document, locale-formatted, evidence availability, representation error, missing information, normalization, hallucination |
 | 139 | C | O | Selective Delegation / Coordinator Direct Execution: answer straightforward summaries from existing coordinator context, reserve subagents for specialized research, parallel work and complex analysis; eliminate unnecessary invocation rather than optimize its overhead | production monitoring, follow-up queries, consistently, investigation reveals, spawn, accumulated findings, orchestrating, pregenerate, overhead, straightforward, existing context, reserving A for B, invocation, on demand, selective delegation, routing policy, latency |
 | 140 | D | O | Incremental Codebase Exploration / Just-in-time Context Retrieval: Grep high-signal authentication entry points, Read relevant files, incrementally follow imports and function calls to map actual execution paths; avoid exhaustive reading and unnecessary parallel delegation | developer productivity, unfamiliar codebase, legacy systems, boilerplate code, authentication, authorization, exploration strategy, respecting context limits, entry point, simultaneously, incrementally, locate, follow imports, function calls, execution path, dependency tracing, just-in-time retrieval |
-| 141 | — | — | — | — |
+| 141 | C | X | 정답 A. Direct Execution vs Plan Mode: small, clearly scoped single-file conditional change requires no separate planning; verify with focused tests; plan for ambiguity and broad dependencies | conditional statement, existing function, single file, direct execution, extended thinking, thorough reasoning, implementation strategy, reservation flow |
 | 142 | — | — | — | — |
 | 143 | — | — | — | — |
 | 144 | — | — | — | — |
@@ -359,3 +359,5 @@
 
 - 12/16 Q140 신규 정답 D: Incremental Codebase Exploration / Just-in-time Context Retrieval. Grep으로 인증 진입점 검색, 관련 파일 Read, import 및 함수 호출을 점진적으로 추적하여 실제 실행 흐름과 인증·인가 아키텍처 파악. 전체 파일 읽기 및 불필요한 병렬 위임 회피. Q089·125·139 관련 개념. 누적 87/140 (62.1%), 다음 Q141, 남은 29문항.
 - Q001~140 중간점검: 정답 87, 오답 53, 정답률 62.1%. 10문항별 정답 수 7,5,5,5,7,6,7,7,6,8,5,5,6,8. Q131~140 정답 8/10, 오답 Q134(tool input_schema), Q138(missing evidence vs retry). 최근 20문항 14/20(70%). 구조화된 추출 및 검증 오류와 원본 근거 부족 구분 우선 복습. 기존 일정 임의 변경 없음.
+
+- 12/16 Q141 신규 오답 C→A: Direct Execution vs Plan Mode. 단일 파일 내 기존 함수에 조건문 하나를 추가하는 명확하고 국소적인 변경은 직접 실행이 적절. 복잡한 설계 및 광범위한 의존성 분석이 필요한 경우 Plan Mode 사용. 미래·현재·과거 날짜의 집중 테스트 수행. Q139 불필요한 위임 방지와 연결. 누적 87/141 (61.7%), 다음 Q142, 남은 28문항.
