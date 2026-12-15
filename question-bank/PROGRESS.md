@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 114/169 — 정답 70, 오답 44 (61.4%)**
-- **다음 문제 번호: 115**
+- **현재 답안 기록: 115/169 — 정답 71, 오답 44 (61.7%)**
+- **다음 문제 번호: 116**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 9 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 10 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -135,7 +135,7 @@
 | 112 | D | X | 정답 B. Stateless API / Conversation History Management: pass relevant accumulated user, assistant and tool messages or maintain SDK sessions; no default two-turn memory limit; sensitive verification state enforced by backend | stateless, stateful, conversation history, subsequent requests, multi-step process, verification, identity verification, as if, earlier exchange, memory retention, by default, explicit configuration, accumulated history, application state, auditability |
 | 113 | A | O | Outcome-oriented Delegation / Subagent Autonomy: specify research objectives and measurable quality criteria, allow adaptable search strategies within scope and permissions; avoid over-prescriptive procedures and vague delegation | step-by-step instructions, specify, insufficient results, alternative approaches, emerging topics, tangential sources, surface, adaptability, research objectives, quality criteria, coverage breadth, source diversity, recency, rather than, prescribe, procedural steps, fallback directives, predetermined, exploratory, autonomy |
 | 114 | B | X | 정답 D. MCP Prompts / Slash Commands: MCP prompts exposed as user-invoked /mcp__server__prompt commands with arguments; distinguish model-controlled tools, application-controlled resources and user-controlled prompts | expose, in addition to, accessible, prepended, system-level context, tool registry, invoke automatically, surfaced, @-mentionable, fetched, slash command, arguments, workflow template, namespace, user-controlled, model-controlled |
-| 115 | — | — | — | — |
+| 115 | B | O | Iterative Research / Gap-driven Re-delegation: coordinator evaluates synthesis gaps, delegates targeted follow-up research to specialized agents, repeats synthesis before reporting; bounded rounds, completion criteria and traceability; Q094 same concept correct | synthesis, initial pass, flag, remain unanswered, relevant information, subtopics, proceed directly to, incomplete coverage, research completeness, initial breadth, evaluate for gaps, re-delegate, targeted queries, invoke again, autonomously, fill knowledge gaps, iterative refinement, completion criteria, traceability |
 | 116 | — | — | — | — |
 | 117 | — | — | — | — |
 | 118 | — | — | — | — |
@@ -299,3 +299,5 @@
 - 12/15 Q113 신규 정답 A: Outcome-oriented Delegation / Subagent Autonomy. 상세 검색 절차 강제 대신 연구 목표·커버리지·출처 다양성·최신성 등 평가 가능한 품질 기준을 정의하고 서브에이전트가 전략을 적응적으로 결정하도록 위임. 모호한 목표만 제공하거나 고정된 fallback을 추가하는 방식과 구분. 작업 범위와 권한 제약 유지. 누적 70/113 (61.9%), 다음 Q114, 남은 56문항.
 
 - 12/15 Q114 신규 오답 B→D: MCP Prompts / Slash Commands. 문제은행 기준 MCP Prompts는 /mcp__server__prompt 형태의 사용자 호출 명령으로 제공되고 인자 전달 가능. Tools는 model-controlled tool calls, Resources는 application-controlled 참고 데이터 및 @ 참조, Prompts는 user-controlled 재사용 템플릿. 프롬프트와 도구 등록 목록 혼동 주의. 누적 70/114 (61.4%), 다음 Q115, 남은 55문항.
+
+- 12/15 Q115 신규 정답 B: Iterative Research / Gap-driven Re-delegation. 코디네이터가 종합 결과를 요구사항과 비교하여 정보 공백 식별, 전문 검색·문서 분석 에이전트에 목표를 좁힌 추가 조사 재위임, 재종합 후 보고서 생성. 역할 경계와 추적성 유지, 완료 기준·반복 횟수·비용 제한 적용. Q094 동일 개념 모두 정답. Q113 개별 자율성과 Q115 전체 조사 조율 구분. 누적 71/115 (61.7%), 다음 Q116, 남은 54문항.
