@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 125/169 — 정답 78, 오답 47 (62.4%)**
-- **다음 문제 번호: 126**
+- **현재 답안 기록: 126/169 — 정답 78, 오답 48 (61.9%)**
+- **다음 문제 번호: 127**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 20 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 21 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -146,7 +146,7 @@
 | 123 | B | O | Hierarchical Instructions / Scoped Configuration: keep shared rules in root CLAUDE.md and component-specific guidance in nested scoped files; explicitly document exceptions and avoid irrelevant context; contrast Q118 file references and Q119 hooks | repository-wide, root directory, expectations, additional requirements, financial fields, conflict with, general preference, guidance, without burdening, unrelated work, elsewhere, broadly applicable, scoped instruction file, relevant directory, hierarchical, nested, override, regardless of |
 | 124 | A | O | Managed Code Review / REVIEW.md: root review-specific skip rules for CI-enforced lint and generated code, concrete line-level evidence for rendering defects; preserve genuine logic bug detection; distinguish GitHub Actions prompt and CLAUDE.md | managed code review, unwanted noise, CI-enforced, linter, automatically generated, rendering helper, intentional conventions, resemble, anti-pattern, genuine logic bugs, preserving detection, skip rules, verification requirement, cite a specific line, demonstrate, suppress, stricter evidence requirements |
 | 125 | A | O | Targeted Codebase Exploration / Just-in-time Context Retrieval: Grep distinctive error text then Read matching files and trace call paths; Glob searches file paths, avoid exhaustive reads | unfamiliar, codebase, production logs, entity version mismatch, responsible source code, locate, exploration approach, distinctive text, matching files, associated with, systematically, literal string, call path, content search, file pattern, targeted retrieval, just-in-time context |
-| 126 | — | — | — | — |
+| 126 | A | X | 정답 C. Agentic Loop Limits / Budget Enforcement: use claude -p --max-turns 10 --max-budget-usd 2.00 to enforce independent per-invocation limits; cheaper model reduces unit cost but does not cap total cost; distinguish external timeout and tool permissions | invocation, per-invocation, extensive, agentic loop, iterate, abort, fixed iteration count, cap, enforce, surrounding job runner, rather than, less expensive, per-call cost, spending, explicitly allowed, non-interactive mode, budget enforcement |
 | 127 | — | — | — | — |
 | 128 | — | — | — | — |
 | 129 | — | — | — | — |
@@ -324,3 +324,5 @@
 - 12/15 Q124 신규 정답 A: Managed Code Review / REVIEW.md. 관리형 GitHub App 리뷰는 루트 REVIEW.md에 CI 린터 중복 검사 및 생성 파일 제외 규칙, 렌더링 결함의 구체적 코드 라인 근거 요구를 정의. 실제 결함 탐지 유지. GitHub Actions prompt 및 일반 CLAUDE.md와 구분. Q110 few-shot 일반화와 별개 개념. Q121~124 4연속 정답. 누적 77/124 (62.1%), 다음 Q125, 남은 45문항.
 
 - 12/15 Q125 신규 정답 A: Targeted Codebase Exploration / Just-in-time Context Retrieval. 고유 오류 문자열을 Grep으로 검색 후 일치 파일만 Read 및 호출 경로 추적. Glob은 파일 이름·경로 패턴 검색. 전체 파일 읽기 및 넓은 간접 검색보다 효율적. Q121~125 5연속 정답. 누적 78/125 (62.4%), 다음 Q126, 남은 44문항.
+
+- 12/15 Q126 신규 오답 A→C: Agentic Loop Limits / Budget Enforcement. claude -p --max-turns 10 --max-budget-usd 2.00 으로 실행당 턴 수 및 API 비용을 독립적으로 제한. 저렴한 모델은 평균 단가를 줄이지만 총비용 상한을 강제하지 못함. 외부 CI timeout 및 permission-mode와 구분. 제한 도달 시 미완료 리뷰를 정상 완료와 구분. Q119 결정적 강제와 연결. 누적 78/126 (61.9%), 다음 Q127, 남은 43문항.
