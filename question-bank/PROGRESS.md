@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 100/169 — 정답 63, 오답 37 (63.0%)**
-- **다음 문제 번호: 101**
+- **현재 답안 기록: 101/169 — 정답 63, 오답 38 (62.4%)**
+- **다음 문제 번호: 102**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 60 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 61 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -121,7 +121,7 @@
 | 98 | A | O | Confidence Calibration / Risk-based Human Review: field-level confidence scores calibrated on labeled validation data; allocate limited 20% review capacity to highest estimated error risk; distinguish schema validity from semantic accuracy | semantic errors, structural validity, semantic accuracy, duration, ingredient quantity, reviewer capacity, allocate, field-level, confidence score, calibrate, threshold, labeled validation set, formatting anomalies, randomly sample, prioritize, explicitly marked |
 | 99 | A | O | Context Isolation / Subagent Delegation: focused investigations in separate context windows, return concise evidence with file paths and untested branches; main agent coordinates and preserves high-level understanding; resets and selective retrieval are complementary | untested code paths, legacy payment processing, spanning, noticeably, less accurate, previously discussed, trace, spawn subagents, coordinate findings, high-level understanding, selectively, scratchpad, context reset, sole reference, context isolation, concise findings |
 | 100 | A | O | MCP Tool Discovery / Multi-server Integration: tools from configured servers available in unified environment subject to permissions; discovery and tool invocation distinct; server namespace and least privilege; simultaneous availability not necessarily parallel execution | configured, git operations, ticket management, across servers, discovered, connection time, available simultaneously, sequentially, routing, tool name prefix, most relevant, specify, at a time, least privilege, tool discovery |
-| 101 | — | — | — | — |
+| 101 | A | X | 정답 C. Subagent Invocation / Tool Permissions: AgentDefinition registers subagents but actual delegation requires Agent (formerly Task) tool access; correct reasoning with no execution indicates missing invocation capability; verify tool calls and results | AgentDefinition, tool restrictions, correctly reasons, delegate, execution, ever occurs, proceed as if, explicitly list, context forwarding, invocation, spawn, formerly named, truncated, allowed tools, most likely cause |
 | 102 | — | — | — | — |
 | 103 | — | — | — | — |
 | 104 | — | — | — | — |
@@ -269,3 +269,5 @@
 
 - 12/15 Q100 신규 정답 A: MCP Tool Discovery / Multi-server Integration. 연결된 여러 MCP 서버의 도구를 권한 범위 안에서 통합 사용, 서버별 네임스페이스와 최소 권한 적용. 동시에 사용 가능함과 실제 병렬 호출 구분. Q098~100 3연속 정답. 누적 63/100 (63.0%), 다음 Q101, 남은 69문항.
 - Q001~100 중간점검: 정답 63, 오답 37, 정답률 63.0%. 10문항별 7/10,5/10,5/10,5/10,7/10,6/10,7/10,7/10,6/10,8/10. Q091~100 오답 Q096 (Requirements Discovery vs Plan Mode), Q097 (Idempotency Key / Ambiguous Outcome Recovery). Q001~040 22/40 (55.0%), Q041~100 41/60 (68.3%). Q076~077 복습 2/2 별도. 순차 풀이 100/169 진행 중, 모의시험 일정은 사용자 지시에 따름.
+
+- 12/15 Q101 신규 오답 A→C: Subagent Invocation / Tool Permissions. AgentDefinition 등록과 실제 Agent(구 Task) 도구 호출 권한 구분. 위임 판단은 정상이나 실행이 전혀 없으므로 프롬프트 설명 부족보다 allowedTools의 Agent 누락이 문제은행 기준 정답. 실제 환경에서는 권한 모드 및 도구 호출/결과 로그 확인. 누적 63/101 (62.4%), 다음 Q102, 남은 68문항.
