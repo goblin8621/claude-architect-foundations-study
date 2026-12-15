@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 135/169 — 정답 83, 오답 52 (61.5%)**
-- **다음 문제 번호: 136**
+- **현재 답안 기록: 136/169 — 정답 84, 오답 52 (61.8%)**
+- **다음 문제 번호: 137**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 30 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 31 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -156,7 +156,7 @@
 | 133 | C | O | Explicit Completion and Stopping Criteria: respond when resolved or clear next action exists; avoid redundant tool calls and non-retriable retries; escalate when authorized resolution impossible; distinguish semantic stopping from hard execution limits | routine request, required facts, unnecessary tool calls, non-retriable, business-policy error, completion criteria, stopping criteria, once, resolved, clear next action, authorized resolution, escalate, redundant, premature response, termination condition, decision boundary |
 | 134 | D | X | 정답 C. Structured Data Extraction / Schema Compliance: define tool input_schema and consume structured tool_use.input; validate schema and business rules before downstream delivery; prompt-only JSON, prefill and parsing retries are weaker; strict tool use can strengthen compliance | structured data extraction, unstructured documents, validate, strictly conform to, schema compliance, downstream systems, malformed, non-conformant, pre-fill, opening brace, append, parse, re-prompt, input parameters, required properties, deterministic validation |
 | 135 | B | O | MCP Server Configuration / Scope Management: project scope .mcp.json for shared team integrations; local or user scope ~/.claude.json for personal integrations; local is current project only, user spans projects; distinguish settings.json | shared, venue lookup, experimental, personally, configuration approach, scope, project-level, user-level, repository-specific, version-controlled, team-wide, contributor, precedence, personal integration, server approval |
-| 136 | — | — | — | — |
+| 136 | C | O | Content-aware Formatting / Format-aware Synthesis: render financial data as tables, news as prose and technology categories as structured lists; preserve evidence and uncertainty; distinguish internal representation from final presentation; Q085 same concept | specialized data sources, revenue, margin, growth rate, prose, recent developments, executive briefing, bullet points, tabular clarity, narrative flow, standardize, inline citations, render, appropriately, intermediate representation, content-aware formatting, format-aware synthesis |
 | 137 | — | — | — | — |
 | 138 | — | — | — | — |
 | 139 | — | — | — | — |
@@ -345,3 +345,5 @@
 - 12/15 Q134 신규 오답 D→C: Structured Data Extraction / Schema Compliance. 대상 JSON Schema를 tool input_schema로 정의하고 구조화된 tool_use.input을 확보, 애플리케이션에서 스키마 및 업무 규칙 검증 후 downstream 전달. 프롬프트에 형식 명시, prefill, JSON 파싱 재시도보다 안정적. 일반 tool use의 스키마 준수를 절대 보장한다고 가정하지 않으며 지원 환경에서 strict tool use 활용. Q109·121·130 관련 개념 복습. 누적 82/134 (61.2%), 다음 Q135, 남은 35문항.
 
 - 12/15 Q135 신규 정답 B: MCP Server Configuration / Scope Management. 팀 공유 서버는 프로젝트 루트 .mcp.json의 project scope, 개인 실험 서버는 ~/.claude.json의 local 또는 user scope. local은 현재 프로젝트만, user는 모든 프로젝트에서 개인 사용. 설정 파일과 공유 범위를 구분. 누적 83/135 (61.5%), 다음 Q136, 남은 34문항.
+
+- 12/15 Q136 신규 정답 C: Content-aware Formatting / Format-aware Synthesis. 종합 단계에서 재무 데이터는 표, 뉴스는 산문, 기술 분야는 구조화된 목록으로 표현. 내부 공통 데이터 형식과 최종 표현 형식 구분, 출처·근거·불확실성 보존. Q085 동일 개념 모두 정답. Q135~136 2연속 정답. 누적 84/136 (61.8%), 다음 Q137, 남은 33문항.
