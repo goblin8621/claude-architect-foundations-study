@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 118/169 — 정답 73, 오답 45 (61.9%)**
-- **다음 문제 번호: 119**
+- **현재 답안 기록: 119/169 — 정답 73, 오답 46 (61.3%)**
+- **다음 문제 번호: 120**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 13 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 14 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -139,7 +139,7 @@
 | 116 | D | O | Existing MCP Integration vs Custom MCP Development: reuse existing Jira MCP for standard ticket data, discoverable tools and current authoritative source; validate capabilities and least-privilege read access; custom integration only when specialized requirements justify it | cross-reference, acceptance criteria, recent comments, manually, copying and pasting, standard ticket data, directly, authentication headers, wrapping an API, specifically designed, existing integration, expose, discoverable tools, metadata, authoritative source, least privilege, maintenance overhead |
 | 117 | B | O | Semantic Escalation Criteria / Human-in-the-loop: escalate on explicit human request, required policy exception, or inability to make meaningful progress; fixed retry counts and sentiment are supplementary signals, not sufficient decision criteria | escalation logic, trigger, reliably, genuinely, human intervention, rules engine, customer segments, judgment calls, policy exceptions, meaningful progress, consecutive, resolve, reasonable attempt, sentiment analysis, frustration indicators, exclamation marks, exceed a threshold, human-in-the-loop |
 | 118 | B | X | 정답 A. Targeted File References vs Persistent Project Instructions: use @ references for known authoritative code examples in a one-off task; avoid unnecessary CLAUDE.md changes, natural language summaries and redundant exploration | established patterns, database transactions, audit logging, exemplify, identified, one-off, well-documented, additional, project-level, concrete code examples, convention, directly, persistent instructions, targeted context, explore |
-| 119 | — | — | — | — |
+| 119 | A | X | 정답 D. Deterministic Enforcement vs Probabilistic Instructions: PostToolUse command hook with Edit/Write matcher automatically runs Prettier; skills, CLAUDE.md, path-scoped rules and prompt checks rely on model compliance; surface formatter failures | indentation, formatting, despite this, inconsistent, trailing comma, emphasis, violation, eliminate, ensure, consistently, dedicated skill, prompt-based check, path-scoped, matcher, modify, deterministic, probabilistic, enforcement |
 | 120 | — | — | — | — |
 | 121 | — | — | — | — |
 | 122 | — | — | — | — |
@@ -307,3 +307,5 @@
 - 12/15 Q117 신규 정답 B: Semantic Escalation Criteria / Human-in-the-loop. 고객의 명시적 상담원 요청, 정책 예외 필요, 의미 있는 해결 진전 불가능의 세 조건을 중심으로 이관 판단. 고정 도구 호출 실패 횟수 및 감정 분석은 보조 지표이며 단독 기준으로 부족. Q108 부분 해결과 연계. Q115~117 3연속 정답. 누적 73/117 (62.4%), 다음 Q118, 남은 52문항.
 
 - 12/15 Q118 신규 오답 B→A: Targeted File References vs Persistent Project Instructions. 이미 확인된 구현 파일을 일회성 작업에 @ 참조로 직접 제공. 기존 규칙은 위키에 문서화되어 영구 CLAUDE.md 수정 불필요. 자연어 요약은 세부사항 누락 가능, 추가 탐색은 불필요. one-off, identified, no additional project-level documentation 단서 우선 확인. 누적 73/118 (61.9%), 다음 Q119, 남은 51문항.
+
+- 12/15 Q119 신규 오답 A→D: Deterministic Enforcement vs Probabilistic Instructions. Edit|Write 매처를 사용하는 PostToolUse command hook으로 파일 생성·수정 직후 Prettier 자동 실행. CLAUDE.md, Skills, path-scoped rules, prompt-based Stop hook은 모델 판단·준수에 의존. ensure/all/eliminate 단서에 주목. 포매터 실패는 명시적으로 처리하며 CI 검증도 보완 가능. 누적 73/119 (61.3%), 다음 Q120, 남은 50문항.
