@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 98/169 — 정답 61, 오답 37 (62.2%)**
-- **다음 문제 번호: 99**
+- **현재 답안 기록: 99/169 — 정답 62, 오답 37 (62.6%)**
+- **다음 문제 번호: 100**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 58 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 59 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -119,7 +119,7 @@
 | 96 | B | X | 정답 A. Requirements Discovery / Interview-driven Development: elicit missing requirements (invalidation, consistency, failure modes) before plan mode and implementation; distinguish what to build from how to build | caching layer, speed up, rough idea, production caching, considerations, robust implementation, iterative workflow, interview, surface, invalidation strategies, consistency guarantees, failure modes, minimal request, specification, TBD, uncertain areas, requirements elicitation |
 | 97 | C | X | 정답 B. Idempotency Key / Ambiguous Outcome Recovery: check status associated with the original idempotency key before retrying; prevent duplicate refunds, do not claim unverified success or rely on reconciliation; distinguish Q088 transient errors from ambiguous side-effecting operations | time out, determine whether, naive retry, issue a refund, duplicate refund, unnecessarily, ambiguous outcome, idempotency, retrieve the status, associated with, reconciliation, transient failure, side effect, escalate |
 | 98 | A | O | Confidence Calibration / Risk-based Human Review: field-level confidence scores calibrated on labeled validation data; allocate limited 20% review capacity to highest estimated error risk; distinguish schema validity from semantic accuracy | semantic errors, structural validity, semantic accuracy, duration, ingredient quantity, reviewer capacity, allocate, field-level, confidence score, calibrate, threshold, labeled validation set, formatting anomalies, randomly sample, prioritize, explicitly marked |
-| 99 | — | — | — | — |
+| 99 | A | O | Context Isolation / Subagent Delegation: focused investigations in separate context windows, return concise evidence with file paths and untested branches; main agent coordinates and preserves high-level understanding; resets and selective retrieval are complementary | untested code paths, legacy payment processing, spanning, noticeably, less accurate, previously discussed, trace, spawn subagents, coordinate findings, high-level understanding, selectively, scratchpad, context reset, sole reference, context isolation, concise findings |
 | 100 | — | — | — | — |
 | 101 | — | — | — | — |
 | 102 | — | — | — | — |
@@ -261,3 +261,5 @@
 - 12/15 Q097 신규 오답 C→B: Idempotency Key / Ambiguous Outcome Recovery. 환불 요청 수신 이후 timeout은 실패를 확정하지 못하므로 동일 멱등성 키 기반 상태 조회 후 안전하게 재시도. 중복 환불 사후 대사보다 예방 우선, 미확인 처리 결과를 고객에게 확정 안내하지 않음. Q088 일시적 오류 재시도와 상태 변경 작업의 안전성 구분. 누적 60/97 (61.9%), 다음 Q098, 남은 72문항.
 
 - 12/15 Q098 신규 정답 A: Confidence Calibration / Risk-based Human Review. JSON Schema 통과 후 의미적 오류를 필드별 신뢰도 및 labeled validation set 보정으로 선별, 20% 검토 역량을 위험도 높은 결과에 집중. 모델 자기보고 신뢰도와 실제 정확도 구분, 정기 재보정. Q087 구조적 검증 실패 및 Q086 confidence/severity 태그와 구분. 누적 61/98 (62.2%), 다음 Q099, 남은 71문항.
+
+- 12/15 Q099 신규 정답 A: Context Isolation / Subagent Delegation. 45개 파일 조사 중 컨텍스트 품질 저하를 해결하기 위해 테스트 파일 탐색, 환불 의존성 추적, 미검증 분기 분석을 독립 컨텍스트 서브에이전트에 위임. 파일 경로·심볼·분기·근거 등 간결한 결과 반환, 메인 에이전트는 전체 이해와 결과 조율 유지. Q089 동적 검색, Q093 병렬 처리, Q095 구조화 상태 저장과 구분. 누적 62/99 (62.6%), 다음 Q100, 남은 70문항.
