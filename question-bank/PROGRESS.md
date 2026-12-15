@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 145/169 — 정답 89, 오답 56 (61.4%)**
-- **다음 문제 번호: 146**
+- **현재 답안 기록: 146/169 — 정답 89, 오답 57 (61.0%)**
+- **다음 문제 번호: 147**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 40 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 41 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -166,7 +166,7 @@
 | 143 | A | X | 정답 B. Bare Mode / System Prompt Extension: bypass automatic discovery and explicitly append root CLAUDE.md while retaining default system prompt; distinguish replacement and cache reuse; verify required security hooks and integrations | initialize, profiling, automatically discovering, nested, monorepo, startup time, enforce, replace, append, invocation |
 | 144 | C | O | Explicit Reporting Criteria / Actionability vs Confidence: distinguish reportable defects and security issues from minor style preferences and accepted local patterns; explicit criteria address root cause without extra infrastructure | dismiss, not worth addressing, technically accurate, minor style preferences, explicit reporting criteria, accepted local patterns, genuine issues, actionable feedback, developer acceptance, infrastructure complexity |
 | 145 | C | X | 정답 B. Ownership Boundaries / Shared Interface Contracts: define nonoverlapping responsibilities, common event schema and naming, persistence interface and deliverables before delegation; validate integration; sequential execution alone does not solve conflicting assumptions | audit logging, authentication flows, database persistence, broad instruction, incompatible, assumption, ownership boundary, shared event contract, required deliverables, delegation |
-| 146 | — | — | — | — |
+| 146 | C | X | 정답 A. Context Engineering / Claim-level Provenance: pass synthesis draft plus structured claim-to-URL and excerpt index; preserve evidence efficiently; post-processing citation reconstruction risks mismatches; Q078 related repeated concept | raw content, key insights, coherent, narrative draft, proper source citations, completeness, efficiency, relevant excerpts, structured source index, post-processing pipeline, accumulated context |
 | 147 | — | — | — | — |
 | 148 | — | — | — | — |
 | 149 | — | — | — | — |
@@ -371,3 +371,5 @@
 - 12/16 Q144 신규 정답 C: Explicit Reporting Criteria / Actionability vs Confidence. 실제 버그·보안·안정성·데이터 손실 위험과 사소한 스타일 및 허용 패턴을 명시적으로 구분해 보고 잡음 감소. 높은 confidence가 높은 actionability를 의미하지 않음. Q046 동일 핵심 개념 정답 유지. 누적 89/144 (61.8%), 다음 Q145, 남은 25문항.
 
 - 12/16 Q145 신규 오답 C→B: Ownership Boundaries / Shared Interface Contracts. 위임 전에 비중첩 책임·공유 이벤트 스키마 및 명명 규칙·영속성 인터페이스·필수 산출물과 테스트를 정의하고 완료 후 통합 검증. 순차 실행만으로 책임 및 계약 불명확성 해결 불가. 누적 89/145 (61.4%), 다음 Q146, 남은 24문항.
+
+- 12/16 Q146 신규 오답 C→A: Context Engineering / Claim-level Provenance. 3K 종합 초안과 주장별 출처 URL·발췌문 색인을 전달해 전체 원본 120K 전달 없이 근거와 인용 추적성 보존. 사후 출처 매칭은 원래 근거 손실 및 불일치 위험. Q078 유사 문항 정답 이후 재오답; Q079·142의 출처 메타데이터와 함께 복습. 누적 89/146 (61.0%), 다음 Q147, 남은 23문항.
