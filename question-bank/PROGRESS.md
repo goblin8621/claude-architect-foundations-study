@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 99/169 — 정답 62, 오답 37 (62.6%)**
-- **다음 문제 번호: 100**
+- **현재 답안 기록: 100/169 — 정답 62, 오답 38 (62.0%)**
+- **다음 문제 번호: 101**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 59 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 60 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -120,7 +120,7 @@
 | 97 | C | X | 정답 B. Idempotency Key / Ambiguous Outcome Recovery: check status associated with the original idempotency key before retrying; prevent duplicate refunds, do not claim unverified success or rely on reconciliation; distinguish Q088 transient errors from ambiguous side-effecting operations | time out, determine whether, naive retry, issue a refund, duplicate refund, unnecessarily, ambiguous outcome, idempotency, retrieve the status, associated with, reconciliation, transient failure, side effect, escalate |
 | 98 | A | O | Confidence Calibration / Risk-based Human Review: field-level confidence scores calibrated on labeled validation data; allocate limited 20% review capacity to highest estimated error risk; distinguish schema validity from semantic accuracy | semantic errors, structural validity, semantic accuracy, duration, ingredient quantity, reviewer capacity, allocate, field-level, confidence score, calibrate, threshold, labeled validation set, formatting anomalies, randomly sample, prioritize, explicitly marked |
 | 99 | A | O | Context Isolation / Subagent Delegation: focused investigations in separate context windows, return concise evidence with file paths and untested branches; main agent coordinates and preserves high-level understanding; resets and selective retrieval are complementary | untested code paths, legacy payment processing, spanning, noticeably, less accurate, previously discussed, trace, spawn subagents, coordinate findings, high-level understanding, selectively, scratchpad, context reset, sole reference, context isolation, concise findings |
-| 100 | — | — | — | — |
+| 100 | C | X | 정답 A. MCP Tool Discovery / Cross-server Tool Access: connected servers expose permitted tools to same workflow; distinguish discovery from selection and simultaneous availability from simultaneous execution; least privilege and deferred loading caveats | configured, Git operations, ticket management, across these servers, discovered, at connection time, available simultaneously, sequentially, routing calls, name prefixes, most relevant, loads only, specify, at a time, least privilege |
 | 101 | — | — | — | — |
 | 102 | — | — | — | — |
 | 103 | — | — | — | — |
@@ -263,3 +263,6 @@
 - 12/15 Q098 신규 정답 A: Confidence Calibration / Risk-based Human Review. JSON Schema 통과 후 의미적 오류를 필드별 신뢰도 및 labeled validation set 보정으로 선별, 20% 검토 역량을 위험도 높은 결과에 집중. 모델 자기보고 신뢰도와 실제 정확도 구분, 정기 재보정. Q087 구조적 검증 실패 및 Q086 confidence/severity 태그와 구분. 누적 61/98 (62.2%), 다음 Q099, 남은 71문항.
 
 - 12/15 Q099 신규 정답 A: Context Isolation / Subagent Delegation. 45개 파일 조사 중 컨텍스트 품질 저하를 해결하기 위해 테스트 파일 탐색, 환불 의존성 추적, 미검증 분기 분석을 독립 컨텍스트 서브에이전트에 위임. 파일 경로·심볼·분기·근거 등 간결한 결과 반환, 메인 에이전트는 전체 이해와 결과 조율 유지. Q089 동적 검색, Q093 병렬 처리, Q095 구조화 상태 저장과 구분. 누적 62/99 (62.6%), 다음 Q100, 남은 70문항.
+
+- 12/15 Q100 신규 오답 C→A: MCP Tool Discovery / Cross-server Tool Access. 여러 연결 서버의 허용 도구를 동일 워크플로에서 활용 가능. 도구 탐색과 선택, 동시 사용 가능성과 동시 실행 구분. 권한·필터링·지연 로딩에 따라 실제 모델 노출 범위 달라질 수 있음. 최소 권한 적용. 누적 62/100 (62.0%), 다음 Q101, 남은 69문항.
+- Q001~100 중간점검: 62/100 (62.0%), 오답 38. 10문항별 7/10,5/10,5/10,5/10,7/10,6/10,7/10,7/10,6/10,7/10. Q091~100 오답 Q096 (Requirements Discovery), Q097 (Idempotency Key), Q100 (MCP Tool Discovery). Q041~100 40/60 (66.7%), Q001~040 22/40 (55.0%). Q076~077 복습 2/2 별도 유지. 순차 풀이 계속 진행, 모의시험 미응시, 기존 일정 변경 없음.
