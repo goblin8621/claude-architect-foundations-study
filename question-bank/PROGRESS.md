@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 105/169 — 정답 65, 오답 40 (61.9%)**
-- **다음 문제 번호: 106**
+- **현재 답안 기록: 106/169 — 정답 65, 오답 41 (61.3%)**
+- **다음 문제 번호: 107**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 0 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 1 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -126,7 +126,7 @@
 | 103 | A | O | Indirect Prompt Injection / Trust Boundary: label retrieved documents as untrusted reference data, use as evidence not instructions or tool authorization; least privilege and authorization as defense in depth | knowledge assistant, retrieved document, embedded instruction, legitimate, historical material, untrusted reference material, evidence, authority, unrelated tool use, imperative sentence, conflict with, independently verify, prompt injection, trust boundary |
 | 104 | A | X | 정답 D. Stratified Random Sampling: weekly representative review of high-confidence outputs to measure residual error rates and discover novel patterns; repeated extraction can share correlated errors; Q098 risk-based review vs ongoing quality audit | quarterly audit, high-confidence extraction, plausible-but-incorrect, competitor specs, appendices, product variants, ambiguous phrasing, misinterpret, sustainable strategy, error rate, verification pass, heuristic rules, regardless of, stratified random sampling, fixed percentage, novel pattern detection, correlated errors, regression detection |
 | 105 | A | O | Tool Description Optimization / Parameter Grounding: require verified order_id from successful lookup_order before process_refund; explicitly forbid assumption, inference and fabrication; server validation complementary | immediately invokes, populate, required parameter, plausible-looking, fabricated value, invented identifier, root cause, explicitly, assume, infer, server-side validation, authoritative source, parameter grounding, tool dependency |
-| 106 | — | — | — | — |
+| 106 | C | X | 정답 B. Subagent Invocation / Tool Permissions: repeated Q101 concept with reordered options; Agent (formerly Task) invocation permission required; context isolation does not prevent task prompt transfer; prioritize review | coordinator, specialized subagent, correctly reasons, delegate, proceed as if, invocation, spawn, allowed tools, older SDK releases, context isolation, context forwarding, prevent, unless, truncated, silent failure |
 | 107 | — | — | — | — |
 | 108 | — | — | — | — |
 | 109 | — | — | — | — |
@@ -280,3 +280,5 @@
 
 - 12/15 Q105 신규 정답 A: Tool Description Optimization / Parameter Grounding. process_refund의 order_id는 성공한 lookup_order 결과에서 가져와야 하며 가정·추론·임의 생성 금지. 도구 설명에 데이터 출처 및 호출 의존성 명시로 근본 원인 해결, 서버 측 검증과 권한 통제는 보완책. 누적 65/105 (61.9%), 다음 Q106, 남은 64문항.
 - Q041~105 구간 완료: 43/65 (66.2%), Q001~040 22/40 (55.0%). Q076~077 복습 2/2 별도 유지. Q106~169 순차 풀이로 전환, 기존 모의시험 일정 임의 변경하지 않음.
+
+- 12/15 Q106 신규 오답 C→B: Subagent Invocation / Tool Permissions. Q101과 동일 개념 반복 오답(선택지 순서 변경). 위임 판단은 정상이나 실제 실행이 없으므로 Agent(구 Task) 호출 권한 누락이 문제은행 기준 근본 원인. Context Isolation은 작업 프롬프트 전달을 차단하지 않음. Q101·106 우선 복습 등록. 누적 65/106 (61.3%), 다음 Q107, 남은 63문항.
