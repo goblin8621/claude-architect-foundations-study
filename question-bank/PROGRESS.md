@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 128/169 — 정답 79, 오답 49 (61.7%)**
-- **다음 문제 번호: 129**
+- **현재 답안 기록: 129/169 — 정답 79, 오답 50 (61.2%)**
+- **다음 문제 번호: 130**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 23 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 24 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -149,7 +149,7 @@
 | 126 | A | X | 정답 C. Agentic Loop Limits / Budget Enforcement: use claude -p --max-turns 10 --max-budget-usd 2.00 to enforce independent per-invocation limits; cheaper model reduces unit cost but does not cap total cost; distinguish external timeout and tool permissions | invocation, per-invocation, extensive, agentic loop, iterate, abort, fixed iteration count, cap, enforce, surrounding job runner, rather than, less expensive, per-call cost, spending, explicitly allowed, non-interactive mode, budget enforcement |
 | 127 | A | X | 정답 C. Context Isolation / Context Handoff: summarize verified rendering findings and pass relevant context explicitly to a fresh physics subagent; independent exploration without handoff loses integration constraints; avoid clearing useful findings or extending overloaded context | subsystem, rendering, frame synchronization, integrate with, collision, rather than, typical patterns, spawn, independently, accumulated, summarize, initial context, targeted prompts, context isolation, context degradation, context handoff, context overload |
 | 128 | A | O | Coordinator-managed Parallelization / Observability: coordinator directly assigns independent precedent batches to parallel subagents, tracks progress and failures, validates coverage, retries failed tasks and aggregates before synthesis; avoid unnecessary hierarchy or queue infrastructure | legal case, precedent, landmark case, sequentially, latency, while preserving, monitor, debug, spawn parallel subagents, subset, aggregate, recursive hierarchy, granularity, asynchronously, observability, centralized orchestration, execution trace |
-| 129 | — | — | — | — |
+| 129 | C | X | 정답 D. Test-driven Iteration / Verifiable Feedback: provide failing test case with concrete null input and expected output, make targeted fix and verify through tests; retain regression coverage instead of regenerating whole script | data migration, initial output, required fields, null values, edge cases, iterate toward, complete rewrite, regenerate, test case, expected output, test fixture, targeted fix, regression test, self-verification, verifiable feedback, test-driven iteration |
 | 130 | — | — | — | — |
 | 131 | — | — | — | — |
 | 132 | — | — | — | — |
@@ -330,3 +330,5 @@
 - 12/15 Q127 신규 오답 A→C: Context Isolation / Context Handoff. 장시간 탐색 후 구체적 클래스 대신 일반적 패턴 언급은 컨텍스트 품질 저하 신호. 검증된 렌더링 핵심 정보와 통합 제약을 요약하여 새 물리 엔진 서브에이전트의 초기 컨텍스트로 전달. 독립 탐색만으로는 통합에 필요한 정보 부족. Q099 격리, Q112 대화 기록 전달과 구분. 누적 78/127 (61.4%), 다음 Q128, 남은 42문항.
 
 - 12/15 Q128 신규 정답 A: Coordinator-managed Parallelization / Observability. 독립 판례 분석을 코디네이터가 직접 병렬 서브에이전트에 할당하고 진행·실패 추적, 선택적 재시도, 전체 커버리지 검증 및 결과 취합 후 종합. 불필요한 재귀 계층·큐 인프라 회피. Q093 동일 개념 모두 정답, Q120 고정 순차 워크플로와 구분. 누적 79/128 (61.7%), 다음 Q129, 남은 41문항.
+
+- 12/15 Q129 신규 오답 C→D: Test-driven Iteration / Verifiable Feedback. null 포함 실제 실패 입력과 기대 출력을 테스트 케이스로 제공, 표적 수정 후 테스트로 자체 검증 및 회귀 방지. 상세 자연어 설명과 전체 재생성보다 객관적인 성공 기준이 중요. Q087 validation feedback loop 관련 복습. 누적 79/129 (61.2%), 다음 Q130, 남은 40문항.
