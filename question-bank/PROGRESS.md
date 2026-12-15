@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 91/169 — 정답 56, 오답 35 (61.5%)**
-- **다음 문제 번호: 92**
+- **현재 답안 기록: 92/169 — 정답 57, 오답 35 (62.0%)**
+- **다음 문제 번호: 93**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 51 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 52 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -112,7 +112,7 @@
 | 89 | A | O | Turn-limited Agentic Review / Just-in-Time Context Retrieval: search symbols and read unchanged callers, verify cross-file findings from actual evidence; fixed dependency hops and prompt-only reasoning less effective; Q005 near duplicate | static prompt, diff, unchanged files, asynchronously, cross-file interactions, rename parameters, caller, account for, production incidents, turn-limited, follow references, dependency graph, dependency hops, direct dependents, aggregate, deduplicate, just-in-time retrieval |
 | 90 | D | O | Session Management / Named Resume: --resume auth-deep-dive restores specific named session; --continue latest conversation in current directory; --session-id assigns UUID; external file state not automatically restored | authentication flows, legacy monolith, build up context, significant, specific investigation, since then, resume, pick up where left off, most recent, transcript, start fresh, by name |
 | 91 | D | O | Project-scoped Skills: .claude/skills/migrate-component/SKILL.md committed to version control; team shares slash-invoked workflow; distinguish personal skills, CLAUDE.md and settings.json | accelerate, frequently, migrate, step-by-step workflow, invoke, stay in sync, iterate on, each developer's machine, instruction block, project root, committed to version control, project-scoped |
-| 92 | — | — | — | — |
+| 92 | B | O | Bare Mode / System Prompt Extension: skip automatic discovery with --bare and explicitly append root CLAUDE.md using --append-system-prompt-file; preserve default system instructions; distinguish replace, cache reuse and manual duplication | initialize, profiling, automatically discovering, nested, monorepo, startup time, while ensuring, enforce, root-level, replace, bypass, bare, append, explicitly, invocation, cache reuse |
 | 93 | — | — | — | — |
 | 94 | — | — | — | — |
 | 95 | — | — | — | — |
@@ -247,3 +247,5 @@
 - Q001~090 중간점검: 55/90 (61.1%), 오답 35. 10문항별 7/10,5/10,5/10,5/10,7/10,6/10,7/10,7/10,6/10. Q081~090 오답 Q082 (Cache TTL), Q084 (Dynamic Task Decomposition), Q086 (Detection vs Filtering; Q081 유사 문항 재오답), Q087 (Validation Feedback Loop). 2차 구간 Q041~090 33/50 (66.0%), 1차 22/40 (55.0%). Q076~077 복습 2/2 별도 유지. 12/14 순차 풀이 완료 목표 미달, 12/15 현재 순차 풀이 지속, 예정된 모의시험 미응시; 일정 변경은 사용자 지시에 따름.
 
 - 12/15 Q091 신규 정답 D: Project-scoped Skills. 팀 공유 워크플로는 프로젝트 루트 .claude/skills/migrate-component/SKILL.md에 저장하고 Git 커밋하여 /migrate-component로 호출. 개인 ~/.claude/skills, 일반 CLAUDE.md 지침, settings.json 설정과 구분. 명시 호출만 필요한 경우 disable-model-invocation 설정 고려. Q088~091 신규 4연속 정답. 누적 56/91 (61.5%), 다음 Q092, 남은 78문항.
+
+- 12/15 Q092 신규 정답 B: Bare Mode / System Prompt Extension. --bare로 자동 탐색 초기화 부담 감소, --append-system-prompt-file ./CLAUDE.md로 루트 표준 명시적 추가 및 기본 시스템 지침 유지. 교체 옵션, 지침 반복 작성, 캐시 재사용과 구분. 프롬프트 지침만으로 강제 준수 보장되지 않으며 필요한 확장 기능은 별도 구성. Q088~092 신규 5연속 정답. 누적 57/92 (62.0%), 다음 Q093, 남은 77문항.
