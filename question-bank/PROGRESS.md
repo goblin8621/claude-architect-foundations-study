@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 148/169 — 정답 89, 오답 59 (60.1%)**
-- **다음 문제 번호: 149**
+- **현재 답안 기록: 149/169 — 정답 89, 오답 60 (59.7%)**
+- **다음 문제 번호: 150**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 43 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 44 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -169,7 +169,7 @@
 | 146 | C | X | 정답 A. Context Engineering / Claim-level Provenance: pass synthesis draft plus structured claim-to-URL and excerpt index; preserve evidence efficiently; post-processing citation reconstruction risks mismatches; Q078 related repeated concept | raw content, key insights, coherent, narrative draft, proper source citations, completeness, efficiency, relevant excerpts, structured source index, post-processing pipeline, accumulated context |
 | 147 | B | X | 정답 D. Data Freshness / Structured Summary / Session Isolation: start new session with durable case context and fetch volatile operational facts from authoritative tools; prompt preference alone leaves stale evidence in context | returning customer, billing dispute, stale tool results, outdated, subsequent, resume, re-fetch, structured summary, resolution status, durable context, volatile data, authoritative source |
 | 148 | C | X | 정답 B. Pattern-level Evaluation / Structured Feedback Metadata: add normalized detected_pattern to aggregate developer dismissals by recurring code construct and measure prompt refinement; free-text detail alone does not support consistent grouping | finding, dismiss, dismissal rate, unhelpful, detected pattern, code construct, trigger, granular, normalized, aggregate, calibrated threshold, accordingly, prompt refinement, evaluation loop |
-| 149 | — | — | — | — |
+| 149 | B | X | 정답 A. Risk-based Human Review / Semantic Validation: prioritize low-confidence and ambiguous or contradictory source evidence under 5% review capacity; schema validity is not factual accuracy; combine observable signals and business impact in production | unstructured documents, extraction pipeline, reviewer capacity, approximately, low confidence, ambiguous, contradictory, regardless of, randomly sample, edge case, semantic error, risk-based triage, human-in-the-loop |
 | 150 | — | — | — | — |
 | 151 | — | — | — | — |
 | 152 | — | — | — | — |
@@ -377,3 +377,5 @@
 - 12/16 Q147 신규 오답 B→D: Data Freshness / Structured Summary / Session Isolation. 과거 상담의 안정적 맥락만 구조화하여 새 세션에 주입하고 변동 가능한 환불·주문·계정 상태는 필요한 조회 툴로 다시 확인. 최근 결과 우선 프롬프트만으로 과거 정보 영향 제거 불가; 상태 변경 툴의 자동 재실행 회피. 누적 89/147 (60.5%), 다음 Q148, 남은 22문항.
 
 - 12/16 Q148 신규 오답 C→B: Pattern-level Evaluation / Structured Feedback Metadata. detected_pattern 정규화 필드로 지적 사항과 기각 피드백을 연결하여 패턴별 집계 및 프롬프트 개선 효과 측정. 자유 형식 설명 확장만으로 일관된 분류·집계 불가; confidence 필터링과 원인 분석 구분. 누적 89/148 (60.1%), 다음 Q149, 남은 21문항.
+
+- 12/16 Q149 신규 오답 B→A: Risk-based Human Review / Semantic Validation. 제한된 5% 검토 용량은 낮은 확신도와 원본 모호성·상충 근거 등 오류 위험에 집중; 구조적 스키마 통과와 의미 정확성 구분. 중요 엔터티 일괄 검토·사후 장애 기반 검토·무작위 표본보다 표적 검토가 적절하며 실제 운영에서는 영향도와 객관적 근거 신호도 결합. 누적 89/149 (59.7%), 다음 Q150, 남은 20문항.
