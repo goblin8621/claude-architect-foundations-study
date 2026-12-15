@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 110/169 — 정답 68, 오답 42 (61.8%)**
-- **다음 문제 번호: 111**
+- **현재 답안 기록: 111/169 — 정답 69, 오답 42 (62.2%)**
+- **다음 문제 번호: 112**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 5 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 6 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -131,7 +131,7 @@
 | 108 | C | O | Graceful Degradation / Partial Resolution: preserve verified customer and billing information, explain refund eligibility, acknowledge timeout and unverified transaction status, offer escalation or safe bounded retry; distinguish Q097 idempotent recovery | first-contact resolution, high-ambiguity requests, billing dispute, retrieve, refund eligibility, verify, due to, backend failure, balance, appropriate error handling, exponential backoff, acknowledge, immediate processing, escalation, graceful degradation, partial resolution, bounded retry |
 | 109 | C | O | Uncertainty Representation / Nullable Schema Design: preserve original time expression, optional normalized timestamp and resolution status; clarification before calendar creation; avoid fabricating missing timezone/date; distinguish structural validity and factual accuracy | structured extraction, downstream system, unambiguous, timestamp, time zone, intended, non-null, invent, relative date, unsupported, unresolved, normalized timestamp, optional, resolution status, trigger clarification, absent, infer, nullable field |
 | 110 | A | X | 정답 B. Few-shot Prompting / Generalization: annotated contrastive examples of acceptable and genuine issues per category teach decision boundaries and generalization to unseen patterns; keyword filtering risks false negatives | false positive, false negative, flagged findings, consistent patterns, contradict, team conventions, deployment context, degrade, genuine issues, generalize, novel patterns, annotated snippets, distinguish, acceptable patterns, post-processing, keyword matching, trade-off, decision boundary, few-shot prompting |
-| 111 | — | — | — | — |
+| 111 | A | O | Batch Processing / Structured Output Management: Q107 repeated concept both correct; split files into bounded batches, validate stop reasons and complete JSON, merge and deduplicate findings, preserve coverage and cross-file context | continuous integration, continuous deployment, actionable feedback, minimize false positives, finding objects, truncated, parser failure, subset, merge, hard upper limit, stop reason, bounded batch, structured output, deterministic aggregation, deduplication, output budget, scalability |
 | 112 | — | — | — | — |
 | 113 | — | — | — | — |
 | 114 | — | — | — | — |
@@ -291,3 +291,5 @@
 
 - 12/15 Q110 신규 오답 A→B: Few-shot Prompting / Generalization. 정상·실제 문제를 대비하는 주석 달린 범주별 코드 예시로 판단 경계를 전달하고 새로운 패턴에 일반화. 키워드 후처리는 판단 능력 개선이 아니며 미탐 위험. 추상적인 보수적 지시 및 모든 예외의 문서화보다 구체적 예시가 적합. 누적 68/110 (61.8%), 다음 Q111, 남은 59문항.
 - Q001~110 중간점검: 정답 68, 오답 42, 정답률 61.8%. 10문항별 7,5,5,5,7,6,7,7,6,8,5 정답. Q101~110 오답 Q101·106(Subagent Invocation/Agent Tool Permissions), Q102(Requirements Discovery), Q104(Stratified Random Sampling), Q110(Few-shot Generalization). 반복 오답 Q096·102 및 Q101·106 우선 복습. Q001~040 22/40(55.0%), Q041~110 46/70(65.7%). Q076~077 복습 2/2 별도. 순차 풀이 계속, 모의시험 일정 임의 변경 없음.
+
+- 12/15 Q111 신규 정답 A: Batch Processing / Structured Output Management. max_tokens로 잘린 JSON은 불완전한 결과로 처리하고 변경 파일을 제한된 배치로 분할, 각 결과 검증·병합·중복 제거, 전체 심각도 및 필요한 파일 간 공통 컨텍스트 보존. Q107·111 동일 개념 모두 정답. 누적 69/111 (62.2%), 다음 Q112, 남은 58문항.
