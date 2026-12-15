@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 116/169 — 정답 72, 오답 44 (62.1%)**
-- **다음 문제 번호: 117**
+- **현재 답안 기록: 117/169 — 정답 73, 오답 44 (62.4%)**
+- **다음 문제 번호: 118**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 11 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 12 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -137,7 +137,7 @@
 | 114 | B | X | 정답 D. MCP Prompts / Slash Commands: MCP prompts exposed as user-invoked /mcp__server__prompt commands with arguments; distinguish model-controlled tools, application-controlled resources and user-controlled prompts | expose, in addition to, accessible, prepended, system-level context, tool registry, invoke automatically, surfaced, @-mentionable, fetched, slash command, arguments, workflow template, namespace, user-controlled, model-controlled |
 | 115 | B | O | Iterative Research / Gap-driven Re-delegation: coordinator evaluates synthesis gaps, delegates targeted follow-up research to specialized agents, repeats synthesis before reporting; bounded rounds, completion criteria and traceability; Q094 same concept correct | synthesis, initial pass, flag, remain unanswered, relevant information, subtopics, proceed directly to, incomplete coverage, research completeness, initial breadth, evaluate for gaps, re-delegate, targeted queries, invoke again, autonomously, fill knowledge gaps, iterative refinement, completion criteria, traceability |
 | 116 | D | O | Existing MCP Integration vs Custom MCP Development: reuse existing Jira MCP for standard ticket data, discoverable tools and current authoritative source; validate capabilities and least-privilege read access; custom integration only when specialized requirements justify it | cross-reference, acceptance criteria, recent comments, manually, copying and pasting, standard ticket data, directly, authentication headers, wrapping an API, specifically designed, existing integration, expose, discoverable tools, metadata, authoritative source, least privilege, maintenance overhead |
-| 117 | — | — | — | — |
+| 117 | B | O | Semantic Escalation Criteria / Human-in-the-loop: escalate on explicit human request, required policy exception, or inability to make meaningful progress; fixed retry counts and sentiment are supplementary signals, not sufficient decision criteria | escalation logic, trigger, reliably, genuinely, human intervention, rules engine, customer segments, judgment calls, policy exceptions, meaningful progress, consecutive, resolve, reasonable attempt, sentiment analysis, frustration indicators, exclamation marks, exceed a threshold, human-in-the-loop |
 | 118 | — | — | — | — |
 | 119 | — | — | — | — |
 | 120 | — | — | — | — |
@@ -303,3 +303,5 @@
 - 12/15 Q115 신규 정답 B: Iterative Research / Gap-driven Re-delegation. 코디네이터가 종합 결과를 요구사항과 비교하여 정보 공백 식별, 전문 검색·문서 분석 에이전트에 목표를 좁힌 추가 조사 재위임, 재종합 후 보고서 생성. 역할 경계와 추적성 유지, 완료 기준·반복 횟수·비용 제한 적용. Q094 동일 개념 모두 정답. Q113 개별 자율성과 Q115 전체 조사 조율 구분. 누적 71/115 (61.7%), 다음 Q116, 남은 54문항.
 
 - 12/15 Q116 신규 정답 D: Existing MCP Integration vs Custom MCP Development. 표준 Jira 티켓·인수 기준·댓글 조회에는 기존 MCP 서버를 재사용하여 최신 원본 데이터와 탐색 가능한 도구 인터페이스 활용. 기능·인증·최소 권한 검증 필요. 특수 요구사항이 있을 때만 커스텀 MCP 개발 고려. 누적 72/116 (62.1%), 다음 Q117, 남은 53문항.
+
+- 12/15 Q117 신규 정답 B: Semantic Escalation Criteria / Human-in-the-loop. 고객의 명시적 상담원 요청, 정책 예외 필요, 의미 있는 해결 진전 불가능의 세 조건을 중심으로 이관 판단. 고정 도구 호출 실패 횟수 및 감정 분석은 보조 지표이며 단독 기준으로 부족. Q108 부분 해결과 연계. Q115~117 3연속 정답. 누적 73/117 (62.4%), 다음 Q118, 남은 52문항.
