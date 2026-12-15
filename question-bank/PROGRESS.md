@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 133/169 — 정답 82, 오답 51 (61.7%)**
-- **다음 문제 번호: 134**
+- **현재 답안 기록: 134/169 — 정답 82, 오답 52 (61.2%)**
+- **다음 문제 번호: 135**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 28 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 29 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -154,7 +154,7 @@
 | 131 | D | O | Uncertainty Preservation / Evidence-based Synthesis: distinguish established and contested findings, preserve source-specific uncertainty, methodology and supporting evidence; avoid artificial consensus, unjustified weighted averages and filtering uncertain evidence | uncertainty, conflicting findings, synthesize, nuance, excessive qualifications, methodology, peer-reviewed, confidence interval, arbitrarily, vague, normalize, confidence-weighted average, corroborate, well-established, contested findings, supporting evidence, preserve |
 | 132 | B | O | Principle of Least Privilege: allow only read/search/approved tests/review posting; withhold write, commits, deployment credentials and unrelated network permissions; enforce security boundaries outside model reasoning; isolate untrusted PR execution | least privilege, internal branches, external contributors, post findings, deployment credentials, approved integration, grant permissions, broad permissions, destructive commands, explicitly, withhold, read-only access, unrelated, permission boundary, attack surface, defense in depth |
 | 133 | C | O | Explicit Completion and Stopping Criteria: respond when resolved or clear next action exists; avoid redundant tool calls and non-retriable retries; escalate when authorized resolution impossible; distinguish semantic stopping from hard execution limits | routine request, required facts, unnecessary tool calls, non-retriable, business-policy error, completion criteria, stopping criteria, once, resolved, clear next action, authorized resolution, escalate, redundant, premature response, termination condition, decision boundary |
-| 134 | — | — | — | — |
+| 134 | D | X | 정답 C. Structured Data Extraction / Schema Compliance: define tool input_schema and consume structured tool_use.input; validate schema and business rules before downstream delivery; prompt-only JSON, prefill and parsing retries are weaker; strict tool use can strengthen compliance | structured data extraction, unstructured documents, validate, strictly conform to, schema compliance, downstream systems, malformed, non-conformant, pre-fill, opening brace, append, parse, re-prompt, input parameters, required properties, deterministic validation |
 | 135 | — | — | — | — |
 | 136 | — | — | — | — |
 | 137 | — | — | — | — |
@@ -341,3 +341,5 @@
 - 12/15 Q132 신규 정답 B: Principle of Least Privilege. 읽기·검색·승인된 테스트·리뷰 게시에 필요한 최소 권한만 허용하고 쓰기·커밋·배포 자격 증명·무관한 네트워크 접근 차단. 프롬프트 지시만으로 보안 경계를 대체하지 않으며 외부 PR 코드 실행 환경도 격리. Q103 간접 프롬프트 인젝션 및 Q119 결정적 강제와 연결. Q131~132 2연속 정답. 누적 81/132 (61.4%), 다음 Q133, 남은 37문항.
 
 - 12/15 Q133 신규 정답 C: Explicit Completion and Stopping Criteria. 해결 완료 또는 명확한 후속 조치가 있으면 응답, 불필요한 정보 탐색과 non-retriable 실패 반복 중단, 허용 권한 내 해결 불가 시 이관. Q117 semantic escalation, Q122 instructive errors, Q126 hard execution limits와 구분. Q131~133 3연속 정답. 누적 82/133 (61.7%), 다음 Q134, 남은 36문항.
+
+- 12/15 Q134 신규 오답 D→C: Structured Data Extraction / Schema Compliance. 대상 JSON Schema를 tool input_schema로 정의하고 구조화된 tool_use.input을 확보, 애플리케이션에서 스키마 및 업무 규칙 검증 후 downstream 전달. 프롬프트에 형식 명시, prefill, JSON 파싱 재시도보다 안정적. 일반 tool use의 스키마 준수를 절대 보장한다고 가정하지 않으며 지원 환경에서 strict tool use 활용. Q109·121·130 관련 개념 복습. 누적 82/134 (61.2%), 다음 Q135, 남은 35문항.
