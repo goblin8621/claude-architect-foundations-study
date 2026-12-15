@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 138/169 — 정답 85, 오답 53 (61.6%)**
-- **다음 문제 번호: 139**
+- **현재 답안 기록: 139/169 — 정답 86, 오답 53 (61.9%)**
+- **다음 문제 번호: 140**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 33 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 34 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -159,7 +159,7 @@
 | 136 | C | O | Content-aware Formatting / Format-aware Synthesis: render financial data as tables, news as prose and technology categories as structured lists; preserve evidence and uncertainty; distinguish internal representation from final presentation; Q085 same concept | specialized data sources, revenue, margin, growth rate, prose, recent developments, executive briefing, bullet points, tabular clarity, narrative flow, standardize, inline citations, render, appropriately, intermediate representation, content-aware formatting, format-aware synthesis |
 | 137 | B | O | Source Grounding / Evidence Traceability: attach source citations or supporting excerpts with stable document locations to each obligation and validate evidence supports extracted fields; schema validity does not guarantee factual accuracy | contract obligation, compliance workflow, valid-looking, supported by, auditability, verification, source citation, supporting excerpt, stable document location, extracted fields, document-level, field-level, threshold, source grounding, traceability, attribution, evidence provenance |
 | 138 | A | X | 정답 B. Validation Retry vs Missing Source Evidence: retry with validation feedback repairs representation errors when facts exist; missing co-authors require authorized retrieval, explicit missing state or review, not repeated retries; distinguish LEAST effective | automatic retries, validation failure, appended, resolve, least effective, nested object, flat array, co-authors, et al., external document, locale-formatted, evidence availability, representation error, missing information, normalization, hallucination |
-| 139 | — | — | — | — |
+| 139 | C | O | Selective Delegation / Coordinator Direct Execution: answer straightforward summaries from existing coordinator context, reserve subagents for specialized research, parallel work and complex analysis; eliminate unnecessary invocation rather than optimize its overhead | production monitoring, follow-up queries, consistently, investigation reveals, spawn, accumulated findings, orchestrating, pregenerate, overhead, straightforward, existing context, reserving A for B, invocation, on demand, selective delegation, routing policy, latency |
 | 140 | — | — | — | — |
 | 141 | — | — | — | — |
 | 142 | — | — | — | — |
@@ -351,3 +351,5 @@
 - 12/15 Q137 신규 정답 B: Source Grounding / Evidence Traceability. 개별 의무마다 안정적 문서 위치 및 원문 근거를 포함하고 추출 필드를 실제로 뒷받침하는지 검증. 스키마 유효성과 사실적 정확성 구분. 문서 전체 신뢰도·자유 형식 추론·선택 필드로의 변경은 직접적 해결책 아님. Q134 구조적 정확성과 비교. Q135~137 3연속 정답. 누적 85/137 (62.0%), 다음 Q138, 남은 32문항.
 
 - 12/15 Q138 신규 오답 A→B: Validation Retry vs Missing Source Evidence. 검증 피드백 재시도는 원본 정보가 존재하는 표현 형식 오류에 효과적이나 입력에 없는 공동 저자 이름을 복구할 수 없음. 승인된 외부 조회, 명시적 누락 상태 또는 검토로 처리. LEAST effective 단서와 정보 가용성 구분. Q087·129·134 검증 및 Q137 source grounding과 비교 복습. 누적 85/138 (61.6%), 다음 Q139, 남은 31문항.
+
+- 12/16 Q139 신규 정답 C: Selective Delegation / Coordinator Direct Execution. 코디네이터가 이미 확보한 컨텍스트로 단순 후속 요약 직접 처리, 전문 조사·병렬 처리·복잡한 분석에만 서브에이전트 위임. 80,000토큰 이상 전달 및 추가 호출 자체 제거가 캐싱·컨텍스트 축소보다 근본적인 해결책. Q133 불필요한 도구 호출 방지와 연결. 누적 86/139 (61.9%), 다음 Q140, 남은 30문항.
