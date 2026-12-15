@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 124/169 — 정답 77, 오답 47 (62.1%)**
-- **다음 문제 번호: 125**
+- **현재 답안 기록: 125/169 — 정답 78, 오답 47 (62.4%)**
+- **다음 문제 번호: 126**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 19 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 20 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -145,7 +145,7 @@
 | 122 | B | O | Instructive Error Messages / Context-aware Recovery: preserve is_error true, explain specific failure cause and actionable next steps; distinguish transient retry from alternative lookup or escalation; avoid blind retry and premature escalation | instructive, generic error, catch exceptions, failure mode, identical call, turn limit, alternative tools, recovery action, error-type-specific, transient error, infrastructure error, transparently, surface an error, intercept, hardcoded, blind retry, premature escalation |
 | 123 | B | O | Hierarchical Instructions / Scoped Configuration: keep shared rules in root CLAUDE.md and component-specific guidance in nested scoped files; explicitly document exceptions and avoid irrelevant context; contrast Q118 file references and Q119 hooks | repository-wide, root directory, expectations, additional requirements, financial fields, conflict with, general preference, guidance, without burdening, unrelated work, elsewhere, broadly applicable, scoped instruction file, relevant directory, hierarchical, nested, override, regardless of |
 | 124 | A | O | Managed Code Review / REVIEW.md: root review-specific skip rules for CI-enforced lint and generated code, concrete line-level evidence for rendering defects; preserve genuine logic bug detection; distinguish GitHub Actions prompt and CLAUDE.md | managed code review, unwanted noise, CI-enforced, linter, automatically generated, rendering helper, intentional conventions, resemble, anti-pattern, genuine logic bugs, preserving detection, skip rules, verification requirement, cite a specific line, demonstrate, suppress, stricter evidence requirements |
-| 125 | — | — | — | — |
+| 125 | A | O | Targeted Codebase Exploration / Just-in-time Context Retrieval: Grep distinctive error text then Read matching files and trace call paths; Glob searches file paths, avoid exhaustive reads | unfamiliar, codebase, production logs, entity version mismatch, responsible source code, locate, exploration approach, distinctive text, matching files, associated with, systematically, literal string, call path, content search, file pattern, targeted retrieval, just-in-time context |
 | 126 | — | — | — | — |
 | 127 | — | — | — | — |
 | 128 | — | — | — | — |
@@ -322,3 +322,5 @@
 - 12/15 Q124 신규 오답 B→A: Managed Code Review / REVIEW.md. 문제은행 기준 Claude GitHub App 관리형 리뷰에는 루트 REVIEW.md로 CI 린트 중복 및 생성 파일 지적 제외, 렌더링 관련 실제 오류를 보여주는 특정 코드 줄 근거 요구. 커스텀 GitHub Actions 워크플로 및 일반 CLAUDE.md와 구분. Q110 퓨샷 일반화와 함께 오탐 감소 전략 복습. 누적 76/124 (61.3%), 다음 Q125, 남은 45문항.
 
 - 12/15 Q124 신규 정답 A: Managed Code Review / REVIEW.md. 관리형 GitHub App 리뷰는 루트 REVIEW.md에 CI 린터 중복 검사 및 생성 파일 제외 규칙, 렌더링 결함의 구체적 코드 라인 근거 요구를 정의. 실제 결함 탐지 유지. GitHub Actions prompt 및 일반 CLAUDE.md와 구분. Q110 few-shot 일반화와 별개 개념. Q121~124 4연속 정답. 누적 77/124 (62.1%), 다음 Q125, 남은 45문항.
+
+- 12/15 Q125 신규 정답 A: Targeted Codebase Exploration / Just-in-time Context Retrieval. 고유 오류 문자열을 Grep으로 검색 후 일치 파일만 Read 및 호출 경로 추적. Glob은 파일 이름·경로 패턴 검색. 전체 파일 읽기 및 넓은 간접 검색보다 효율적. Q121~125 5연속 정답. 누적 78/125 (62.4%), 다음 Q126, 남은 44문항.
