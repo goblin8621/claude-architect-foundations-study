@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 103/169 — 정답 64, 오답 39 (62.1%)**
-- **다음 문제 번호: 104**
+- **현재 답안 기록: 104/169 — 정답 64, 오답 40 (61.5%)**
+- **다음 문제 번호: 105**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 63 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 64 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -124,7 +124,7 @@
 | 101 | A | X | 정답 C. Subagent Invocation / Tool Permissions: AgentDefinition registers subagents but actual delegation requires Agent (formerly Task) tool access; correct reasoning with no execution indicates missing invocation capability; verify tool calls and results | AgentDefinition, tool restrictions, correctly reasons, delegate, execution, ever occurs, proceed as if, explicitly list, context forwarding, invocation, spawn, formerly named, truncated, allowed tools, most likely cause |
 | 102 | B | X | 정답 A. Requirements Discovery / Interview-driven Development: identical Q096 repeated incorrect B→A; interview before plan mode when requirements unclear; WHAT vs HOW; priority review | rough idea, considerations, robust implementation, surface requirements, invalidation strategies, consistency guarantees, failure modes, requirements elicitation, specification, uncertain areas, iterative workflow, TBD, before implementing |
 | 103 | A | O | Indirect Prompt Injection / Trust Boundary: label retrieved documents as untrusted reference data, use as evidence not instructions or tool authorization; least privilege and authorization as defense in depth | knowledge assistant, retrieved document, embedded instruction, legitimate, historical material, untrusted reference material, evidence, authority, unrelated tool use, imperative sentence, conflict with, independently verify, prompt injection, trust boundary |
-| 104 | — | — | — | — |
+| 104 | A | X | 정답 D. Stratified Random Sampling: weekly representative review of high-confidence outputs to measure residual error rates and discover novel patterns; repeated extraction can share correlated errors; Q098 risk-based review vs ongoing quality audit | quarterly audit, high-confidence extraction, plausible-but-incorrect, competitor specs, appendices, product variants, ambiguous phrasing, misinterpret, sustainable strategy, error rate, verification pass, heuristic rules, regardless of, stratified random sampling, fixed percentage, novel pattern detection, correlated errors, regression detection |
 | 105 | — | — | — | — |
 | 106 | — | — | — | — |
 | 107 | — | — | — | — |
@@ -275,3 +275,5 @@
 - 12/15 Q102 신규 오답 B→A: Requirements Discovery / Interview-driven Development. Q096과 동일 지문 및 선택지, 동일 오답 반복. 요구사항 자체가 불명확하므로 인터뷰로 캐싱 정책·무효화·일관성·장애 대응을 먼저 발굴. WHAT 불명확→Interview, HOW 불명확→Plan Mode, 둘 다 명확한 단순 작업→Direct Execution. 반복 오답 최우선 복습 대상으로 기록. 누적 63/102 (61.8%), 다음 Q103, 남은 67문항.
 
 - 12/15 Q103 신규 정답 A: Indirect Prompt Injection / Trust Boundary. 검색 문서는 신뢰할 수 없는 참고 데이터로 명시하고 관련 근거로만 사용, 내부 명령을 실행 지시나 무관한 도구 호출 권한으로 해석하지 않음. 최소 권한, 인가, 승인 및 감사는 심층 방어로 적용. 누적 64/103 (62.1%), 다음 Q104, 남은 66문항.
+
+- 12/15 Q104 신규 오답 A→D: Stratified Random Sampling. 고신뢰 추출 결과를 문서 유형 등으로 층화하고 매주 일정 비율을 무작위 사람 검토하여 실제 잔여 오류율·새로운 패턴·개선 효과 측정. 반복 추출은 상관된 오류를 놓칠 수 있음. C는 85% 미만 검토 기준을 70%로 낮추면 검토량 감소. Q098 Confidence Calibration의 위험 기반 검토와 Q104 지속 품질 감사 구분. 누적 64/104 (61.5%), 다음 Q105, 남은 65문항.
