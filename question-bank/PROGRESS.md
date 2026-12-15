@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 108/169 — 정답 67, 오답 41 (62.0%)**
-- **다음 문제 번호: 109**
+- **현재 답안 기록: 109/169 — 정답 68, 오답 41 (62.4%)**
+- **다음 문제 번호: 110**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 3 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 4 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -129,7 +129,7 @@
 | 106 | C | X | 정답 B. Subagent Invocation / Tool Permissions: repeated Q101 concept with reordered options; Agent (formerly Task) invocation permission required; context isolation does not prevent task prompt transfer; prioritize review | coordinator, specialized subagent, correctly reasons, delegate, proceed as if, invocation, spawn, allowed tools, older SDK releases, context isolation, context forwarding, prevent, unless, truncated, silent failure |
 | 107 | A | O | Batch Processing / Output Token Limit Management: split changed files into bounded batches, validate complete tool outputs, merge and deduplicate findings; max_tokens indicates incomplete output; retry failed batches with smaller sizes; preserve severity coverage | automated review, pull request, finding objects, severity, reach the limit, truncated, parser failure, subset, split, merge, resulting arrays, retry logic, batch processing, output token limit, deduplication, single point of failure, output budget |
 | 108 | C | O | Graceful Degradation / Partial Resolution: preserve verified customer and billing information, explain refund eligibility, acknowledge timeout and unverified transaction status, offer escalation or safe bounded retry; distinguish Q097 idempotent recovery | first-contact resolution, high-ambiguity requests, billing dispute, retrieve, refund eligibility, verify, due to, backend failure, balance, appropriate error handling, exponential backoff, acknowledge, immediate processing, escalation, graceful degradation, partial resolution, bounded retry |
-| 109 | — | — | — | — |
+| 109 | C | O | Uncertainty Representation / Nullable Schema Design: preserve original time expression, optional normalized timestamp and resolution status; clarification before calendar creation; avoid fabricating missing timezone/date; distinguish structural validity and factual accuracy | structured extraction, downstream system, unambiguous, timestamp, time zone, intended, non-null, invent, relative date, unsupported, unresolved, normalized timestamp, optional, resolution status, trigger clarification, absent, infer, nullable field |
 | 110 | — | — | — | — |
 | 111 | — | — | — | — |
 | 112 | — | — | — | — |
@@ -286,3 +286,5 @@
 - 12/15 Q107 신규 정답 A: Batch Processing / Output Token Limit Management. 대규모 PR의 구조화된 tool_use JSON이 max_tokens로 잘리면 불완전한 결과를 정상 처리하지 않고 변경 파일을 작은 배치로 분할, 개별 검증 및 결과 배열 병합·중복 제거. 실패한 배치만 더 작게 재시도하고 모든 심각도의 발견 사항을 보존. 파일 간 의존성은 별도 통합 검토로 보완 가능. 누적 66/107 (61.7%), 다음 Q108, 남은 62문항.
 
 - 12/15 Q108 신규 정답 C: Graceful Degradation / Partial Resolution. 고객·주문 조회 성공 결과를 활용하여 청구 내역 및 환불 자격 설명, timeout으로 환불 완료 미확인 상태 투명하게 전달, 상담원 이관 또는 안전한 제한적 재시도 제안. Q097 멱등성 기반 거래 복구와 고객 대응 목적 구분. Q107~108 2연속 정답. 누적 67/108 (62.0%), 다음 Q109, 남은 61문항.
+
+- 12/15 Q109 신규 정답 C: Uncertainty Representation / Nullable Schema Design. 원본 시간 표현 보존, optional normalized timestamp 및 resolution status로 미확정 일정 정보를 명시하고 필요한 날짜·시간대 등을 추가 확인한 후 일정 생성. 강제 non-null 필드와 재시도는 부족한 근거를 해결하지 못함. Q105 데이터 출처 지정과 Q109 불확실성 표현 구분. Q107~109 3연속 정답. 누적 68/109 (62.4%), 다음 Q110, 남은 60문항.
