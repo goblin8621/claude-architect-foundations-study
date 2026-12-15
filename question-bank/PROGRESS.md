@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 120/169 — 정답 73, 오답 47 (60.8%)**
-- **다음 문제 번호: 121**
+- **현재 답안 기록: 121/169 — 정답 74, 오답 47 (61.2%)**
+- **다음 문제 번호: 122**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 15 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 16 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -141,7 +141,7 @@
 | 118 | B | X | 정답 A. Targeted File References vs Persistent Project Instructions: use @ references for known authoritative code examples in a one-off task; avoid unnecessary CLAUDE.md changes, natural language summaries and redundant exploration | established patterns, database transactions, audit logging, exemplify, identified, one-off, well-documented, additional, project-level, concrete code examples, convention, directly, persistent instructions, targeted context, explore |
 | 119 | A | X | 정답 D. Deterministic Enforcement vs Probabilistic Instructions: PostToolUse command hook with Edit/Write matcher automatically runs Prettier; skills, CLAUDE.md, path-scoped rules and prompt checks rely on model compliance; surface formatter failures | indentation, formatting, despite this, inconsistent, trailing comma, emphasis, violation, eliminate, ensure, consistently, dedicated skill, prompt-based check, path-scoped, matcher, modify, deterministic, probabilistic, enforcement |
 | 120 | A | X | 정답 C. Prompt Chaining / Fixed Task Decomposition: predefined sequential review stages with distinct responsibilities and final synthesis; distinguish dynamic orchestrator-workers, routing and independent parallelization; Q084 contrast | task decomposition, compliance, potential issues, completeness, aspect, comprehensive, simultaneously, dynamically, determine, identified subtask, sequential steps, prompt chaining, final synthesis, routing, classify, predetermined workflow |
-| 121 | — | — | — | — |
+| 121 | A | O | Forced Tool Selection / Tool Execution Ordering: named tool_choice forces extract_metadata first; validate DOI and pass tool results to subsequent requests for enrichment; auto and any do not enforce specific tool; do not force extraction every turn | structured data extraction, unstructured documents, metadata, enrichment, citation, DOI, edge cases, subsequent turns, reorder, prioritize, forced tool selection, tool dependency, prerequisite, execution ordering, staged orchestration |
 | 122 | — | — | — | — |
 | 123 | — | — | — | — |
 | 124 | — | — | — | — |
@@ -312,3 +312,5 @@
 
 - 12/15 Q120 신규 오답 A→C: Prompt Chaining / Fixed Task Decomposition. 모든 PR에 동일한 사전 정의 분석 단계를 개별 호출로 수행 후 최종 종합. 동적 작업 분해 Orchestrator-workers, 분류 기반 Routing과 구분. 독립 작업은 실제로 병렬화 가능하나 이번 선택지에는 없음. Q084와 비교 복습. Q118~120 3연속 오답. 누적 73/120 (60.8%), 다음 Q121, 남은 49문항.
 - Q001~120 중간점검: 정답 73, 오답 47, 정답률 60.8%. 10문항별 7,5,5,5,7,6,7,7,6,8,5,5 정답. Q111~120 오답 Q112(Stateless API), Q114(MCP Prompts), Q118(Targeted File Reference), Q119(Deterministic Hooks), Q120(Prompt Chaining). Q001~040 22/40(55.0%), Q041~120 51/80(63.8%). 최근 20문항 10/20(50%). 반복 오답 Q096·102 및 Q101·106과 함께 우선 복습. 순차 풀이 계속, 기존 모의시험 일정 변경 없음.
+
+- 12/15 Q121 신규 정답 A: Forced Tool Selection / Tool Execution Ordering. 첫 요청에서 named tool_choice로 extract_metadata 호출 강제, DOI 검증 및 도구 결과 전달 후 후속 요청에서 enrichment 도구 허용. auto/any 및 도구 배열 순서는 특정 도구 호출 보장 불가. 매 요청 동일 도구 강제는 후속 작업 차단. 누적 74/121 (61.2%), 다음 Q122, 남은 48문항.
