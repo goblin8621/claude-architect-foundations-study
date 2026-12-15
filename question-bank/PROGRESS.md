@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 104/169 — 정답 64, 오답 40 (61.5%)**
-- **다음 문제 번호: 105**
+- **현재 답안 기록: 105/169 — 정답 65, 오답 40 (61.9%)**
+- **다음 문제 번호: 106**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,8 +12,8 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 64 | 진행 중 |
-| 12/14 (월) | 106~169 | 64 | 0 | 대기 |
+| 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
+| 12/14 (월) | 106~169 | 64 | 0 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -125,7 +125,7 @@
 | 102 | B | X | 정답 A. Requirements Discovery / Interview-driven Development: identical Q096 repeated incorrect B→A; interview before plan mode when requirements unclear; WHAT vs HOW; priority review | rough idea, considerations, robust implementation, surface requirements, invalidation strategies, consistency guarantees, failure modes, requirements elicitation, specification, uncertain areas, iterative workflow, TBD, before implementing |
 | 103 | A | O | Indirect Prompt Injection / Trust Boundary: label retrieved documents as untrusted reference data, use as evidence not instructions or tool authorization; least privilege and authorization as defense in depth | knowledge assistant, retrieved document, embedded instruction, legitimate, historical material, untrusted reference material, evidence, authority, unrelated tool use, imperative sentence, conflict with, independently verify, prompt injection, trust boundary |
 | 104 | A | X | 정답 D. Stratified Random Sampling: weekly representative review of high-confidence outputs to measure residual error rates and discover novel patterns; repeated extraction can share correlated errors; Q098 risk-based review vs ongoing quality audit | quarterly audit, high-confidence extraction, plausible-but-incorrect, competitor specs, appendices, product variants, ambiguous phrasing, misinterpret, sustainable strategy, error rate, verification pass, heuristic rules, regardless of, stratified random sampling, fixed percentage, novel pattern detection, correlated errors, regression detection |
-| 105 | — | — | — | — |
+| 105 | A | O | Tool Description Optimization / Parameter Grounding: require verified order_id from successful lookup_order before process_refund; explicitly forbid assumption, inference and fabrication; server validation complementary | immediately invokes, populate, required parameter, plausible-looking, fabricated value, invented identifier, root cause, explicitly, assume, infer, server-side validation, authoritative source, parameter grounding, tool dependency |
 | 106 | — | — | — | — |
 | 107 | — | — | — | — |
 | 108 | — | — | — | — |
@@ -277,3 +277,6 @@
 - 12/15 Q103 신규 정답 A: Indirect Prompt Injection / Trust Boundary. 검색 문서는 신뢰할 수 없는 참고 데이터로 명시하고 관련 근거로만 사용, 내부 명령을 실행 지시나 무관한 도구 호출 권한으로 해석하지 않음. 최소 권한, 인가, 승인 및 감사는 심층 방어로 적용. 누적 64/103 (62.1%), 다음 Q104, 남은 66문항.
 
 - 12/15 Q104 신규 오답 A→D: Stratified Random Sampling. 고신뢰 추출 결과를 문서 유형 등으로 층화하고 매주 일정 비율을 무작위 사람 검토하여 실제 잔여 오류율·새로운 패턴·개선 효과 측정. 반복 추출은 상관된 오류를 놓칠 수 있음. C는 85% 미만 검토 기준을 70%로 낮추면 검토량 감소. Q098 Confidence Calibration의 위험 기반 검토와 Q104 지속 품질 감사 구분. 누적 64/104 (61.5%), 다음 Q105, 남은 65문항.
+
+- 12/15 Q105 신규 정답 A: Tool Description Optimization / Parameter Grounding. process_refund의 order_id는 성공한 lookup_order 결과에서 가져와야 하며 가정·추론·임의 생성 금지. 도구 설명에 데이터 출처 및 호출 의존성 명시로 근본 원인 해결, 서버 측 검증과 권한 통제는 보완책. 누적 65/105 (61.9%), 다음 Q106, 남은 64문항.
+- Q041~105 구간 완료: 43/65 (66.2%), Q001~040 22/40 (55.0%). Q076~077 복습 2/2 별도 유지. Q106~169 순차 풀이로 전환, 기존 모의시험 일정 임의 변경하지 않음.
