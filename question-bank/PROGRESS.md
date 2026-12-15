@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 143/169 — 정답 88, 오답 55 (61.5%)**
-- **다음 문제 번호: 144**
+- **현재 답안 기록: 144/169 — 정답 89, 오답 55 (61.8%)**
+- **다음 문제 번호: 145**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 38 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 39 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -164,7 +164,7 @@
 | 141 | A | O |Direct Execution vs Plan Mode: small, clearly scoped single-file conditional change requires no separate planning; verify with focused tests; plan for ambiguity and broad dependencies | conditional statement, existing function, single file, direct execution, extended thinking, thorough reasoning, implementation strategy, reservation flow |
 | 142 | D | X | 정답 A. Temporal Metadata / Structured Provenance: include publication dates and observation periods to distinguish change over time from contradictory claims; preserve older evidence and check comparability | adoption, synthesis, contradictory, temporal differences, growth over time, publication date, data-collection period, discard, authoritative, provenance |
 | 143 | A | X | 정답 B. Bare Mode / System Prompt Extension: bypass automatic discovery and explicitly append root CLAUDE.md while retaining default system prompt; distinguish replacement and cache reuse; verify required security hooks and integrations | initialize, profiling, automatically discovering, nested, monorepo, startup time, enforce, replace, append, invocation |
-| 144 | — | — | — | — |
+| 144 | C | O | Explicit Reporting Criteria / Actionability vs Confidence: distinguish reportable defects and security issues from minor style preferences and accepted local patterns; explicit criteria address root cause without extra infrastructure | dismiss, not worth addressing, technically accurate, minor style preferences, explicit reporting criteria, accepted local patterns, genuine issues, actionable feedback, developer acceptance, infrastructure complexity |
 | 145 | — | — | — | — |
 | 146 | — | — | — | — |
 | 147 | — | — | — | — |
@@ -367,3 +367,5 @@
 - 12/16 Q142 신규 오답 D→A: Temporal Metadata / Structured Provenance. 발행일과 실제 데이터 수집 기간을 구조화하여 다른 시점의 관측과 동일 기간의 모순 구분. 최신 값 자동 우선·과거 자료 삭제보다 시간적 근거 보존; 지표 정의와 모집단·방법론 비교 필요. 누적 88/142 (62.0%), 다음 Q143, 남은 27문항.
 
 - 12/16 Q143 신규 오답 A→B: Bare Mode / System Prompt Extension. --bare로 자동 탐색 초기화 부담을 줄이고 --append-system-prompt-file ./CLAUDE.md로 기본 시스템 지침을 유지하며 루트 코딩 표준 추가. --system-prompt-file은 대체이며 자동 탐색 지연 해결 아님. 필요한 보안 훅·MCP는 별도 확인. Q019·29·36·92 관련 복습. 누적 88/143 (61.5%), 다음 Q144, 남은 26문항.
+
+- 12/16 Q144 신규 정답 C: Explicit Reporting Criteria / Actionability vs Confidence. 실제 버그·보안·안정성·데이터 손실 위험과 사소한 스타일 및 허용 패턴을 명시적으로 구분해 보고 잡음 감소. 높은 confidence가 높은 actionability를 의미하지 않음. Q046 동일 핵심 개념 정답 유지. 누적 89/144 (61.8%), 다음 Q145, 남은 25문항.
