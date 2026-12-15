@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 113/169 — 정답 70, 오답 43 (61.9%)**
-- **다음 문제 번호: 114**
+- **현재 답안 기록: 114/169 — 정답 70, 오답 44 (61.4%)**
+- **다음 문제 번호: 115**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 8 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 9 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -134,7 +134,7 @@
 | 111 | A | O | Batch Processing / Structured Output Management: Q107 repeated concept both correct; split files into bounded batches, validate stop reasons and complete JSON, merge and deduplicate findings, preserve coverage and cross-file context | continuous integration, continuous deployment, actionable feedback, minimize false positives, finding objects, truncated, parser failure, subset, merge, hard upper limit, stop reason, bounded batch, structured output, deterministic aggregation, deduplication, output budget, scalability |
 | 112 | D | X | 정답 B. Stateless API / Conversation History Management: pass relevant accumulated user, assistant and tool messages or maintain SDK sessions; no default two-turn memory limit; sensitive verification state enforced by backend | stateless, stateful, conversation history, subsequent requests, multi-step process, verification, identity verification, as if, earlier exchange, memory retention, by default, explicit configuration, accumulated history, application state, auditability |
 | 113 | A | O | Outcome-oriented Delegation / Subagent Autonomy: specify research objectives and measurable quality criteria, allow adaptable search strategies within scope and permissions; avoid over-prescriptive procedures and vague delegation | step-by-step instructions, specify, insufficient results, alternative approaches, emerging topics, tangential sources, surface, adaptability, research objectives, quality criteria, coverage breadth, source diversity, recency, rather than, prescribe, procedural steps, fallback directives, predetermined, exploratory, autonomy |
-| 114 | — | — | — | — |
+| 114 | B | X | 정답 D. MCP Prompts / Slash Commands: MCP prompts exposed as user-invoked /mcp__server__prompt commands with arguments; distinguish model-controlled tools, application-controlled resources and user-controlled prompts | expose, in addition to, accessible, prepended, system-level context, tool registry, invoke automatically, surfaced, @-mentionable, fetched, slash command, arguments, workflow template, namespace, user-controlled, model-controlled |
 | 115 | — | — | — | — |
 | 116 | — | — | — | — |
 | 117 | — | — | — | — |
@@ -297,3 +297,5 @@
 - 12/15 Q112 신규 오답 D→B: Stateless API / Conversation History Management. Messages API는 무상태이며 이후 요청에 관련 누적 대화 및 도구 결과를 전달하거나 SDK 세션을 유지해야 함. 기본 2턴 기억 제한은 없음. 민감한 인증 진행 상태와 권한은 백엔드에서 별도로 관리. 컨텍스트 윈도 크기 제한과 구분. 누적 69/112 (61.6%), 다음 Q113, 남은 57문항.
 
 - 12/15 Q113 신규 정답 A: Outcome-oriented Delegation / Subagent Autonomy. 상세 검색 절차 강제 대신 연구 목표·커버리지·출처 다양성·최신성 등 평가 가능한 품질 기준을 정의하고 서브에이전트가 전략을 적응적으로 결정하도록 위임. 모호한 목표만 제공하거나 고정된 fallback을 추가하는 방식과 구분. 작업 범위와 권한 제약 유지. 누적 70/113 (61.9%), 다음 Q114, 남은 56문항.
+
+- 12/15 Q114 신규 오답 B→D: MCP Prompts / Slash Commands. 문제은행 기준 MCP Prompts는 /mcp__server__prompt 형태의 사용자 호출 명령으로 제공되고 인자 전달 가능. Tools는 model-controlled tool calls, Resources는 application-controlled 참고 데이터 및 @ 참조, Prompts는 user-controlled 재사용 템플릿. 프롬프트와 도구 등록 목록 혼동 주의. 누적 70/114 (61.4%), 다음 Q115, 남은 55문항.
