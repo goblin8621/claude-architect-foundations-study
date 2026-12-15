@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 123/169 — 정답 76, 오답 47 (61.8%)**
-- **다음 문제 번호: 124**
+- **현재 답안 기록: 124/169 — 정답 76, 오답 48 (61.3%)**
+- **다음 문제 번호: 125**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 18 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 19 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -144,7 +144,7 @@
 | 121 | A | O | Forced Tool Selection / Tool Execution Ordering: named tool_choice forces extract_metadata first; validate DOI and pass tool results to subsequent requests for enrichment; auto and any do not enforce specific tool; do not force extraction every turn | structured data extraction, unstructured documents, metadata, enrichment, citation, DOI, edge cases, subsequent turns, reorder, prioritize, forced tool selection, tool dependency, prerequisite, execution ordering, staged orchestration |
 | 122 | B | O | Instructive Error Messages / Context-aware Recovery: preserve is_error true, explain specific failure cause and actionable next steps; distinguish transient retry from alternative lookup or escalation; avoid blind retry and premature escalation | instructive, generic error, catch exceptions, failure mode, identical call, turn limit, alternative tools, recovery action, error-type-specific, transient error, infrastructure error, transparently, surface an error, intercept, hardcoded, blind retry, premature escalation |
 | 123 | B | O | Hierarchical Instructions / Scoped Configuration: keep shared rules in root CLAUDE.md and component-specific guidance in nested scoped files; explicitly document exceptions and avoid irrelevant context; contrast Q118 file references and Q119 hooks | repository-wide, root directory, expectations, additional requirements, financial fields, conflict with, general preference, guidance, without burdening, unrelated work, elsewhere, broadly applicable, scoped instruction file, relevant directory, hierarchical, nested, override, regardless of |
-| 124 | — | — | — | — |
+| 124 | B | X | 정답 A. Managed Code Review / REVIEW.md: repository-root review-specific instructions suppress duplicate CI lint findings and generated files; require concrete line-level evidence for rendering issues; distinguish managed GitHub App from custom Actions workflow | managed code review, in addition to, findings, unwanted noise, enforced, generated code, rendering helper, intentional, resemble, anti-pattern, genuine logic bugs, preserve detection, skip rules, verification requirement, cite a specific line, suppress, stricter evidence |
 | 125 | — | — | — | — |
 | 126 | — | — | — | — |
 | 127 | — | — | — | — |
@@ -318,3 +318,5 @@
 - 12/15 Q122 신규 정답 B: Instructive Error Messages / Context-aware Recovery. is_error true 유지, 구체적 오류 원인 및 실행 가능한 다음 행동 전달. 데이터 오류는 대체 조회, 일시적 인프라 오류는 제한된 재시도, 복구 불가 시 이관. generic error로 인한 blind retry 및 premature escalation 방지. Q088 관련 개념 모두 정답. Q121~122 2연속 정답. 누적 75/122 (61.5%), 다음 Q123, 남은 47문항.
 
 - 12/15 Q123 신규 정답 B: Hierarchical Instructions / Scoped Configuration. 공통 빌드·테스트·보안 규칙은 루트 CLAUDE.md에 유지, 특정 결제 서비스 규칙은 해당 디렉터리의 scoped instruction file에 정의. 충돌 예외 및 적용 범위 명확화, 관련 없는 작업의 컨텍스트 부담 방지. Q118 일회성 @ 참조 및 Q119 결정적 Hook과 비교. Q121~123 3연속 정답. 누적 76/123 (61.8%), 다음 Q124, 남은 46문항.
+
+- 12/15 Q124 신규 오답 B→A: Managed Code Review / REVIEW.md. 문제은행 기준 Claude GitHub App 관리형 리뷰에는 루트 REVIEW.md로 CI 린트 중복 및 생성 파일 지적 제외, 렌더링 관련 실제 오류를 보여주는 특정 코드 줄 근거 요구. 커스텀 GitHub Actions 워크플로 및 일반 CLAUDE.md와 구분. Q110 퓨샷 일반화와 함께 오탐 감소 전략 복습. 누적 76/124 (61.3%), 다음 Q125, 남은 45문항.
