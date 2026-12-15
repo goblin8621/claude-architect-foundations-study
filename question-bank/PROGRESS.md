@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 93/169 — 정답 58, 오답 35 (62.4%)**
-- **다음 문제 번호: 94**
+- **현재 답안 기록: 94/169 — 정답 59, 오답 35 (62.8%)**
+- **다음 문제 번호: 95**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 53 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 54 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -114,7 +114,7 @@
 | 91 | D | O | Project-scoped Skills: .claude/skills/migrate-component/SKILL.md committed to version control; team shares slash-invoked workflow; distinguish personal skills, CLAUDE.md and settings.json | accelerate, frequently, migrate, step-by-step workflow, invoke, stay in sync, iterate on, each developer's machine, instruction block, project root, committed to version control, project-scoped |
 | 92 | B | O | Bare Mode / System Prompt Extension: skip automatic discovery with --bare and explicitly append root CLAUDE.md using --append-system-prompt-file; preserve default system instructions; distinguish replace, cache reuse and manual duplication | initialize, profiling, automatically discovering, nested, monorepo, startup time, while ensuring, enforce, root-level, replace, bypass, bare, append, explicitly, invocation, cache reuse |
 | 93 | C | O | Coordinator-managed Parallelization / Orchestrator-Worker: distribute independent precedent subsets to parallel workers, track status and failures centrally, aggregate before synthesis; avoid unnecessary recursive delegation or queue infrastructure | precedent, landmark case, cite, sequentially, latency, while preserving, monitor, debug, worker pool, subset, aggregate, recursive hierarchy, subdivide, granularity, fan-out, fan-in |
-| 94 | — | — | — | — |
+| 94 | A | O | Iterative Research Loop / Gap-driven Redelegation: coordinator evaluates synthesis gaps, redelegates targeted queries to specialist agents, re-synthesizes before report generation; preserve roles and bounded stopping criteria | initial pass, flag, remain unanswered, relevant information, subtopics, proceed directly to, incomplete coverage, completeness, evaluate for gaps, redelegate, targeted queries, breadth, probability, autonomously, fill knowledge gaps, stopping criteria |
 | 95 | — | — | — | — |
 | 96 | — | — | — | — |
 | 97 | — | — | — | — |
@@ -251,3 +251,5 @@
 - 12/15 Q092 신규 정답 B: Bare Mode / System Prompt Extension. --bare로 자동 탐색 초기화 부담 감소, --append-system-prompt-file ./CLAUDE.md로 루트 표준 명시적 추가 및 기본 시스템 지침 유지. 교체 옵션, 지침 반복 작성, 캐시 재사용과 구분. 프롬프트 지침만으로 강제 준수 보장되지 않으며 필요한 확장 기능은 별도 구성. Q088~092 신규 5연속 정답. 누적 57/92 (62.0%), 다음 Q093, 남은 77문항.
 
 - 12/15 Q093 신규 정답 C: Coordinator-managed Parallelization / Orchestrator-Worker. 독립 판례를 부분 집합으로 나눠 병렬 분석하고 코디네이터가 작업 범위·상태·실패·재시도·출처 및 결과를 중앙 관리, 종합 전 취합. 메시지 큐와 재귀 위임은 불필요한 복잡성을 추가할 수 있음. Q088~093 신규 6연속 정답. 누적 58/93 (62.4%), 다음 Q094, 남은 76문항.
+
+- 12/15 Q094 신규 정답 A: Iterative Research Loop / Gap-driven Redelegation. 종합 결과를 품질 관리 체크포인트로 사용하고, 코디네이터가 정보 공백 평가 후 전문 검색·문서 분석 에이전트에 목표를 좁혀 재위임, 재종합 후 보고서 생성. 역할 분리와 중단 기준 유지. 초기 검색 범위 확대 및 한계 공개는 보완책. Q088~094 신규 7연속 정답. 누적 59/94 (62.8%), 다음 Q095, 남은 75문항.
