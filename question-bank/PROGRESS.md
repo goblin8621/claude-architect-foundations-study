@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 129/169 — 정답 79, 오답 50 (61.2%)**
-- **다음 문제 번호: 130**
+- **현재 답안 기록: 130/169 — 정답 79, 오답 51 (60.8%)**
+- **다음 문제 번호: 131**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 24 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 25 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -150,7 +150,7 @@
 | 127 | A | X | 정답 C. Context Isolation / Context Handoff: summarize verified rendering findings and pass relevant context explicitly to a fresh physics subagent; independent exploration without handoff loses integration constraints; avoid clearing useful findings or extending overloaded context | subsystem, rendering, frame synchronization, integrate with, collision, rather than, typical patterns, spawn, independently, accumulated, summarize, initial context, targeted prompts, context isolation, context degradation, context handoff, context overload |
 | 128 | A | O | Coordinator-managed Parallelization / Observability: coordinator directly assigns independent precedent batches to parallel subagents, tracks progress and failures, validates coverage, retries failed tasks and aggregates before synthesis; avoid unnecessary hierarchy or queue infrastructure | legal case, precedent, landmark case, sequentially, latency, while preserving, monitor, debug, spawn parallel subagents, subset, aggregate, recursive hierarchy, granularity, asynchronously, observability, centralized orchestration, execution trace |
 | 129 | C | X | 정답 D. Test-driven Iteration / Verifiable Feedback: provide failing test case with concrete null input and expected output, make targeted fix and verify through tests; retain regression coverage instead of regenerating whole script | data migration, initial output, required fields, null values, edge cases, iterate toward, complete rewrite, regenerate, test case, expected output, test fixture, targeted fix, regression test, self-verification, verifiable feedback, test-driven iteration |
-| 130 | — | — | — | — |
+| 130 | B | X | 정답 A. Structured Tool Results / Ambiguity Resolution: explicit zero/one/multiple match states, concise disambiguating fields and targeted clarification; more history, arbitrary latest selection and identical retry do not resolve ambiguity | subscription, plausible, inaccurate, renewal date, unstructured paragraph, matching record, ambiguous search results, distinguish, concise, disambiguating fields, candidate, infer, whenever, clarifying question, operational state, arbitrary selection, structured tool result |
 | 131 | — | — | — | — |
 | 132 | — | — | — | — |
 | 133 | — | — | — | — |
@@ -332,3 +332,6 @@
 - 12/15 Q128 신규 정답 A: Coordinator-managed Parallelization / Observability. 독립 판례 분석을 코디네이터가 직접 병렬 서브에이전트에 할당하고 진행·실패 추적, 선택적 재시도, 전체 커버리지 검증 및 결과 취합 후 종합. 불필요한 재귀 계층·큐 인프라 회피. Q093 동일 개념 모두 정답, Q120 고정 순차 워크플로와 구분. 누적 79/128 (61.7%), 다음 Q129, 남은 41문항.
 
 - 12/15 Q129 신규 오답 C→D: Test-driven Iteration / Verifiable Feedback. null 포함 실제 실패 입력과 기대 출력을 테스트 케이스로 제공, 표적 수정 후 테스트로 자체 검증 및 회귀 방지. 상세 자연어 설명과 전체 재생성보다 객관적인 성공 기준이 중요. Q087 validation feedback loop 관련 복습. 누적 79/129 (61.2%), 다음 Q130, 남은 40문항.
+
+- 12/15 Q130 신규 오답 B→A: Structured Tool Results / Ambiguity Resolution. 0/1/복수 검색 결과 상태 및 간결한 후보 구별 필드 제공, 복수 후보가 남으면 확인 질문. 전체 결제 내역 추가, 최신 후보 임의 선택, 동일 검색 재시도는 모호성을 해소하지 못함. 누적 79/130 (60.8%), 다음 Q131, 남은 39문항.
+- Q001~130 중간점검: 정답 79, 오답 51, 정답률 60.8%. 10문항별 정답 수 7,5,5,5,7,6,7,7,6,8,5,5,6. Q121~130 정답 6/10, 오답 Q126(CLI limits), Q127(context handoff), Q129(test-driven iteration), Q130(structured ambiguity resolution). 최근 20문항 11/20(55%). 기존 반복 오답 및 결정적 강제/검증 가능성/명시적 상태 중심 복습. 기존 모의시험 일정 임의 변경 없음.
