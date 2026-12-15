@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 95/169 — 정답 60, 오답 35 (63.2%)**
-- **다음 문제 번호: 96**
+- **현재 답안 기록: 96/169 — 정답 60, 오답 36 (62.5%)**
+- **다음 문제 번호: 97**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 55 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 56 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -116,7 +116,7 @@
 | 93 | C | O | Coordinator-managed Parallelization / Orchestrator-Worker: distribute independent precedent subsets to parallel workers, track status and failures centrally, aggregate before synthesis; avoid unnecessary recursive delegation or queue infrastructure | precedent, landmark case, cite, sequentially, latency, while preserving, monitor, debug, worker pool, subset, aggregate, recursive hierarchy, subdivide, granularity, fan-out, fan-in |
 | 94 | A | O | Iterative Research Loop / Gap-driven Redelegation: coordinator evaluates synthesis gaps, redelegates targeted queries to specialist agents, re-synthesizes before report generation; preserve roles and bounded stopping criteria | initial pass, flag, remain unanswered, relevant information, subtopics, proceed directly to, incomplete coverage, completeness, evaluate for gaps, redelegate, targeted queries, breadth, probability, autonomously, fill knowledge gaps, stopping criteria |
 | 95 | D | O | Structured State Persistence / Context Management: persist per-issue identifiers, amounts, statuses, completed actions and pending tasks outside conversation history; retrieve active issue state; refresh backend data when needed | raise an issue, separate issues, refund inquiry, subscription, payment method, approaching context limits, throughout the session, narrative description, preserving, sliding window, retain, re-fetch, on demand, extract, persist, separate context layer |
-| 96 | — | — | — | — |
+| 96 | B | X | 정답 A. Requirements Discovery / Interview-driven Development: elicit missing requirements (invalidation, consistency, failure modes) before plan mode and implementation; distinguish what to build from how to build | caching layer, speed up, rough idea, production caching, considerations, robust implementation, iterative workflow, interview, surface, invalidation strategies, consistency guarantees, failure modes, minimal request, specification, TBD, uncertain areas, requirements elicitation |
 | 97 | — | — | — | — |
 | 98 | — | — | — | — |
 | 99 | — | — | — | — |
@@ -255,3 +255,5 @@
 - 12/15 Q094 신규 정답 A: Iterative Research Loop / Gap-driven Redelegation. 종합 결과를 품질 관리 체크포인트로 사용하고, 코디네이터가 정보 공백 평가 후 전문 검색·문서 분석 에이전트에 목표를 좁혀 재위임, 재종합 후 보고서 생성. 역할 분리와 중단 기준 유지. 초기 검색 범위 확대 및 한계 공개는 보완책. Q088~094 신규 7연속 정답. 누적 59/94 (62.8%), 다음 Q095, 남은 75문항.
 
 - 12/15 Q095 신규 정답 D: Structured State Persistence / Context Management. 다중 이슈 장기 세션의 주문 ID, 금액, 상태, 완료·대기 작업을 별도 구조화 컨텍스트 계층에 저장하고 필요 시 해당 이슈 조회. 슬라이딩 윈도와 자연어 요약의 정보 손실, MCP 재조회만으로 이전 대화 약속 복원 불가와 구분. 최신 백엔드 상태는 필요 시 재검증. Q088~095 신규 8연속 정답. 누적 60/95 (63.2%), 다음 Q096, 남은 74문항.
+
+- 12/15 Q096 신규 오답 B→A: Requirements Discovery / Interview-driven Development. 운영 캐싱 경험 부족과 요구사항 불명확이 핵심이므로 사용자 인터뷰로 무효화·일관성·장애 대응 등 누락 요구사항 발굴 후 명세, plan mode, 구현 순서로 진행. 무엇을 구현할지와 어떻게 구현할지 구분. Q088~095 8연속 정답 이후 오답. 누적 60/96 (62.5%), 다음 Q097, 남은 73문항.
