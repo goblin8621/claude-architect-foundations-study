@@ -2,7 +2,7 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 100/169 — 정답 62, 오답 38 (62.0%)**
+- **현재 답안 기록: 100/169 — 정답 63, 오답 37 (63.0%)**
 - **다음 문제 번호: 101**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
@@ -120,7 +120,7 @@
 | 97 | C | X | 정답 B. Idempotency Key / Ambiguous Outcome Recovery: check status associated with the original idempotency key before retrying; prevent duplicate refunds, do not claim unverified success or rely on reconciliation; distinguish Q088 transient errors from ambiguous side-effecting operations | time out, determine whether, naive retry, issue a refund, duplicate refund, unnecessarily, ambiguous outcome, idempotency, retrieve the status, associated with, reconciliation, transient failure, side effect, escalate |
 | 98 | A | O | Confidence Calibration / Risk-based Human Review: field-level confidence scores calibrated on labeled validation data; allocate limited 20% review capacity to highest estimated error risk; distinguish schema validity from semantic accuracy | semantic errors, structural validity, semantic accuracy, duration, ingredient quantity, reviewer capacity, allocate, field-level, confidence score, calibrate, threshold, labeled validation set, formatting anomalies, randomly sample, prioritize, explicitly marked |
 | 99 | A | O | Context Isolation / Subagent Delegation: focused investigations in separate context windows, return concise evidence with file paths and untested branches; main agent coordinates and preserves high-level understanding; resets and selective retrieval are complementary | untested code paths, legacy payment processing, spanning, noticeably, less accurate, previously discussed, trace, spawn subagents, coordinate findings, high-level understanding, selectively, scratchpad, context reset, sole reference, context isolation, concise findings |
-| 100 | C | X | 정답 A. MCP Tool Discovery / Cross-server Tool Access: connected servers expose permitted tools to same workflow; distinguish discovery from selection and simultaneous availability from simultaneous execution; least privilege and deferred loading caveats | configured, Git operations, ticket management, across these servers, discovered, at connection time, available simultaneously, sequentially, routing calls, name prefixes, most relevant, loads only, specify, at a time, least privilege |
+| 100 | A | O | MCP Tool Discovery / Multi-server Integration: tools from configured servers available in unified environment subject to permissions; discovery and tool invocation distinct; server namespace and least privilege; simultaneous availability not necessarily parallel execution | configured, git operations, ticket management, across servers, discovered, connection time, available simultaneously, sequentially, routing, tool name prefix, most relevant, specify, at a time, least privilege, tool discovery |
 | 101 | — | — | — | — |
 | 102 | — | — | — | — |
 | 103 | — | — | — | — |
@@ -266,3 +266,6 @@
 
 - 12/15 Q100 신규 오답 C→A: MCP Tool Discovery / Cross-server Tool Access. 여러 연결 서버의 허용 도구를 동일 워크플로에서 활용 가능. 도구 탐색과 선택, 동시 사용 가능성과 동시 실행 구분. 권한·필터링·지연 로딩에 따라 실제 모델 노출 범위 달라질 수 있음. 최소 권한 적용. 누적 62/100 (62.0%), 다음 Q101, 남은 69문항.
 - Q001~100 중간점검: 62/100 (62.0%), 오답 38. 10문항별 7/10,5/10,5/10,5/10,7/10,6/10,7/10,7/10,6/10,7/10. Q091~100 오답 Q096 (Requirements Discovery), Q097 (Idempotency Key), Q100 (MCP Tool Discovery). Q041~100 40/60 (66.7%), Q001~040 22/40 (55.0%). Q076~077 복습 2/2 별도 유지. 순차 풀이 계속 진행, 모의시험 미응시, 기존 일정 변경 없음.
+
+- 12/15 Q100 신규 정답 A: MCP Tool Discovery / Multi-server Integration. 연결된 여러 MCP 서버의 도구를 권한 범위 안에서 통합 사용, 서버별 네임스페이스와 최소 권한 적용. 동시에 사용 가능함과 실제 병렬 호출 구분. Q098~100 3연속 정답. 누적 63/100 (63.0%), 다음 Q101, 남은 69문항.
+- Q001~100 중간점검: 정답 63, 오답 37, 정답률 63.0%. 10문항별 7/10,5/10,5/10,5/10,7/10,6/10,7/10,7/10,6/10,8/10. Q091~100 오답 Q096 (Requirements Discovery vs Plan Mode), Q097 (Idempotency Key / Ambiguous Outcome Recovery). Q001~040 22/40 (55.0%), Q041~100 41/60 (68.3%). Q076~077 복습 2/2 별도. 순차 풀이 100/169 진행 중, 모의시험 일정은 사용자 지시에 따름.
