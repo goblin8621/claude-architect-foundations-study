@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 146/169 — 정답 89, 오답 57 (61.0%)**
-- **다음 문제 번호: 147**
+- **현재 답안 기록: 147/169 — 정답 89, 오답 58 (60.5%)**
+- **다음 문제 번호: 148**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 41 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 42 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -167,7 +167,7 @@
 | 144 | C | O | Explicit Reporting Criteria / Actionability vs Confidence: distinguish reportable defects and security issues from minor style preferences and accepted local patterns; explicit criteria address root cause without extra infrastructure | dismiss, not worth addressing, technically accurate, minor style preferences, explicit reporting criteria, accepted local patterns, genuine issues, actionable feedback, developer acceptance, infrastructure complexity |
 | 145 | C | X | 정답 B. Ownership Boundaries / Shared Interface Contracts: define nonoverlapping responsibilities, common event schema and naming, persistence interface and deliverables before delegation; validate integration; sequential execution alone does not solve conflicting assumptions | audit logging, authentication flows, database persistence, broad instruction, incompatible, assumption, ownership boundary, shared event contract, required deliverables, delegation |
 | 146 | C | X | 정답 A. Context Engineering / Claim-level Provenance: pass synthesis draft plus structured claim-to-URL and excerpt index; preserve evidence efficiently; post-processing citation reconstruction risks mismatches; Q078 related repeated concept | raw content, key insights, coherent, narrative draft, proper source citations, completeness, efficiency, relevant excerpts, structured source index, post-processing pipeline, accumulated context |
-| 147 | — | — | — | — |
+| 147 | B | X | 정답 D. Data Freshness / Structured Summary / Session Isolation: start new session with durable case context and fetch volatile operational facts from authoritative tools; prompt preference alone leaves stale evidence in context | returning customer, billing dispute, stale tool results, outdated, subsequent, resume, re-fetch, structured summary, resolution status, durable context, volatile data, authoritative source |
 | 148 | — | — | — | — |
 | 149 | — | — | — | — |
 | 150 | — | — | — | — |
@@ -373,3 +373,5 @@
 - 12/16 Q145 신규 오답 C→B: Ownership Boundaries / Shared Interface Contracts. 위임 전에 비중첩 책임·공유 이벤트 스키마 및 명명 규칙·영속성 인터페이스·필수 산출물과 테스트를 정의하고 완료 후 통합 검증. 순차 실행만으로 책임 및 계약 불명확성 해결 불가. 누적 89/145 (61.4%), 다음 Q146, 남은 24문항.
 
 - 12/16 Q146 신규 오답 C→A: Context Engineering / Claim-level Provenance. 3K 종합 초안과 주장별 출처 URL·발췌문 색인을 전달해 전체 원본 120K 전달 없이 근거와 인용 추적성 보존. 사후 출처 매칭은 원래 근거 손실 및 불일치 위험. Q078 유사 문항 정답 이후 재오답; Q079·142의 출처 메타데이터와 함께 복습. 누적 89/146 (61.0%), 다음 Q147, 남은 23문항.
+
+- 12/16 Q147 신규 오답 B→D: Data Freshness / Structured Summary / Session Isolation. 과거 상담의 안정적 맥락만 구조화하여 새 세션에 주입하고 변동 가능한 환불·주문·계정 상태는 필요한 조회 툴로 다시 확인. 최근 결과 우선 프롬프트만으로 과거 정보 영향 제거 불가; 상태 변경 툴의 자동 재실행 회피. 누적 89/147 (60.5%), 다음 Q148, 남은 22문항.
