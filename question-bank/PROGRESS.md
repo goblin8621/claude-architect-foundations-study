@@ -2,7 +2,7 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 140/169 — 정답 86, 오답 54 (61.4%)**
+- **현재 답안 기록: 140/169 — 정답 87, 오답 53 (62.1%)**
 - **다음 문제 번호: 141**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
@@ -160,7 +160,7 @@
 | 137 | B | O | Source Grounding / Evidence Traceability: attach source citations or supporting excerpts with stable document locations to each obligation and validate evidence supports extracted fields; schema validity does not guarantee factual accuracy | contract obligation, compliance workflow, valid-looking, supported by, auditability, verification, source citation, supporting excerpt, stable document location, extracted fields, document-level, field-level, threshold, source grounding, traceability, attribution, evidence provenance |
 | 138 | A | X | 정답 B. Validation Retry vs Missing Source Evidence: retry with validation feedback repairs representation errors when facts exist; missing co-authors require authorized retrieval, explicit missing state or review, not repeated retries; distinguish LEAST effective | automatic retries, validation failure, appended, resolve, least effective, nested object, flat array, co-authors, et al., external document, locale-formatted, evidence availability, representation error, missing information, normalization, hallucination |
 | 139 | C | O | Selective Delegation / Coordinator Direct Execution: answer straightforward summaries from existing coordinator context, reserve subagents for specialized research, parallel work and complex analysis; eliminate unnecessary invocation rather than optimize its overhead | production monitoring, follow-up queries, consistently, investigation reveals, spawn, accumulated findings, orchestrating, pregenerate, overhead, straightforward, existing context, reserving A for B, invocation, on demand, selective delegation, routing policy, latency |
-| 140 | A | X | 정답 D. Incremental Codebase Exploration: Grep authentication entry points, Read targeted files, follow imports and function calls incrementally; avoid broad parallel exploration and unnecessary context consumption | developer productivity, unfamiliar codebase, legacy systems, boilerplate code, authentication, authorization, exploration strategy, respecting context limits, simultaneously, architectural overview, entry point, locate, follow imports, function calls, incrementally, execution path, targeted exploration, context-efficient discovery |
+| 140 | D | O | Incremental Codebase Exploration / Just-in-time Context Retrieval: Grep high-signal authentication entry points, Read relevant files, incrementally follow imports and function calls to map actual execution paths; avoid exhaustive reading and unnecessary parallel delegation | developer productivity, unfamiliar codebase, legacy systems, boilerplate code, authentication, authorization, exploration strategy, respecting context limits, entry point, simultaneously, incrementally, locate, follow imports, function calls, execution path, dependency tracing, just-in-time retrieval |
 | 141 | — | — | — | — |
 | 142 | — | — | — | — |
 | 143 | — | — | — | — |
@@ -356,3 +356,6 @@
 
 - 12/16 Q140 신규 오답 A→D: Incremental Codebase Exploration. Grep으로 인증 진입점을 찾고 Read로 핵심 파일을 확인한 뒤 import와 함수 호출 관계를 점진적으로 추적. 코드베이스 크기와 조사 범위 구분, 모든 서비스 병렬 탐색보다 실제 실행 경로 중심 탐색. Q125 Grep+Read 및 Q139 선택적 위임과 연결. 누적 86/140 (61.4%), 다음 Q141, 남은 29문항.
 - Q001~140 중간점검: 정답 86, 오답 54, 정답률 61.4%. 10문항별 정답 수 7,5,5,5,7,6,7,7,6,8,5,5,6,7. Q131~140 정답 7/10, 오답 Q134(D→C schema compliance), Q138(A→B missing evidence vs retry), Q140(A→D incremental exploration). 최근 20문항 13/20(65%). 기존 모의시험 일정 임의 변경 없음.
+
+- 12/16 Q140 신규 정답 D: Incremental Codebase Exploration / Just-in-time Context Retrieval. Grep으로 인증 진입점 검색, 관련 파일 Read, import 및 함수 호출을 점진적으로 추적하여 실제 실행 흐름과 인증·인가 아키텍처 파악. 전체 파일 읽기 및 불필요한 병렬 위임 회피. Q089·125·139 관련 개념. 누적 87/140 (62.1%), 다음 Q141, 남은 29문항.
+- Q001~140 중간점검: 정답 87, 오답 53, 정답률 62.1%. 10문항별 정답 수 7,5,5,5,7,6,7,7,6,8,5,5,6,8. Q131~140 정답 8/10, 오답 Q134(tool input_schema), Q138(missing evidence vs retry). 최근 20문항 14/20(70%). 구조화된 추출 및 검증 오류와 원본 근거 부족 구분 우선 복습. 기존 일정 임의 변경 없음.
