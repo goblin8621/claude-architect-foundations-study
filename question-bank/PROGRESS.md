@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 130/169 — 정답 79, 오답 51 (60.8%)**
-- **다음 문제 번호: 131**
+- **현재 답안 기록: 131/169 — 정답 80, 오답 51 (61.1%)**
+- **다음 문제 번호: 132**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 25 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 26 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -151,7 +151,7 @@
 | 128 | A | O | Coordinator-managed Parallelization / Observability: coordinator directly assigns independent precedent batches to parallel subagents, tracks progress and failures, validates coverage, retries failed tasks and aggregates before synthesis; avoid unnecessary hierarchy or queue infrastructure | legal case, precedent, landmark case, sequentially, latency, while preserving, monitor, debug, spawn parallel subagents, subset, aggregate, recursive hierarchy, granularity, asynchronously, observability, centralized orchestration, execution trace |
 | 129 | C | X | 정답 D. Test-driven Iteration / Verifiable Feedback: provide failing test case with concrete null input and expected output, make targeted fix and verify through tests; retain regression coverage instead of regenerating whole script | data migration, initial output, required fields, null values, edge cases, iterate toward, complete rewrite, regenerate, test case, expected output, test fixture, targeted fix, regression test, self-verification, verifiable feedback, test-driven iteration |
 | 130 | B | X | 정답 A. Structured Tool Results / Ambiguity Resolution: explicit zero/one/multiple match states, concise disambiguating fields and targeted clarification; more history, arbitrary latest selection and identical retry do not resolve ambiguity | subscription, plausible, inaccurate, renewal date, unstructured paragraph, matching record, ambiguous search results, distinguish, concise, disambiguating fields, candidate, infer, whenever, clarifying question, operational state, arbitrary selection, structured tool result |
-| 131 | — | — | — | — |
+| 131 | D | O | Uncertainty Preservation / Evidence-based Synthesis: distinguish established and contested findings, preserve source-specific uncertainty, methodology and supporting evidence; avoid artificial consensus, unjustified weighted averages and filtering uncertain evidence | uncertainty, conflicting findings, synthesize, nuance, excessive qualifications, methodology, peer-reviewed, confidence interval, arbitrarily, vague, normalize, confidence-weighted average, corroborate, well-established, contested findings, supporting evidence, preserve |
 | 132 | — | — | — | — |
 | 133 | — | — | — | — |
 | 134 | — | — | — | — |
@@ -335,3 +335,5 @@
 
 - 12/15 Q130 신규 오답 B→A: Structured Tool Results / Ambiguity Resolution. 0/1/복수 검색 결과 상태 및 간결한 후보 구별 필드 제공, 복수 후보가 남으면 확인 질문. 전체 결제 내역 추가, 최신 후보 임의 선택, 동일 검색 재시도는 모호성을 해소하지 못함. 누적 79/130 (60.8%), 다음 Q131, 남은 39문항.
 - Q001~130 중간점검: 정답 79, 오답 51, 정답률 60.8%. 10문항별 정답 수 7,5,5,5,7,6,7,7,6,8,5,5,6. Q121~130 정답 6/10, 오답 Q126(CLI limits), Q127(context handoff), Q129(test-driven iteration), Q130(structured ambiguity resolution). 최근 20문항 11/20(55%). 기존 반복 오답 및 결정적 강제/검증 가능성/명시적 상태 중심 복습. 기존 모의시험 일정 임의 변경 없음.
+
+- 12/15 Q131 신규 정답 D: Uncertainty Preservation / Evidence-based Synthesis. 확립된 사실과 논쟁 중인 결과를 구분하고 각 출처의 원래 불확실성, 방법론, 근거 보존. 350억 달러 추정치의 95% 신뢰구간 280~420억 달러와 500억 달러 산업 추정치를 별도로 제시. 근거 없는 가중 평균·정보 필터링·인위적 합의 회피. Q098·104 confidence calibration과 구분. 누적 80/131 (61.1%), 다음 Q132, 남은 38문항.
