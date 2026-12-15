@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 89/169 — 정답 54, 오답 35 (60.7%)**
-- **다음 문제 번호: 90**
+- **현재 답안 기록: 90/169 — 정답 55, 오답 35 (61.1%)**
+- **다음 문제 번호: 91**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 49 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 50 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -110,7 +110,7 @@
 | 87 | C | X | 정답 A. Validation Feedback Loop / Error-informed Retry: send previous output and specific Pydantic error with correction instructions, revalidate with bounded retries; preprocessing is preventive, not direct recovery; preserve semantic accuracy and explicit range rules | structured data extraction, unstructured documents, validate, edge cases, gracefully, expected float, without modification, identical failures, recover from, follow-up request, eliminate variability, pre-process, reprocess, larger model tier, bounded retry |
 | 88 | D | O | Structured Error Handling / Retryability: return machine-readable retriable=false and customer-friendly explanation for permanent business errors; bounded retry for transient errors, idempotency for side effects | high-ambiguity, billing disputes, first-contact resolution, transient, permanent, exceed, return window, already refunded, wasted retries, plain text message, retriable, distinguish A from B, eligibility, customer-friendly, customer-facing |
 | 89 | A | O | Turn-limited Agentic Review / Just-in-Time Context Retrieval: search symbols and read unchanged callers, verify cross-file findings from actual evidence; fixed dependency hops and prompt-only reasoning less effective; Q005 near duplicate | static prompt, diff, unchanged files, asynchronously, cross-file interactions, rename parameters, caller, account for, production incidents, turn-limited, follow references, dependency graph, dependency hops, direct dependents, aggregate, deduplicate, just-in-time retrieval |
-| 90 | — | — | — | — |
+| 90 | D | O | Session Management / Named Resume: --resume auth-deep-dive restores specific named session; --continue latest conversation in current directory; --session-id assigns UUID; external file state not automatically restored | authentication flows, legacy monolith, build up context, significant, specific investigation, since then, resume, pick up where left off, most recent, transcript, start fresh, by name |
 | 91 | — | — | — | — |
 | 92 | — | — | — | — |
 | 93 | — | — | — | — |
@@ -242,3 +242,6 @@
 - 12/14 Q088 신규 정답 D: Structured Error Handling / Retryability. 영구적 비즈니스 오류에 retriable=false 및 고객용 설명 제공, 일시적 기술 오류는 제한적 재시도와 backoff, 상태 변경 작업의 멱등성 고려. 자연어 오류 추론보다 명시적 구조화 신호가 적합. Q087 검증 오류 피드백과 구분. 누적 53/88 (60.2%), 다음 Q089, 남은 81문항.
 
 - 12/14 Q089 신규 정답 A: Turn-limited Agentic Review / Just-in-Time Context Retrieval. 변경 파일만 제공하는 정적 프롬프트의 근거 부족을 해결하기 위해 Grep/Read 등으로 변경되지 않은 호출부와 관련 참조를 동적으로 탐색 및 검증. 턴 한도로 비용·지연 관리. 고정 dependency hops/병렬 직접 의존성 분석은 보완책, 추론 강화만으로 미제공 근거 확인 불가. Q005 유사 문항 정답 유지, Q084 동적 작업 분해 오답과 연계 복습. 누적 54/89 (60.7%), 다음 Q090, 남은 80문항.
+
+- 12/15 Q090 신규 정답 D: Session Management / Named Resume. 특정 과거 세션은 --resume 이름/ID, 현재 디렉터리 최신 대화는 --continue, --session-id는 UUID 지정. 컨텍스트 복원과 외부 파일 상태 복원 구분. Q088~090 신규 3연속 정답. 누적 55/90 (61.1%), 다음 Q091, 남은 79문항.
+- Q001~090 중간점검: 55/90 (61.1%), 오답 35. 10문항별 7/10,5/10,5/10,5/10,7/10,6/10,7/10,7/10,6/10. Q081~090 오답 Q082 (Cache TTL), Q084 (Dynamic Task Decomposition), Q086 (Detection vs Filtering; Q081 유사 문항 재오답), Q087 (Validation Feedback Loop). 2차 구간 Q041~090 33/50 (66.0%), 1차 22/40 (55.0%). Q076~077 복습 2/2 별도 유지. 12/14 순차 풀이 완료 목표 미달, 12/15 현재 순차 풀이 지속, 예정된 모의시험 미응시; 일정 변경은 사용자 지시에 따름.
