@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 112/169 — 정답 69, 오답 43 (61.6%)**
-- **다음 문제 번호: 113**
+- **현재 답안 기록: 113/169 — 정답 70, 오답 43 (61.9%)**
+- **다음 문제 번호: 114**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 7 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 8 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -133,7 +133,7 @@
 | 110 | A | X | 정답 B. Few-shot Prompting / Generalization: annotated contrastive examples of acceptable and genuine issues per category teach decision boundaries and generalization to unseen patterns; keyword filtering risks false negatives | false positive, false negative, flagged findings, consistent patterns, contradict, team conventions, deployment context, degrade, genuine issues, generalize, novel patterns, annotated snippets, distinguish, acceptable patterns, post-processing, keyword matching, trade-off, decision boundary, few-shot prompting |
 | 111 | A | O | Batch Processing / Structured Output Management: Q107 repeated concept both correct; split files into bounded batches, validate stop reasons and complete JSON, merge and deduplicate findings, preserve coverage and cross-file context | continuous integration, continuous deployment, actionable feedback, minimize false positives, finding objects, truncated, parser failure, subset, merge, hard upper limit, stop reason, bounded batch, structured output, deterministic aggregation, deduplication, output budget, scalability |
 | 112 | D | X | 정답 B. Stateless API / Conversation History Management: pass relevant accumulated user, assistant and tool messages or maintain SDK sessions; no default two-turn memory limit; sensitive verification state enforced by backend | stateless, stateful, conversation history, subsequent requests, multi-step process, verification, identity verification, as if, earlier exchange, memory retention, by default, explicit configuration, accumulated history, application state, auditability |
-| 113 | — | — | — | — |
+| 113 | A | O | Outcome-oriented Delegation / Subagent Autonomy: specify research objectives and measurable quality criteria, allow adaptable search strategies within scope and permissions; avoid over-prescriptive procedures and vague delegation | step-by-step instructions, specify, insufficient results, alternative approaches, emerging topics, tangential sources, surface, adaptability, research objectives, quality criteria, coverage breadth, source diversity, recency, rather than, prescribe, procedural steps, fallback directives, predetermined, exploratory, autonomy |
 | 114 | — | — | — | — |
 | 115 | — | — | — | — |
 | 116 | — | — | — | — |
@@ -295,3 +295,5 @@
 - 12/15 Q111 신규 정답 A: Batch Processing / Structured Output Management. max_tokens로 잘린 JSON은 불완전한 결과로 처리하고 변경 파일을 제한된 배치로 분할, 각 결과 검증·병합·중복 제거, 전체 심각도 및 필요한 파일 간 공통 컨텍스트 보존. Q107·111 동일 개념 모두 정답. 누적 69/111 (62.2%), 다음 Q112, 남은 58문항.
 
 - 12/15 Q112 신규 오답 D→B: Stateless API / Conversation History Management. Messages API는 무상태이며 이후 요청에 관련 누적 대화 및 도구 결과를 전달하거나 SDK 세션을 유지해야 함. 기본 2턴 기억 제한은 없음. 민감한 인증 진행 상태와 권한은 백엔드에서 별도로 관리. 컨텍스트 윈도 크기 제한과 구분. 누적 69/112 (61.6%), 다음 Q113, 남은 57문항.
+
+- 12/15 Q113 신규 정답 A: Outcome-oriented Delegation / Subagent Autonomy. 상세 검색 절차 강제 대신 연구 목표·커버리지·출처 다양성·최신성 등 평가 가능한 품질 기준을 정의하고 서브에이전트가 전략을 적응적으로 결정하도록 위임. 모호한 목표만 제공하거나 고정된 fallback을 추가하는 방식과 구분. 작업 범위와 권한 제약 유지. 누적 70/113 (61.9%), 다음 Q114, 남은 56문항.
