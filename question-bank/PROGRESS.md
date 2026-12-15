@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 139/169 — 정답 86, 오답 53 (61.9%)**
-- **다음 문제 번호: 140**
+- **현재 답안 기록: 140/169 — 정답 86, 오답 54 (61.4%)**
+- **다음 문제 번호: 141**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 34 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 35 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -160,7 +160,7 @@
 | 137 | B | O | Source Grounding / Evidence Traceability: attach source citations or supporting excerpts with stable document locations to each obligation and validate evidence supports extracted fields; schema validity does not guarantee factual accuracy | contract obligation, compliance workflow, valid-looking, supported by, auditability, verification, source citation, supporting excerpt, stable document location, extracted fields, document-level, field-level, threshold, source grounding, traceability, attribution, evidence provenance |
 | 138 | A | X | 정답 B. Validation Retry vs Missing Source Evidence: retry with validation feedback repairs representation errors when facts exist; missing co-authors require authorized retrieval, explicit missing state or review, not repeated retries; distinguish LEAST effective | automatic retries, validation failure, appended, resolve, least effective, nested object, flat array, co-authors, et al., external document, locale-formatted, evidence availability, representation error, missing information, normalization, hallucination |
 | 139 | C | O | Selective Delegation / Coordinator Direct Execution: answer straightforward summaries from existing coordinator context, reserve subagents for specialized research, parallel work and complex analysis; eliminate unnecessary invocation rather than optimize its overhead | production monitoring, follow-up queries, consistently, investigation reveals, spawn, accumulated findings, orchestrating, pregenerate, overhead, straightforward, existing context, reserving A for B, invocation, on demand, selective delegation, routing policy, latency |
-| 140 | — | — | — | — |
+| 140 | A | X | 정답 D. Incremental Codebase Exploration: Grep authentication entry points, Read targeted files, follow imports and function calls incrementally; avoid broad parallel exploration and unnecessary context consumption | developer productivity, unfamiliar codebase, legacy systems, boilerplate code, authentication, authorization, exploration strategy, respecting context limits, simultaneously, architectural overview, entry point, locate, follow imports, function calls, incrementally, execution path, targeted exploration, context-efficient discovery |
 | 141 | — | — | — | — |
 | 142 | — | — | — | — |
 | 143 | — | — | — | — |
@@ -353,3 +353,6 @@
 - 12/15 Q138 신규 오답 A→B: Validation Retry vs Missing Source Evidence. 검증 피드백 재시도는 원본 정보가 존재하는 표현 형식 오류에 효과적이나 입력에 없는 공동 저자 이름을 복구할 수 없음. 승인된 외부 조회, 명시적 누락 상태 또는 검토로 처리. LEAST effective 단서와 정보 가용성 구분. Q087·129·134 검증 및 Q137 source grounding과 비교 복습. 누적 85/138 (61.6%), 다음 Q139, 남은 31문항.
 
 - 12/16 Q139 신규 정답 C: Selective Delegation / Coordinator Direct Execution. 코디네이터가 이미 확보한 컨텍스트로 단순 후속 요약 직접 처리, 전문 조사·병렬 처리·복잡한 분석에만 서브에이전트 위임. 80,000토큰 이상 전달 및 추가 호출 자체 제거가 캐싱·컨텍스트 축소보다 근본적인 해결책. Q133 불필요한 도구 호출 방지와 연결. 누적 86/139 (61.9%), 다음 Q140, 남은 30문항.
+
+- 12/16 Q140 신규 오답 A→D: Incremental Codebase Exploration. Grep으로 인증 진입점을 찾고 Read로 핵심 파일을 확인한 뒤 import와 함수 호출 관계를 점진적으로 추적. 코드베이스 크기와 조사 범위 구분, 모든 서비스 병렬 탐색보다 실제 실행 경로 중심 탐색. Q125 Grep+Read 및 Q139 선택적 위임과 연결. 누적 86/140 (61.4%), 다음 Q141, 남은 29문항.
+- Q001~140 중간점검: 정답 86, 오답 54, 정답률 61.4%. 10문항별 정답 수 7,5,5,5,7,6,7,7,6,8,5,5,6,7. Q131~140 정답 7/10, 오답 Q134(D→C schema compliance), Q138(A→B missing evidence vs retry), Q140(A→D incremental exploration). 최근 20문항 13/20(65%). 기존 모의시험 일정 임의 변경 없음.
