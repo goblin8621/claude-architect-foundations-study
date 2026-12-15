@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 115/169 — 정답 71, 오답 44 (61.7%)**
-- **다음 문제 번호: 116**
+- **현재 답안 기록: 116/169 — 정답 72, 오답 44 (62.1%)**
+- **다음 문제 번호: 117**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 10 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 11 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -136,7 +136,7 @@
 | 113 | A | O | Outcome-oriented Delegation / Subagent Autonomy: specify research objectives and measurable quality criteria, allow adaptable search strategies within scope and permissions; avoid over-prescriptive procedures and vague delegation | step-by-step instructions, specify, insufficient results, alternative approaches, emerging topics, tangential sources, surface, adaptability, research objectives, quality criteria, coverage breadth, source diversity, recency, rather than, prescribe, procedural steps, fallback directives, predetermined, exploratory, autonomy |
 | 114 | B | X | 정답 D. MCP Prompts / Slash Commands: MCP prompts exposed as user-invoked /mcp__server__prompt commands with arguments; distinguish model-controlled tools, application-controlled resources and user-controlled prompts | expose, in addition to, accessible, prepended, system-level context, tool registry, invoke automatically, surfaced, @-mentionable, fetched, slash command, arguments, workflow template, namespace, user-controlled, model-controlled |
 | 115 | B | O | Iterative Research / Gap-driven Re-delegation: coordinator evaluates synthesis gaps, delegates targeted follow-up research to specialized agents, repeats synthesis before reporting; bounded rounds, completion criteria and traceability; Q094 same concept correct | synthesis, initial pass, flag, remain unanswered, relevant information, subtopics, proceed directly to, incomplete coverage, research completeness, initial breadth, evaluate for gaps, re-delegate, targeted queries, invoke again, autonomously, fill knowledge gaps, iterative refinement, completion criteria, traceability |
-| 116 | — | — | — | — |
+| 116 | D | O | Existing MCP Integration vs Custom MCP Development: reuse existing Jira MCP for standard ticket data, discoverable tools and current authoritative source; validate capabilities and least-privilege read access; custom integration only when specialized requirements justify it | cross-reference, acceptance criteria, recent comments, manually, copying and pasting, standard ticket data, directly, authentication headers, wrapping an API, specifically designed, existing integration, expose, discoverable tools, metadata, authoritative source, least privilege, maintenance overhead |
 | 117 | — | — | — | — |
 | 118 | — | — | — | — |
 | 119 | — | — | — | — |
@@ -301,3 +301,5 @@
 - 12/15 Q114 신규 오답 B→D: MCP Prompts / Slash Commands. 문제은행 기준 MCP Prompts는 /mcp__server__prompt 형태의 사용자 호출 명령으로 제공되고 인자 전달 가능. Tools는 model-controlled tool calls, Resources는 application-controlled 참고 데이터 및 @ 참조, Prompts는 user-controlled 재사용 템플릿. 프롬프트와 도구 등록 목록 혼동 주의. 누적 70/114 (61.4%), 다음 Q115, 남은 55문항.
 
 - 12/15 Q115 신규 정답 B: Iterative Research / Gap-driven Re-delegation. 코디네이터가 종합 결과를 요구사항과 비교하여 정보 공백 식별, 전문 검색·문서 분석 에이전트에 목표를 좁힌 추가 조사 재위임, 재종합 후 보고서 생성. 역할 경계와 추적성 유지, 완료 기준·반복 횟수·비용 제한 적용. Q094 동일 개념 모두 정답. Q113 개별 자율성과 Q115 전체 조사 조율 구분. 누적 71/115 (61.7%), 다음 Q116, 남은 54문항.
+
+- 12/15 Q116 신규 정답 D: Existing MCP Integration vs Custom MCP Development. 표준 Jira 티켓·인수 기준·댓글 조회에는 기존 MCP 서버를 재사용하여 최신 원본 데이터와 탐색 가능한 도구 인터페이스 활용. 기능·인증·최소 권한 검증 필요. 특수 요구사항이 있을 때만 커스텀 MCP 개발 고려. 누적 72/116 (62.1%), 다음 Q117, 남은 53문항.
