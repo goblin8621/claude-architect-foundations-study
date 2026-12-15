@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 106/169 — 정답 65, 오답 41 (61.3%)**
-- **다음 문제 번호: 107**
+- **현재 답안 기록: 107/169 — 정답 66, 오답 41 (61.7%)**
+- **다음 문제 번호: 108**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 1 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 2 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -127,7 +127,7 @@
 | 104 | A | X | 정답 D. Stratified Random Sampling: weekly representative review of high-confidence outputs to measure residual error rates and discover novel patterns; repeated extraction can share correlated errors; Q098 risk-based review vs ongoing quality audit | quarterly audit, high-confidence extraction, plausible-but-incorrect, competitor specs, appendices, product variants, ambiguous phrasing, misinterpret, sustainable strategy, error rate, verification pass, heuristic rules, regardless of, stratified random sampling, fixed percentage, novel pattern detection, correlated errors, regression detection |
 | 105 | A | O | Tool Description Optimization / Parameter Grounding: require verified order_id from successful lookup_order before process_refund; explicitly forbid assumption, inference and fabrication; server validation complementary | immediately invokes, populate, required parameter, plausible-looking, fabricated value, invented identifier, root cause, explicitly, assume, infer, server-side validation, authoritative source, parameter grounding, tool dependency |
 | 106 | C | X | 정답 B. Subagent Invocation / Tool Permissions: repeated Q101 concept with reordered options; Agent (formerly Task) invocation permission required; context isolation does not prevent task prompt transfer; prioritize review | coordinator, specialized subagent, correctly reasons, delegate, proceed as if, invocation, spawn, allowed tools, older SDK releases, context isolation, context forwarding, prevent, unless, truncated, silent failure |
-| 107 | — | — | — | — |
+| 107 | A | O | Batch Processing / Output Token Limit Management: split changed files into bounded batches, validate complete tool outputs, merge and deduplicate findings; max_tokens indicates incomplete output; retry failed batches with smaller sizes; preserve severity coverage | automated review, pull request, finding objects, severity, reach the limit, truncated, parser failure, subset, split, merge, resulting arrays, retry logic, batch processing, output token limit, deduplication, single point of failure, output budget |
 | 108 | — | — | — | — |
 | 109 | — | — | — | — |
 | 110 | — | — | — | — |
@@ -282,3 +282,5 @@
 - Q041~105 구간 완료: 43/65 (66.2%), Q001~040 22/40 (55.0%). Q076~077 복습 2/2 별도 유지. Q106~169 순차 풀이로 전환, 기존 모의시험 일정 임의 변경하지 않음.
 
 - 12/15 Q106 신규 오답 C→B: Subagent Invocation / Tool Permissions. Q101과 동일 개념 반복 오답(선택지 순서 변경). 위임 판단은 정상이나 실제 실행이 없으므로 Agent(구 Task) 호출 권한 누락이 문제은행 기준 근본 원인. Context Isolation은 작업 프롬프트 전달을 차단하지 않음. Q101·106 우선 복습 등록. 누적 65/106 (61.3%), 다음 Q107, 남은 63문항.
+
+- 12/15 Q107 신규 정답 A: Batch Processing / Output Token Limit Management. 대규모 PR의 구조화된 tool_use JSON이 max_tokens로 잘리면 불완전한 결과를 정상 처리하지 않고 변경 파일을 작은 배치로 분할, 개별 검증 및 결과 배열 병합·중복 제거. 실패한 배치만 더 작게 재시도하고 모든 심각도의 발견 사항을 보존. 파일 간 의존성은 별도 통합 검토로 보완 가능. 누적 66/107 (61.7%), 다음 Q108, 남은 62문항.
