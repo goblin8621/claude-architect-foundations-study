@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 102/169 — 정답 63, 오답 39 (61.8%)**
-- **다음 문제 번호: 103**
+- **현재 답안 기록: 103/169 — 정답 64, 오답 39 (62.1%)**
+- **다음 문제 번호: 104**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -12,7 +12,7 @@
 | 날짜 | 대상 번호 | 목표 문항 | 실제 완료 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
-| 12/13 (일) | 41~105 | 65 | 62 | 진행 중 |
+| 12/13 (일) | 41~105 | 65 | 63 | 진행 중 |
 | 12/14 (월) | 106~169 | 64 | 0 | 대기 |
 
 ## 원본 문제별 풀이 이력
@@ -123,7 +123,7 @@
 | 100 | A | O | MCP Tool Discovery / Multi-server Integration: tools from configured servers available in unified environment subject to permissions; discovery and tool invocation distinct; server namespace and least privilege; simultaneous availability not necessarily parallel execution | configured, git operations, ticket management, across servers, discovered, connection time, available simultaneously, sequentially, routing, tool name prefix, most relevant, specify, at a time, least privilege, tool discovery |
 | 101 | A | X | 정답 C. Subagent Invocation / Tool Permissions: AgentDefinition registers subagents but actual delegation requires Agent (formerly Task) tool access; correct reasoning with no execution indicates missing invocation capability; verify tool calls and results | AgentDefinition, tool restrictions, correctly reasons, delegate, execution, ever occurs, proceed as if, explicitly list, context forwarding, invocation, spawn, formerly named, truncated, allowed tools, most likely cause |
 | 102 | B | X | 정답 A. Requirements Discovery / Interview-driven Development: identical Q096 repeated incorrect B→A; interview before plan mode when requirements unclear; WHAT vs HOW; priority review | rough idea, considerations, robust implementation, surface requirements, invalidation strategies, consistency guarantees, failure modes, requirements elicitation, specification, uncertain areas, iterative workflow, TBD, before implementing |
-| 103 | — | — | — | — |
+| 103 | A | O | Indirect Prompt Injection / Trust Boundary: label retrieved documents as untrusted reference data, use as evidence not instructions or tool authorization; least privilege and authorization as defense in depth | knowledge assistant, retrieved document, embedded instruction, legitimate, historical material, untrusted reference material, evidence, authority, unrelated tool use, imperative sentence, conflict with, independently verify, prompt injection, trust boundary |
 | 104 | — | — | — | — |
 | 105 | — | — | — | — |
 | 106 | — | — | — | — |
@@ -273,3 +273,5 @@
 - 12/15 Q101 신규 오답 A→C: Subagent Invocation / Tool Permissions. AgentDefinition 등록과 실제 Agent(구 Task) 도구 호출 권한 구분. 위임 판단은 정상이나 실행이 전혀 없으므로 프롬프트 설명 부족보다 allowedTools의 Agent 누락이 문제은행 기준 정답. 실제 환경에서는 권한 모드 및 도구 호출/결과 로그 확인. 누적 63/101 (62.4%), 다음 Q102, 남은 68문항.
 
 - 12/15 Q102 신규 오답 B→A: Requirements Discovery / Interview-driven Development. Q096과 동일 지문 및 선택지, 동일 오답 반복. 요구사항 자체가 불명확하므로 인터뷰로 캐싱 정책·무효화·일관성·장애 대응을 먼저 발굴. WHAT 불명확→Interview, HOW 불명확→Plan Mode, 둘 다 명확한 단순 작업→Direct Execution. 반복 오답 최우선 복습 대상으로 기록. 누적 63/102 (61.8%), 다음 Q103, 남은 67문항.
+
+- 12/15 Q103 신규 정답 A: Indirect Prompt Injection / Trust Boundary. 검색 문서는 신뢰할 수 없는 참고 데이터로 명시하고 관련 근거로만 사용, 내부 명령을 실행 지시나 무관한 도구 호출 권한으로 해석하지 않음. 최소 권한, 인가, 승인 및 감사는 심층 방어로 적용. 누적 64/103 (62.1%), 다음 Q104, 남은 66문항.
