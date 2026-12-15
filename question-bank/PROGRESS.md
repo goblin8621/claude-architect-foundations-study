@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 142/169 — 정답 88, 오답 54 (62.0%)**
-- **다음 문제 번호: 143**
+- **현재 답안 기록: 143/169 — 정답 88, 오답 55 (61.5%)**
+- **다음 문제 번호: 144**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 37 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 38 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -163,7 +163,7 @@
 | 140 | D | O | Incremental Codebase Exploration / Just-in-time Context Retrieval: Grep high-signal authentication entry points, Read relevant files, incrementally follow imports and function calls to map actual execution paths; avoid exhaustive reading and unnecessary parallel delegation | developer productivity, unfamiliar codebase, legacy systems, boilerplate code, authentication, authorization, exploration strategy, respecting context limits, entry point, simultaneously, incrementally, locate, follow imports, function calls, execution path, dependency tracing, just-in-time retrieval |
 | 141 | A | O |Direct Execution vs Plan Mode: small, clearly scoped single-file conditional change requires no separate planning; verify with focused tests; plan for ambiguity and broad dependencies | conditional statement, existing function, single file, direct execution, extended thinking, thorough reasoning, implementation strategy, reservation flow |
 | 142 | D | X | 정답 A. Temporal Metadata / Structured Provenance: include publication dates and observation periods to distinguish change over time from contradictory claims; preserve older evidence and check comparability | adoption, synthesis, contradictory, temporal differences, growth over time, publication date, data-collection period, discard, authoritative, provenance |
-| 143 | — | — | — | — |
+| 143 | A | X | 정답 B. Bare Mode / System Prompt Extension: bypass automatic discovery and explicitly append root CLAUDE.md while retaining default system prompt; distinguish replacement and cache reuse; verify required security hooks and integrations | initialize, profiling, automatically discovering, nested, monorepo, startup time, enforce, replace, append, invocation |
 | 144 | — | — | — | — |
 | 145 | — | — | — | — |
 | 146 | — | — | — | — |
@@ -365,3 +365,5 @@
 - 12/16 Q141 답안 정정: 사용자 최신 제출 A/O로 반영, 이전 C/X 기록은 이력으로 유지하되 집계에서 제외. Direct Execution vs Plan Mode. 누적 88/141 (62.4%), 다음 Q142, 남은 28문항.
 
 - 12/16 Q142 신규 오답 D→A: Temporal Metadata / Structured Provenance. 발행일과 실제 데이터 수집 기간을 구조화하여 다른 시점의 관측과 동일 기간의 모순 구분. 최신 값 자동 우선·과거 자료 삭제보다 시간적 근거 보존; 지표 정의와 모집단·방법론 비교 필요. 누적 88/142 (62.0%), 다음 Q143, 남은 27문항.
+
+- 12/16 Q143 신규 오답 A→B: Bare Mode / System Prompt Extension. --bare로 자동 탐색 초기화 부담을 줄이고 --append-system-prompt-file ./CLAUDE.md로 기본 시스템 지침을 유지하며 루트 코딩 표준 추가. --system-prompt-file은 대체이며 자동 탐색 지연 해결 아님. 필요한 보안 훅·MCP는 별도 확인. Q019·29·36·92 관련 복습. 누적 88/143 (61.5%), 다음 Q144, 남은 26문항.
