@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 121/169 — 정답 74, 오답 47 (61.2%)**
-- **다음 문제 번호: 122**
+- **현재 답안 기록: 122/169 — 정답 75, 오답 47 (61.5%)**
+- **다음 문제 번호: 123**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 16 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 17 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -142,7 +142,7 @@
 | 119 | A | X | 정답 D. Deterministic Enforcement vs Probabilistic Instructions: PostToolUse command hook with Edit/Write matcher automatically runs Prettier; skills, CLAUDE.md, path-scoped rules and prompt checks rely on model compliance; surface formatter failures | indentation, formatting, despite this, inconsistent, trailing comma, emphasis, violation, eliminate, ensure, consistently, dedicated skill, prompt-based check, path-scoped, matcher, modify, deterministic, probabilistic, enforcement |
 | 120 | A | X | 정답 C. Prompt Chaining / Fixed Task Decomposition: predefined sequential review stages with distinct responsibilities and final synthesis; distinguish dynamic orchestrator-workers, routing and independent parallelization; Q084 contrast | task decomposition, compliance, potential issues, completeness, aspect, comprehensive, simultaneously, dynamically, determine, identified subtask, sequential steps, prompt chaining, final synthesis, routing, classify, predetermined workflow |
 | 121 | A | O | Forced Tool Selection / Tool Execution Ordering: named tool_choice forces extract_metadata first; validate DOI and pass tool results to subsequent requests for enrichment; auto and any do not enforce specific tool; do not force extraction every turn | structured data extraction, unstructured documents, metadata, enrichment, citation, DOI, edge cases, subsequent turns, reorder, prioritize, forced tool selection, tool dependency, prerequisite, execution ordering, staged orchestration |
-| 122 | — | — | — | — |
+| 122 | B | O | Instructive Error Messages / Context-aware Recovery: preserve is_error true, explain specific failure cause and actionable next steps; distinguish transient retry from alternative lookup or escalation; avoid blind retry and premature escalation | instructive, generic error, catch exceptions, failure mode, identical call, turn limit, alternative tools, recovery action, error-type-specific, transient error, infrastructure error, transparently, surface an error, intercept, hardcoded, blind retry, premature escalation |
 | 123 | — | — | — | — |
 | 124 | — | — | — | — |
 | 125 | — | — | — | — |
@@ -314,3 +314,5 @@
 - Q001~120 중간점검: 정답 73, 오답 47, 정답률 60.8%. 10문항별 7,5,5,5,7,6,7,7,6,8,5,5 정답. Q111~120 오답 Q112(Stateless API), Q114(MCP Prompts), Q118(Targeted File Reference), Q119(Deterministic Hooks), Q120(Prompt Chaining). Q001~040 22/40(55.0%), Q041~120 51/80(63.8%). 최근 20문항 10/20(50%). 반복 오답 Q096·102 및 Q101·106과 함께 우선 복습. 순차 풀이 계속, 기존 모의시험 일정 변경 없음.
 
 - 12/15 Q121 신규 정답 A: Forced Tool Selection / Tool Execution Ordering. 첫 요청에서 named tool_choice로 extract_metadata 호출 강제, DOI 검증 및 도구 결과 전달 후 후속 요청에서 enrichment 도구 허용. auto/any 및 도구 배열 순서는 특정 도구 호출 보장 불가. 매 요청 동일 도구 강제는 후속 작업 차단. 누적 74/121 (61.2%), 다음 Q122, 남은 48문항.
+
+- 12/15 Q122 신규 정답 B: Instructive Error Messages / Context-aware Recovery. is_error true 유지, 구체적 오류 원인 및 실행 가능한 다음 행동 전달. 데이터 오류는 대체 조회, 일시적 인프라 오류는 제한된 재시도, 복구 불가 시 이관. generic error로 인한 blind retry 및 premature escalation 방지. Q088 관련 개념 모두 정답. Q121~122 2연속 정답. 누적 75/122 (61.5%), 다음 Q123, 남은 47문항.
