@@ -2,7 +2,7 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 153/169 — 정답 91, 오답 62 (59.5%)**
+- **현재 답안 기록: 153/169 — 정답 92, 오답 61 (60.1%)**
 - **다음 문제 번호: 154**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
@@ -173,7 +173,7 @@
 | 150 | A | O | Persistent External Memory / Scratchpad: maintain structured project-local findings and retrieve relevant entries for subsequent questions; verify changed sources | developer productivity, unfamiliar codebase, boilerplate code, extended exploration, inconsistent, scratchpad, key findings, subsequent, uncontaminated, accumulated, compressed representation, persistent memory, transient context, workspace-level memory |
 | 151 | C | O | Plan Mode vs Direct Execution / Architectural Trade-offs: explore existing architecture and evaluate WebSockets, SSE, polling and infrastructure constraints; team approval before implementation; compare Q141 | accelerate, real-time updates, be tasked with, complexity, browser support, infrastructure requirements, explore the architecture, evaluate trade-offs, team approval, direct execution, architectural implications, refactor, maintainability |
 | 152 | B | X | 정답 D. Structured Output / Tool Input Schema: define tool input_schema and consume tool_use input; strict tool use where supported; formatting prompt alone cannot enforce schema; distinguish structural and semantic validity; Q134 related repeated error | candidate, resume, strictly conform, predefined, required fields, data type, malformed response, regex pattern, input schema, schema adherence, machine-readable, consistently, fabricate |
-| 153 | B | X | 정답 D. Selective Batch Recovery / Context Window Chunking: identify only failed requests by custom_id, split oversized documents, resubmit, merge/deduplicate and validate; cache does not enlarge context; max_tokens limits output | batch processing, context length exceeded, cost-effective, resubmit, entire batch, reprocess, identical, chunking, partial extraction, combine, deduplicate, targeted recovery, selective retry |
+| 153 | D | O | Selective Batch Recovery / Context Window Chunking: identify only failed requests by custom_id, split oversized documents, resubmit, merge/deduplicate and validate; cache does not enlarge context; max_tokens limits output | batch processing, context length exceeded, cost-effective, resubmit, entire batch, reprocess, identical, chunking, partial extraction, combine, deduplicate, targeted recovery, selective retry |
 | 154 | — | — | — | — |
 | 155 | — | — | — | — |
 | 156 | — | — | — | — |
@@ -387,3 +387,5 @@
 - 12/16 Q152 신규 오답 B→D: Structured Output / Tool Input Schema. 요구 JSON 구조를 tool input_schema로 정의하고 tool_use.input에서 추출. 지원 환경의 strict tool use로 스키마 준수 강화; 프롬프트만으로 필수 필드·데이터 타입 준수 보장 불가. 구조 검증과 의미 정확성 구분, 실제 누락 값은 optional/null 고려. Q134 동일 개념 재오답. 누적 91/152 (59.9%), 다음 Q153, 남은 17문항.
 
 - 12/16 Q153 신규 오답 B→D: Selective Batch Recovery / Context Window Chunking. custom_id로 실패한 300/10,000건만 식별하여 의미 단위로 분할, 새 배치 제출, 부분 결과 병합·중복 제거·검증. Prompt Caching은 반복 입력 비용·지연 개선이지 컨텍스트 한도 확장 아님; max_tokens는 출력 한도. 성공한 9,700건 재처리 회피. 누적 91/153 (59.5%), 다음 Q154, 남은 16문항.
+
+- 12/16 Q153 답안 정정: 사용자 최신 제출 D/O로 반영, 이전 B/X 기록은 이력으로 유지하되 집계에서 제외. Selective Batch Recovery / Context Window Chunking. 누적 92/153 (60.1%), 다음 Q154, 남은 16문항.
