@@ -1,6 +1,6 @@
 # 학습 진행 현황 | Progress Tracker
 
-> 기준일: 2026-12-12 (KST) / 01~06강 완료 / 이론 6/6 완료 / **첨부 문제은행 순차 풀이 진행 중 (156/169)**
+> 기준일: 2026-12-12 (KST) / 01~06강 완료 / 이론 6/6 완료 / **첨부 문제은행 순차 풀이 진행 중 (157/169)**
 >
 > 일정 변경: 12/12까지 06강 완료 후 **12/12~14 원본 1~169번 순차 풀이**, **12/15·16 첨부 169문항 내 랜덤 20문항 × 3세트씩 실전 모의시험**, 12/17 복습, 12/18 시험.
 
@@ -17,14 +17,14 @@
 
 ## 06강 이후 169문항 순차 풀이 (첨부 JSON 기준)
 
-**현재 상태:** 06강 완료. 169문항 순차 풀이 진행 중 (156/169), 정답 92, 오답 64 (59.0%). 다음 157번.
+**현재 상태:** 06강 완료. 169문항 순차 풀이 진행 중 (157/169), 정답 93, 오답 64 (59.2%). 다음 158번.
 
 | 날짜 | 문제 번호 | 문항 수 | 완료 수 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 51 | 진행 중 |
-| **합계** | **1~169** | **169** | **156** | **진행 중** |
+| 12/14 (월) | 106~169 | 64 | 52 | 진행 중 |
+| **합계** | **1~169** | **169** | **157** | **진행 중** |
 
 - 원본 질문·선택지·정답·영한 해설: [문제은행 안내](question-bank/README.md)
 - 문제 번호별 사용자 답안·오답·영단어 기록: [문제풀이 진행 기록](question-bank/PROGRESS.md)
@@ -449,3 +449,5 @@
 - 12/16 Q155 신규 오답 A→B: Few-shot Prompting / Generalization. 각 오탐 유형에서 허용되는 프로젝트 패턴과 실제 문제를 구분하는 대표적 주석 코드 예시 및 판정 근거를 제공하여 새로운 패턴에도 판단 기준을 일반화. 모든 예외 패턴 나열은 미지 패턴에 취약하고 유지보수 부담, 키워드 필터와 추상적 보수 지침은 실제 문제까지 누락 가능. 핵심 영어: false positives, contradict, deployment environment, degrade, generalize, novel patterns, annotated snippets, distinguish, genuine issues. 누적 92/155 (59.4%), 다음 Q156, 남은 14문항.
 
 - 12/16 Q156 신규 오답 A→B: Segmented Evaluation / Frozen Holdout / Release Gates. 개발에 반복 사용하지 않은 고정 대표 평가 세트에서 중요 문서 유형별 품질과 배포 임계값을 별도로 검증. 전체 정확도 89→93% 개선에도 다중 청구인 유형의 심각한 회귀가 가려질 수 있음. 일상 사례 추가는 문제를 희석, 단일 문서 정확도도 유형별 위험 은폐 가능. Q009·149 관련 복습. 핵심 영어: field-level accuracy, high-impact category, claimant, downstream error, frozen representative holdout set, deployment threshold, aggregate accuracy, regression. 누적 92/156 (59.0%), 다음 Q157, 남은 13문항.
+
+- 12/16 Q157 신규 정답 D: Deterministic Control / Permissions vs CLAUDE.md vs Hooks. 변경 금지 경계는 project settings permissions.deny로 해당 Edit 경로 차단, 로깅 선호는 CLAUDE.md, 매번 자동 포맷은 PostToolUse Prettier 실행. 경로 지침이나 강한 프롬프트는 강제 통제 아님; 모든 훅은 불필요한 복잡성. 실제 절대적 파일 수정 방지는 다른 쓰기 경로도 통제 필요. 핵심 영어: must never, should prefer, after every edit, path-scoped rules, permissions.deny, PostToolUse, deterministic enforcement. 누적 93/157 (59.2%), 다음 Q158, 남은 12문항.
