@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 168/169 — 정답 97, 오답 71 (57.7%)**
-- **다음 문제 번호: 169**
+- **현재 답안 기록: 169/169 — 정답 97, 오답 72 (57.4%)**
+- **다음 단계: 1차 모의고사 1세트 (순차 풀이 전체 완료)**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 63 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 64 | 완료 (12/16) |
 
 ## 원본 문제별 풀이 이력
 
@@ -189,7 +189,7 @@
 | 166 | A | X | 정답 C. Long-context Prompt Structure / XML Separation: put long reference document first, task instructions and output criteria after; repeating instructions increases redundancy without resolving organization | supporting citations, inconsistently, decision criteria, instruction adherence, retaining, preceded by, clearly labeled, customer-specific facts |
 | 167 | A | X | 정답 C. Dynamic Orchestration / Selective Delegation: adaptive selection based on query requirements; binary fast path misses cases needing targeted tools and overprocesses other queries; Q165 concept repeated | bypass entirely, all other queries, thoroughness, diverse and evolving, varying query complexity, dynamically decide, assessment, invoke |
 | 168 | B | X | 정답 A. Focused Prompts / Task Decomposition: separate competing review objectives, use dedicated examples, consolidate findings; checklist alone leaves attention interference | actionable feedback, false positives, recall, trade-off, edge cases, focused prompts, dedicated examples, consolidate findings, boundary conditions |
-| 169 | — | — | — | — |
+| 169 | A | X | 정답 B. Session Resume / Targeted Re-analysis: preserve prior analytical context and re-read only changed files; fresh session wastes useful context | session ID, resume, version control, modified overnight, stale assumptions, targeted re-analysis, balance efficiency and accuracy |
 
 ## 학습 중 발견한 반복 오답·어휘
 
@@ -420,3 +420,5 @@
 - 12/16 Q167 신규 오답 A→C: Dynamic Orchestration / Selective Delegation. Q165 유사 문항 재오답. fast path가 모든 사실 질문에서 subagent를 제외하고 나머지 전부 전체 pipeline으로 보내는 이분법은 사실 검증에 필요한 표적 검색 및 중간 복잡도 최적화 누락. 다양한 진화하는 질의의 범위·증거·모호성·출력에 따라 필요한 worker를 동적으로 선택. 핵심 영어: bypass entirely, all other queries, thoroughness, diverse and evolving, varying query complexity, dynamically decide, assessment, invoke. 누적 97/167 (58.1%), 다음 Q168, 남은 2문항.
 
 - 12/16 Q168 신규 오답 B→A: Focused Prompts / Task Decomposition / Consolidation. 단일 프롬프트 내 관심사 경쟁으로 로직 recall 34→41% 향상 시 API recall 82→68% 하락. 상세 체크리스트도 단일 프롬프트의 목표 간 간섭을 해결하지 못함. 보안/API와 비즈니스 로직 전용 리뷰어를 분리하고 결과 중복 제거 및 confidence threshold 적용 후 게시. 핵심 영어: actionable feedback, false positives, recall, trade-off, edge cases, focused prompts, dedicated examples, consolidate findings, boundary conditions. 누적 97/168 (57.7%), 다음 Q169, 남은 1문항.
+
+- 12/16 Q169 신규 오답 A→B: Session Resume / Targeted Re-analysis / Context Freshness. 이전 세션의 아키텍처·의존성 분석을 보존하고 외부 merge로 수정된 3/12 파일만 명시하여 최신 원본을 재검증, 기존 분석과 조정. 새 세션은 불필요한 컨텍스트 손실 및 재조사, 전부 재읽기는 비용 증가, 변경 미고지는 stale assumptions 위험. 핵심 영어: session ID, resume, version control, modified overnight, stale assumptions, targeted re-analysis, balance efficiency and accuracy. 순차 풀이 최종 97/169 (57.4%), 오답 72, 전체 169문항 완료. 다음 단계 1차 모의시험 1세트.
