@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 164/169 — 정답 97, 오답 67 (59.1%)**
-- **다음 문제 번호: 165**
+- **현재 답안 기록: 165/169 — 정답 97, 오답 68 (58.8%)**
+- **다음 문제 번호: 166**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 59 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 60 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -185,7 +185,7 @@
 | 162 | A | X | 정답 D. Task Complexity / Explicit Multi-phase Workflow: error handling requires analysis of failure paths, proposal review, implementation and validation; mechanical rename gains less from phased process | rename, throughout, silently corrupt data, explicit multi-phase workflow, analyze, propose, implement with review, outcome quality |
 | 163 | C | O | Explicit Human Escalation / Context Handoff: immediately honor unequivocal human request and hand off conversation history plus accurate investigation state; no added friction | frustrating, resolved, real person NOW, not yet, immediately, conversation history, acknowledge, targeted question |
 | 164 | A | X | 정답 C. Plan Mode / Breaking-change Migration: explore cross-module usage and dependencies, design incremental migration and verification before implementing; slash command without exploration misses context | breaking changes, Promise, callback, deprecated, across several modules, encapsulate, prior codebase exploration, map affected code paths, migration strategy |
-| 165 | — | — | — | — |
+| 165 | C | X | 정답 D. Dynamic Routing / Orchestrator-Workers: coordinator dynamically selects needed workers by scope and evidence; predefined routing combinations cannot adapt to diverse evolving query distribution | traverse, sequentially, significant tokens, query distribution, diverse, evolve, varying complexity, predefined, dynamically determine |
 | 166 | — | — | — | — |
 | 167 | — | — | — | — |
 | 168 | — | — | — | — |
@@ -412,3 +412,5 @@
 - 12/16 Q163 신규 정답 C: Explicit Human Escalation / Context Handoff. 사용자가 상담원과 즉시 대화 요청 시 추가 설득·조사·질문 없이 escalate_to_human을 대화 이력과 함께 호출. 아직 계정·주문 조사하지 않았다는 실제 상태도 정확히 전달해 반복 설명 방지. Q117·133 escalation 및 중단 조건과 연결. 핵심 영어: frustrating, resolved, real person NOW, not yet, immediately, conversation history, acknowledge, targeted question. 누적 97/163 (59.5%), 다음 Q164, 남은 6문항.
 
 - 12/16 Q164 신규 오답 A→C: Plan Mode / Breaking-change Migration. 인증 라이브러리 v2→v3의 Promise 전환·타입 필드 변경·deprecated 메서드 제거가 45개 파일 및 다수 모듈에 미치는 실제 사용처·의존성·테스트 영향을 탐색하고 검증 가능한 단계적 계획 작성 후 구현. 사전 탐색 없는 slash command/직접 실행과 테스트 실패만 사후 수정은 숨은 영향 놓침. Q151·162 복잡도 기반 계획 판단 재복습. 핵심 영어: breaking changes, callback, deprecated, across several modules, encapsulate, prior codebase exploration, map affected code paths, migration strategy. 누적 97/164 (59.1%), 다음 Q165, 남은 5문항.
+
+- 12/16 Q165 신규 오답 C→D: Dynamic Routing / Orchestrator-Workers / Selective Delegation. 다양하고 지속 변화하는 질의 분포에는 코디네이터가 요청 결과·근거·범위·분석 깊이에 맞춰 필요한 서브에이전트를 동적으로 선택. predefined category→fixed combination은 새로운 복합 질의에 취약, fast path 이분법 및 classifier 재학습 부담 회피. Q084·139 동적 분해/선택 위임 복습. 핵심 영어: traverse, sequentially, significant tokens, query distribution, diverse, evolve, varying complexity, predefined, dynamically determine. 누적 97/165 (58.8%), 다음 Q166, 남은 4문항.
