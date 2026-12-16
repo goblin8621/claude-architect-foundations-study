@@ -68,5 +68,92 @@
     110,
     73
   ],
-  "answers_hidden_until_submission": true
+  "answers_hidden_until_submission": true,
+  "batch_size": 20,
+  "batch_count": 3,
+  "batches": [
+    {
+      "batch_number": 1,
+      "question_numbers_in_display_order": [
+        65,
+        25,
+        125,
+        96,
+        75,
+        105,
+        7,
+        123,
+        44,
+        56,
+        166,
+        6,
+        11,
+        148,
+        109,
+        135,
+        48,
+        22,
+        60,
+        111
+      ],
+      "answer_reveal": "after_all_20_answers_submitted",
+      "grading": "score_each_of_20_with_korean_explanations_and_english_keywords"
+    },
+    {
+      "batch_number": 2,
+      "question_numbers_in_display_order": [
+        9,
+        153,
+        136,
+        2,
+        82,
+        17,
+        8,
+        43,
+        37,
+        4,
+        118,
+        35,
+        141,
+        130,
+        134,
+        52,
+        39,
+        114,
+        41,
+        124
+      ],
+      "answer_reveal": "after_all_20_answers_submitted",
+      "grading": "score_each_of_20_with_korean_explanations_and_english_keywords"
+    },
+    {
+      "batch_number": 3,
+      "question_numbers_in_display_order": [
+        27,
+        81,
+        80,
+        78,
+        126,
+        161,
+        128,
+        94,
+        42,
+        33,
+        47,
+        122,
+        157,
+        12,
+        162,
+        103,
+        143,
+        19,
+        110,
+        73
+      ],
+      "answer_reveal": "after_all_20_answers_submitted",
+      "grading": "score_each_of_20_with_korean_explanations_and_english_keywords"
+    }
+  ],
+  "answers_hidden_until_each_batch_submission": true,
+  "grading_note": "Each 20-question batch is graded and explained upon submission; remaining batches stay unseen/unchanged. Final total is summed over 3 batches."
 }
