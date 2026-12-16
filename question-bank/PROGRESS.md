@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 153/169 — 정답 92, 오답 61 (60.1%)**
-- **다음 문제 번호: 154**
+- **현재 답안 기록: 154/169 — 정답 92, 오답 62 (59.7%)**
+- **다음 문제 번호: 155**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 48 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 49 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -174,7 +174,7 @@
 | 151 | C | O | Plan Mode vs Direct Execution / Architectural Trade-offs: explore existing architecture and evaluate WebSockets, SSE, polling and infrastructure constraints; team approval before implementation; compare Q141 | accelerate, real-time updates, be tasked with, complexity, browser support, infrastructure requirements, explore the architecture, evaluate trade-offs, team approval, direct execution, architectural implications, refactor, maintainability |
 | 152 | B | X | 정답 D. Structured Output / Tool Input Schema: define tool input_schema and consume tool_use input; strict tool use where supported; formatting prompt alone cannot enforce schema; distinguish structural and semantic validity; Q134 related repeated error | candidate, resume, strictly conform, predefined, required fields, data type, malformed response, regex pattern, input schema, schema adherence, machine-readable, consistently, fabricate |
 | 153 | D | O | Selective Batch Recovery / Context Window Chunking: identify only failed requests by custom_id, split oversized documents, resubmit, merge/deduplicate and validate; cache does not enlarge context; max_tokens limits output | batch processing, context length exceeded, cost-effective, resubmit, entire batch, reprocess, identical, chunking, partial extraction, combine, deduplicate, targeted recovery, selective retry |
-| 154 | — | — | — | — |
+| 154 | A | X | 정답 B. Semantic Validation / Validator-guided Correction Loop: provide source, prior extraction and exact validation errors, correct and revalidate; bounded retries then human review; automatic totals recalculation may conceal erroneous source extraction | invoice, syntax errors, semantic validation, line-item amounts, vendor, manual review, post-processing, recalculate, follow-up request, validation errors, discrepancy, actionable feedback, revalidate, correction loop |
 | 155 | — | — | — | — |
 | 156 | — | — | — | — |
 | 157 | — | — | — | — |
@@ -389,3 +389,5 @@
 - 12/16 Q153 신규 오답 B→D: Selective Batch Recovery / Context Window Chunking. custom_id로 실패한 300/10,000건만 식별하여 의미 단위로 분할, 새 배치 제출, 부분 결과 병합·중복 제거·검증. Prompt Caching은 반복 입력 비용·지연 개선이지 컨텍스트 한도 확장 아님; max_tokens는 출력 한도. 성공한 9,700건 재처리 회피. 누적 91/153 (59.5%), 다음 Q154, 남은 16문항.
 
 - 12/16 Q153 답안 정정: 사용자 최신 제출 D/O로 반영, 이전 B/X 기록은 이력으로 유지하되 집계에서 제외. Selective Batch Recovery / Context Window Chunking. 누적 92/153 (60.1%), 다음 Q154, 남은 16문항.
+
+- 12/16 Q154 신규 오답 A→B: Semantic Validation / Validator-guided Correction Loop. 원본 문서·기존 추출·구체적 검증 오류를 전달해 원본 근거 기반 수정 후 재검증; 제한 재시도 후 사람 검토. 합계 자동 재계산은 어느 필드가 잘못인지 모르므로 사실 오류 은폐 위험. Q138 원본 정보 부재·Q149 검토 선별·Q152 구조 검증과 구분. 누적 92/154 (59.7%), 다음 Q155, 남은 15문항.
