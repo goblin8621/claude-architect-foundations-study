@@ -1,6 +1,6 @@
 # 학습 진행 현황 | Progress Tracker
 
-> 기준일: 2026-12-12 (KST) / 01~06강 완료 / 이론 6/6 완료 / **첨부 문제은행 순차 풀이 진행 중 (163/169)**
+> 기준일: 2026-12-12 (KST) / 01~06강 완료 / 이론 6/6 완료 / **첨부 문제은행 순차 풀이 진행 중 (164/169)**
 >
 > 일정 변경: 12/12까지 06강 완료 후 **12/12~14 원본 1~169번 순차 풀이**, **12/15·16 첨부 169문항 내 랜덤 20문항 × 3세트씩 실전 모의시험**, 12/17 복습, 12/18 시험.
 
@@ -17,14 +17,14 @@
 
 ## 06강 이후 169문항 순차 풀이 (첨부 JSON 기준)
 
-**현재 상태:** 06강 완료. 169문항 순차 풀이 진행 중 (163/169), 정답 97, 오답 66 (59.5%). 다음 164번.
+**현재 상태:** 06강 완료. 169문항 순차 풀이 진행 중 (164/169), 정답 97, 오답 67 (59.1%). 다음 165번.
 
 | 날짜 | 문제 번호 | 문항 수 | 완료 수 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 58 | 진행 중 |
-| **합계** | **1~169** | **169** | **163** | **진행 중** |
+| 12/14 (월) | 106~169 | 64 | 59 | 진행 중 |
+| **합계** | **1~169** | **169** | **164** | **진행 중** |
 
 - 원본 질문·선택지·정답·영한 해설: [문제은행 안내](question-bank/README.md)
 - 문제 번호별 사용자 답안·오답·영단어 기록: [문제풀이 진행 기록](question-bank/PROGRESS.md)
@@ -464,3 +464,5 @@
 - 12/16 Q162 신규 오답 A→D: Task Complexity / Explicit Multi-phase Workflow. 단순 함수명 변경은 기계적이고 성공 기준 명확, 복잡한 모듈 오류 처리는 제어 흐름·실패 경계·부분 쓰기 위험·전파/처리·재시도/롤백 파악 및 제안 검토 후 구현·실패 경로 검증 필요. 작업 복잡성과 위험에 맞는 워크플로 적용. Q141·151 Plan Mode 관련 복습. 핵심 영어: rename, throughout, silently corrupt data, explicit multi-phase workflow, analyze, propose, implement with review, outcome quality. 누적 96/162 (59.3%), 다음 Q163, 남은 7문항.
 
 - 12/16 Q163 신규 정답 C: Explicit Human Escalation / Context Handoff. 사용자가 상담원과 즉시 대화 요청 시 추가 설득·조사·질문 없이 escalate_to_human을 대화 이력과 함께 호출. 아직 계정·주문 조사하지 않았다는 실제 상태도 정확히 전달해 반복 설명 방지. Q117·133 escalation 및 중단 조건과 연결. 핵심 영어: frustrating, resolved, real person NOW, not yet, immediately, conversation history, acknowledge, targeted question. 누적 97/163 (59.5%), 다음 Q164, 남은 6문항.
+
+- 12/16 Q164 신규 오답 A→C: Plan Mode / Breaking-change Migration. 인증 라이브러리 v2→v3의 Promise 전환·타입 필드 변경·deprecated 메서드 제거가 45개 파일 및 다수 모듈에 미치는 실제 사용처·의존성·테스트 영향을 탐색하고 검증 가능한 단계적 계획 작성 후 구현. 사전 탐색 없는 slash command/직접 실행과 테스트 실패만 사후 수정은 숨은 영향 놓침. Q151·162 복잡도 기반 계획 판단 재복습. 핵심 영어: breaking changes, callback, deprecated, across several modules, encapsulate, prior codebase exploration, map affected code paths, migration strategy. 누적 97/164 (59.1%), 다음 Q165, 남은 5문항.
