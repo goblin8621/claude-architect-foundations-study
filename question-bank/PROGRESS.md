@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 158/169 — 정답 94, 오답 64 (59.5%)**
-- **다음 문제 번호: 159**
+- **현재 답안 기록: 159/169 — 정답 95, 오답 64 (59.7%)**
+- **다음 문제 번호: 160**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 53 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 54 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -179,7 +179,7 @@
 | 156 | A | X | 정답 B. Segmented Evaluation / Frozen Holdout / Release Gates: category-specific evaluation and thresholds prevent aggregate accuracy from masking critical regressions; more routine claims dilute risk | field-level accuracy, development set, high-impact, claimant, loss amount, downstream error, frozen, representative, holdout set, deployment threshold, aggregate accuracy, regression |
 | 157 | D | O | Deterministic Control / Configuration Mechanisms: permissions.deny for prohibited direct edits, CLAUDE.md for preference, PostToolUse for automatic formatting; broader write-path controls needed in production | must never, should prefer, after every edit, violate, restructure, path-scoped, permissions.deny, PostToolUse, deterministic enforcement |
 | 158 | A | O | Prompt Caching / Stable Prefix: stable manual before breakpoint; dynamic timestamp, correlation ID and request-specific message after breakpoint to retain exact prefix reuse and traceability | request-specific, breakpoint, timestamp, correlation ID, randomly generated, stable prefix, restore, cache reuse, traceability |
-| 159 | — | — | — | — |
+| 159 | A | O | Agentic Loop Limits / Budget Enforcement: --max-turns and --max-budget-usd independently bound turns and cost per invocation; permissions, external timeout and cheaper models do not enforce both | invocation, abort, fixed iteration count, fixed dollar amount, enforced by, rather than, cap, expenditure |
 | 160 | — | — | — | — |
 | 161 | — | — | — | — |
 | 162 | — | — | — | — |
@@ -399,3 +399,5 @@
 - 12/16 Q157 신규 정답 D: Deterministic Control / Permissions vs CLAUDE.md vs Hooks. 변경 금지 경계는 project settings permissions.deny로 해당 Edit 경로 차단, 로깅 선호는 CLAUDE.md, 매번 자동 포맷은 PostToolUse Prettier 실행. 경로 지침이나 강한 프롬프트는 강제 통제 아님; 모든 훅은 불필요한 복잡성. 실제 절대적 파일 수정 방지는 다른 쓰기 경로도 통제 필요. 핵심 영어: must never, should prefer, after every edit, path-scoped rules, permissions.deny, PostToolUse, deterministic enforcement. 누적 93/157 (59.2%), 다음 Q158, 남은 12문항.
 
 - 12/16 Q158 신규 정답 A: Prompt Caching / Stable Prefix. 캐시 브레이크포인트를 고정 정책 매뉴얼 직후에 배치, 요청마다 변하는 timestamp·correlation ID·고객 메시지를 breakpoint 후 배치하여 동일 prefix 재사용 및 요청별 추적성 유지. max_tokens는 출력 제한, ID 공유는 추적성 저하, 고객 메시지 뒤 캐시는 재사용 가능성이 낮음. 핵심 영어: request-specific, breakpoint, timestamp, randomly generated, correlation ID, stable prefix, restore cache reuse, traceability. Q082 캐시 개념 관련. 누적 94/158 (59.5%), 다음 Q159, 남은 11문항.
+
+- 12/16 Q159 신규 정답 A: Agentic Loop Limits / Budget Enforcement. claude -p --max-turns 10 --max-budget-usd 2.00으로 실행별 턴과 비용을 Claude Code 내부에서 독립적으로 한정하며 어느 한 한도 도달 시 종료. 권한 모드, 외부 timeout+비용 관찰, 저렴한 모델로는 두 상한을 직접 강제 못함. Q126 동일 개념 오답 이후 개선 확인; 보호 한도에서의 종료와 리뷰 완료 구분. 핵심 영어: invocation, abort, fixed iteration count, fixed dollar amount, enforced by, rather than, cap, expenditure. 누적 95/159 (59.7%), 다음 Q160, 남은 10문항.
