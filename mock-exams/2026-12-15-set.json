@@ -97,7 +97,9 @@
         111
       ],
       "answer_reveal": "after_all_20_answers_submitted",
-      "grading": "score_each_of_20_with_korean_explanations_and_english_keywords"
+      "grading": "score_each_of_20_with_korean_explanations_and_english_keywords",
+      "delivery_mode": "all_20_questions_at_once",
+      "answer_submission_mode": "collect_all_20_then_grade"
     },
     {
       "batch_number": 2,
@@ -124,7 +126,9 @@
         124
       ],
       "answer_reveal": "after_all_20_answers_submitted",
-      "grading": "score_each_of_20_with_korean_explanations_and_english_keywords"
+      "grading": "score_each_of_20_with_korean_explanations_and_english_keywords",
+      "delivery_mode": "all_20_questions_at_once",
+      "answer_submission_mode": "collect_all_20_then_grade"
     },
     {
       "batch_number": 3,
@@ -151,9 +155,13 @@
         73
       ],
       "answer_reveal": "after_all_20_answers_submitted",
-      "grading": "score_each_of_20_with_korean_explanations_and_english_keywords"
+      "grading": "score_each_of_20_with_korean_explanations_and_english_keywords",
+      "delivery_mode": "all_20_questions_at_once",
+      "answer_submission_mode": "collect_all_20_then_grade"
     }
   ],
   "answers_hidden_until_each_batch_submission": true,
-  "grading_note": "Each 20-question batch is graded and explained upon submission; remaining batches stay unseen/unchanged. Final total is summed over 3 batches."
+  "grading_note": "Show all 20 English source questions and options together in one response. Collect all 20 answers in one submission; validate completeness; grade/explain that batch only after all 20 are submitted. Preserve original source question IDs and ordering.",
+  "batch_delivery": "all_20_questions_in_one_assistant_message",
+  "answer_submission": "all_20_answers_in_one_user_message"
 }
