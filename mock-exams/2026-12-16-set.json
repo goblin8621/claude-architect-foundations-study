@@ -99,7 +99,9 @@
       "answer_reveal": "after_all_20_answers_submitted",
       "grading": "score_each_of_20_with_korean_explanations_and_english_keywords",
       "delivery_mode": "all_20_questions_at_once",
-      "answer_submission_mode": "collect_all_20_then_grade"
+      "answer_submission_mode": "collect_all_20_then_grade",
+      "selection_control": "radio_group_single_select",
+      "submit_action": "one_button_after_all_20_selected"
     },
     {
       "batch_number": 2,
@@ -128,7 +130,9 @@
       "answer_reveal": "after_all_20_answers_submitted",
       "grading": "score_each_of_20_with_korean_explanations_and_english_keywords",
       "delivery_mode": "all_20_questions_at_once",
-      "answer_submission_mode": "collect_all_20_then_grade"
+      "answer_submission_mode": "collect_all_20_then_grade",
+      "selection_control": "radio_group_single_select",
+      "submit_action": "one_button_after_all_20_selected"
     },
     {
       "batch_number": 3,
@@ -157,11 +161,17 @@
       "answer_reveal": "after_all_20_answers_submitted",
       "grading": "score_each_of_20_with_korean_explanations_and_english_keywords",
       "delivery_mode": "all_20_questions_at_once",
-      "answer_submission_mode": "collect_all_20_then_grade"
+      "answer_submission_mode": "collect_all_20_then_grade",
+      "selection_control": "radio_group_single_select",
+      "submit_action": "one_button_after_all_20_selected"
     }
   ],
   "answers_hidden_until_each_batch_submission": true,
   "grading_note": "Show all 20 English source questions and options together in one response. Collect all 20 answers in one submission; validate completeness; grade/explain that batch only after all 20 are submitted. Preserve original source question IDs and ordering.",
   "batch_delivery": "all_20_questions_in_one_assistant_message",
-  "answer_submission": "all_20_answers_in_one_user_message"
+  "answer_submission": "selected_radio_values_as_one_message_20_answers",
+  "question_control": "radio_group_single_select",
+  "batch_display": "all_20_english_questions_with_independent_radio_groups",
+  "submit_control": "single_submit_button_after_all_20_selected",
+  "fallback": "text_response_only_when_clickable_radios_not_supported"
 }
