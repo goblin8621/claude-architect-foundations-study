@@ -76,6 +76,12 @@
 - 2차 23/40 (57.5%), 전체 확정 전. 3세트 최대 20점으로 총점 상한 43/60 (71.7%), 학습 목표 80%는 달성 불가. 1차 성적 37/60과 동률 14/20, 초과 15/20 필요. 순차 97/169는 별도 유지.
 - 다음: **2차 모의고사 3세트 (0/20 제출)**, 취약점 복습 후 고정 JSON 순서 유지.
 
+### 2026-12-16 2차 모의고사 2세트 재시험 (별도 복습 기록)
+
+- [재시험 1회](mock-exams/2026-12-16-batch-02-retest-01-result.md) 10/20 (50%), [재시험 2회](mock-exams/2026-12-16-batch-02-retest-02-result.md) 13/20 (65%), [재시험 3회](mock-exams/2026-12-16-batch-02-retest-03-result.md) 13/20 (65%). 순차 13/20, 최초 10/20 기록은 별도 유지. 재시험 3회는 직전 정답 13개 및 오답 7개 모두 유지.
+- 순차와 모의 4회 연속 오답: 145(ownership boundaries), 76(explicit context passing), 112(conversation history), 104(stratified sampling). 74(source precedence)는 최초 모의 정답 후 재시험 3회 연속 오답. 140(incremental exploration), 34(batch latency tolerance)는 최근 2회 반복 오답.
+- 정규 2차 누적 23/40 유지, 재시험은 합계에 포함하지 않는다. 다음: 2차 모의고사 3세트 (0/20), 기존 JSON 순서 유지.
+
 ## 지속 복습이 필요한 개념
 
 ### 01강 지속 복습
