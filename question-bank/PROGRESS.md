@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 162/169 — 정답 96, 오답 66 (59.3%)**
-- **다음 문제 번호: 163**
+- **현재 답안 기록: 163/169 — 정답 97, 오답 66 (59.5%)**
+- **다음 문제 번호: 164**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 57 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 58 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -183,7 +183,7 @@
 | 160 | B | O | Subagent Invocation / Tool Permissions: AgentDefinition describes subagents; coordinator must have Agent/Task tool allowed to spawn; intent text is not execution | specialized subagents, configured, delegate, proceeds as if, incomplete information, allowedTools, invoke, spawn |
 | 161 | C | X | 정답 A. Dependency-aware Parallelization: independent search and guide retrieval run in parallel; full text retrieval waits for actual URL; unnecessary serialization increases latency | proposed regulation, retrieve, full text, dependency, in parallel, minimize latency, incomplete inputs, infer |
 | 162 | A | X | 정답 D. Task Complexity / Explicit Multi-phase Workflow: error handling requires analysis of failure paths, proposal review, implementation and validation; mechanical rename gains less from phased process | rename, throughout, silently corrupt data, explicit multi-phase workflow, analyze, propose, implement with review, outcome quality |
-| 163 | — | — | — | — |
+| 163 | C | O | Explicit Human Escalation / Context Handoff: immediately honor unequivocal human request and hand off conversation history plus accurate investigation state; no added friction | frustrating, resolved, real person NOW, not yet, immediately, conversation history, acknowledge, targeted question |
 | 164 | — | — | — | — |
 | 165 | — | — | — | — |
 | 166 | — | — | — | — |
@@ -408,3 +408,5 @@
 - 12/16 Q161 신규 오답 C→A: Dependency-aware Parallelization. 웹 검색과 내부 가이드 조회는 입력 의존성 없음으로 병렬 실행, 제안서 전문 조회는 검색에서 실제 URL 확보 후 실행. 모두 순차 실행은 불필요한 지연, 모두 병렬 실행/URL 추론은 불완전·추측 입력 위험. Q002·128·140 관련 비교. 핵심 영어: proposed regulation, retrieve, full text, dependency, in parallel, minimize latency, incomplete inputs, infer. 누적 96/161 (59.6%), 다음 Q162, 남은 8문항.
 
 - 12/16 Q162 신규 오답 A→D: Task Complexity / Explicit Multi-phase Workflow. 단순 함수명 변경은 기계적이고 성공 기준 명확, 복잡한 모듈 오류 처리는 제어 흐름·실패 경계·부분 쓰기 위험·전파/처리·재시도/롤백 파악 및 제안 검토 후 구현·실패 경로 검증 필요. 작업 복잡성과 위험에 맞는 워크플로 적용. Q141·151 Plan Mode 관련 복습. 핵심 영어: rename, throughout, silently corrupt data, explicit multi-phase workflow, analyze, propose, implement with review, outcome quality. 누적 96/162 (59.3%), 다음 Q163, 남은 7문항.
+
+- 12/16 Q163 신규 정답 C: Explicit Human Escalation / Context Handoff. 사용자가 상담원과 즉시 대화 요청 시 추가 설득·조사·질문 없이 escalate_to_human을 대화 이력과 함께 호출. 아직 계정·주문 조사하지 않았다는 실제 상태도 정확히 전달해 반복 설명 방지. Q117·133 escalation 및 중단 조건과 연결. 핵심 영어: frustrating, resolved, real person NOW, not yet, immediately, conversation history, acknowledge, targeted question. 누적 97/163 (59.5%), 다음 Q164, 남은 6문항.
