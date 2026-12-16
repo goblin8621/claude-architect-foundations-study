@@ -1,6 +1,6 @@
 # 학습 진행 현황 | Progress Tracker
 
-> 기준일: 2026-12-12 (KST) / 01~06강 완료 / 이론 6/6 완료 / **첨부 문제은행 순차 풀이 진행 중 (158/169)**
+> 기준일: 2026-12-12 (KST) / 01~06강 완료 / 이론 6/6 완료 / **첨부 문제은행 순차 풀이 진행 중 (159/169)**
 >
 > 일정 변경: 12/12까지 06강 완료 후 **12/12~14 원본 1~169번 순차 풀이**, **12/15·16 첨부 169문항 내 랜덤 20문항 × 3세트씩 실전 모의시험**, 12/17 복습, 12/18 시험.
 
@@ -17,14 +17,14 @@
 
 ## 06강 이후 169문항 순차 풀이 (첨부 JSON 기준)
 
-**현재 상태:** 06강 완료. 169문항 순차 풀이 진행 중 (158/169), 정답 94, 오답 64 (59.5%). 다음 159번.
+**현재 상태:** 06강 완료. 169문항 순차 풀이 진행 중 (159/169), 정답 95, 오답 64 (59.7%). 다음 160번.
 
 | 날짜 | 문제 번호 | 문항 수 | 완료 수 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 53 | 진행 중 |
-| **합계** | **1~169** | **169** | **158** | **진행 중** |
+| 12/14 (월) | 106~169 | 64 | 54 | 진행 중 |
+| **합계** | **1~169** | **169** | **159** | **진행 중** |
 
 - 원본 질문·선택지·정답·영한 해설: [문제은행 안내](question-bank/README.md)
 - 문제 번호별 사용자 답안·오답·영단어 기록: [문제풀이 진행 기록](question-bank/PROGRESS.md)
@@ -453,3 +453,5 @@
 - 12/16 Q157 신규 정답 D: Deterministic Control / Permissions vs CLAUDE.md vs Hooks. 변경 금지 경계는 project settings permissions.deny로 해당 Edit 경로 차단, 로깅 선호는 CLAUDE.md, 매번 자동 포맷은 PostToolUse Prettier 실행. 경로 지침이나 강한 프롬프트는 강제 통제 아님; 모든 훅은 불필요한 복잡성. 실제 절대적 파일 수정 방지는 다른 쓰기 경로도 통제 필요. 핵심 영어: must never, should prefer, after every edit, path-scoped rules, permissions.deny, PostToolUse, deterministic enforcement. 누적 93/157 (59.2%), 다음 Q158, 남은 12문항.
 
 - 12/16 Q158 신규 정답 A: Prompt Caching / Stable Prefix. 캐시 브레이크포인트를 고정 정책 매뉴얼 직후에 배치, 요청마다 변하는 timestamp·correlation ID·고객 메시지를 breakpoint 후 배치하여 동일 prefix 재사용 및 요청별 추적성 유지. max_tokens는 출력 제한, ID 공유는 추적성 저하, 고객 메시지 뒤 캐시는 재사용 가능성이 낮음. 핵심 영어: request-specific, breakpoint, timestamp, randomly generated, correlation ID, stable prefix, restore cache reuse, traceability. Q082 캐시 개념 관련. 누적 94/158 (59.5%), 다음 Q159, 남은 11문항.
+
+- 12/16 Q159 신규 정답 A: Agentic Loop Limits / Budget Enforcement. claude -p --max-turns 10 --max-budget-usd 2.00으로 실행별 턴과 비용을 Claude Code 내부에서 독립적으로 한정하며 어느 한 한도 도달 시 종료. 권한 모드, 외부 timeout+비용 관찰, 저렴한 모델로는 두 상한을 직접 강제 못함. Q126 동일 개념 오답 이후 개선 확인; 보호 한도에서의 종료와 리뷰 완료 구분. 핵심 영어: invocation, abort, fixed iteration count, fixed dollar amount, enforced by, rather than, cap, expenditure. 누적 95/159 (59.7%), 다음 Q160, 남은 10문항.
