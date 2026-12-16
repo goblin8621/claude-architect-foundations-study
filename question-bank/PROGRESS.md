@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 165/169 — 정답 97, 오답 68 (58.8%)**
-- **다음 문제 번호: 166**
+- **현재 답안 기록: 166/169 — 정답 97, 오답 69 (58.4%)**
+- **다음 문제 번호: 167**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 60 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 61 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -186,7 +186,7 @@
 | 163 | C | O | Explicit Human Escalation / Context Handoff: immediately honor unequivocal human request and hand off conversation history plus accurate investigation state; no added friction | frustrating, resolved, real person NOW, not yet, immediately, conversation history, acknowledge, targeted question |
 | 164 | A | X | 정답 C. Plan Mode / Breaking-change Migration: explore cross-module usage and dependencies, design incremental migration and verification before implementing; slash command without exploration misses context | breaking changes, Promise, callback, deprecated, across several modules, encapsulate, prior codebase exploration, map affected code paths, migration strategy |
 | 165 | C | X | 정답 D. Dynamic Routing / Orchestrator-Workers: coordinator dynamically selects needed workers by scope and evidence; predefined routing combinations cannot adapt to diverse evolving query distribution | traverse, sequentially, significant tokens, query distribution, diverse, evolve, varying complexity, predefined, dynamically determine |
-| 166 | — | — | — | — |
+| 166 | A | X | 정답 C. Long-context Prompt Structure / XML Separation: put long reference document first, task instructions and output criteria after; repeating instructions increases redundancy without resolving organization | supporting citations, inconsistently, decision criteria, instruction adherence, retaining, preceded by, clearly labeled, customer-specific facts |
 | 167 | — | — | — | — |
 | 168 | — | — | — | — |
 | 169 | — | — | — | — |
@@ -414,3 +414,5 @@
 - 12/16 Q164 신규 오답 A→C: Plan Mode / Breaking-change Migration. 인증 라이브러리 v2→v3의 Promise 전환·타입 필드 변경·deprecated 메서드 제거가 45개 파일 및 다수 모듈에 미치는 실제 사용처·의존성·테스트 영향을 탐색하고 검증 가능한 단계적 계획 작성 후 구현. 사전 탐색 없는 slash command/직접 실행과 테스트 실패만 사후 수정은 숨은 영향 놓침. Q151·162 복잡도 기반 계획 판단 재복습. 핵심 영어: breaking changes, callback, deprecated, across several modules, encapsulate, prior codebase exploration, map affected code paths, migration strategy. 누적 97/164 (59.1%), 다음 Q165, 남은 5문항.
 
 - 12/16 Q165 신규 오답 C→D: Dynamic Routing / Orchestrator-Workers / Selective Delegation. 다양하고 지속 변화하는 질의 분포에는 코디네이터가 요청 결과·근거·범위·분석 깊이에 맞춰 필요한 서브에이전트를 동적으로 선택. predefined category→fixed combination은 새로운 복합 질의에 취약, fast path 이분법 및 classifier 재학습 부담 회피. Q084·139 동적 분해/선택 위임 복습. 핵심 영어: traverse, sequentially, significant tokens, query distribution, diverse, evolve, varying complexity, predefined, dynamically determine. 누적 97/165 (58.8%), 다음 Q166, 남은 4문항.
+
+- 12/16 Q166 신규 오답 A→C: Long-context Prompt Structure / XML Separation. 긴 정책 원문을 명확한 XML 태그로 먼저 제공하고 결정 지침·고객별 사실·출력 형식을 문서 뒤에 배치하여 참고 자료와 수행 작업을 구분. 반복 지침은 토큰과 불일치 위험, 더 긴 추론은 순서·구성 문제 해결 불가, 원문 제거는 인용 근거 손실. 핵심 영어: supporting citations, inconsistently, decision criteria, instruction adherence, retaining, preceded by, clearly labeled, customer-specific facts. 누적 97/166 (58.4%), 다음 Q167, 남은 3문항.
