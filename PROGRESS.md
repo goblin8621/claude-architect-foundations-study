@@ -1,6 +1,6 @@
 # 학습 진행 현황 | Progress Tracker
 
-> 기준일: 2026-12-12 (KST) / 01~06강 완료 / 이론 6/6 완료 / **첨부 문제은행 순차 풀이 진행 중 (166/169)**
+> 기준일: 2026-12-12 (KST) / 01~06강 완료 / 이론 6/6 완료 / **첨부 문제은행 순차 풀이 진행 중 (167/169)**
 >
 > 일정 변경: 12/12까지 06강 완료 후 **12/12~14 원본 1~169번 순차 풀이**, **12/15·16 첨부 169문항 내 랜덤 20문항 × 3세트씩 실전 모의시험**, 12/17 복습, 12/18 시험.
 
@@ -17,14 +17,14 @@
 
 ## 06강 이후 169문항 순차 풀이 (첨부 JSON 기준)
 
-**현재 상태:** 06강 완료. 169문항 순차 풀이 진행 중 (166/169), 정답 97, 오답 69 (58.4%). 다음 167번.
+**현재 상태:** 06강 완료. 169문항 순차 풀이 진행 중 (167/169), 정답 97, 오답 70 (58.1%). 다음 168번.
 
 | 날짜 | 문제 번호 | 문항 수 | 완료 수 | 상태 |
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 61 | 진행 중 |
-| **합계** | **1~169** | **169** | **166** | **진행 중** |
+| 12/14 (월) | 106~169 | 64 | 62 | 진행 중 |
+| **합계** | **1~169** | **169** | **167** | **진행 중** |
 
 - 원본 질문·선택지·정답·영한 해설: [문제은행 안내](question-bank/README.md)
 - 문제 번호별 사용자 답안·오답·영단어 기록: [문제풀이 진행 기록](question-bank/PROGRESS.md)
@@ -470,3 +470,5 @@
 - 12/16 Q165 신규 오답 C→D: Dynamic Routing / Orchestrator-Workers / Selective Delegation. 다양하고 지속 변화하는 질의 분포에는 코디네이터가 요청 결과·근거·범위·분석 깊이에 맞춰 필요한 서브에이전트를 동적으로 선택. predefined category→fixed combination은 새로운 복합 질의에 취약, fast path 이분법 및 classifier 재학습 부담 회피. Q084·139 동적 분해/선택 위임 복습. 핵심 영어: traverse, sequentially, significant tokens, query distribution, diverse, evolve, varying complexity, predefined, dynamically determine. 누적 97/165 (58.8%), 다음 Q166, 남은 4문항.
 
 - 12/16 Q166 신규 오답 A→C: Long-context Prompt Structure / XML Separation. 긴 정책 원문을 명확한 XML 태그로 먼저 제공하고 결정 지침·고객별 사실·출력 형식을 문서 뒤에 배치하여 참고 자료와 수행 작업을 구분. 반복 지침은 토큰과 불일치 위험, 더 긴 추론은 순서·구성 문제 해결 불가, 원문 제거는 인용 근거 손실. 핵심 영어: supporting citations, inconsistently, decision criteria, instruction adherence, retaining, preceded by, clearly labeled, customer-specific facts. 누적 97/166 (58.4%), 다음 Q167, 남은 3문항.
+
+- 12/16 Q167 신규 오답 A→C: Dynamic Orchestration / Selective Delegation. Q165 유사 문항 재오답. fast path가 모든 사실 질문에서 subagent를 제외하고 나머지 전부 전체 pipeline으로 보내는 이분법은 사실 검증에 필요한 표적 검색 및 중간 복잡도 최적화 누락. 다양한 진화하는 질의의 범위·증거·모호성·출력에 따라 필요한 worker를 동적으로 선택. 핵심 영어: bypass entirely, all other queries, thoroughness, diverse and evolving, varying query complexity, dynamically decide, assessment, invoke. 누적 97/167 (58.1%), 다음 Q168, 남은 2문항.
