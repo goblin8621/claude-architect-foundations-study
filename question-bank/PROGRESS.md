@@ -2,8 +2,8 @@
 
 - 원본: [문제은행 안내](README.md)
 - 시작 예정일: 2026-12-12
-- **현재 답안 기록: 150/169 — 정답 90, 오답 60 (60.0%)**
-- **다음 문제 번호: 151**
+- **현재 답안 기록: 151/169 — 정답 91, 오답 60 (60.3%)**
+- **다음 문제 번호: 152**
 - 진도 기준: 사용자가 실제 답안을 제출하고 채점한 문제만 완료로 기록
 - 표의 `—`는 미응시, `O`는 정답, `X`는 오답
 
@@ -13,7 +13,7 @@
 |---|---|---:|---:|---|
 | 12/12 (토) | 1~40 | 40 | 40 | 완료 (12/13) |
 | 12/13 (일) | 41~105 | 65 | 65 | 완료 (12/15) |
-| 12/14 (월) | 106~169 | 64 | 45 | 진행 중 |
+| 12/14 (월) | 106~169 | 64 | 46 | 진행 중 |
 
 ## 원본 문제별 풀이 이력
 
@@ -171,7 +171,7 @@
 | 148 | C | X | 정답 B. Pattern-level Evaluation / Structured Feedback Metadata: add normalized detected_pattern to aggregate developer dismissals by recurring code construct and measure prompt refinement; free-text detail alone does not support consistent grouping | finding, dismiss, dismissal rate, unhelpful, detected pattern, code construct, trigger, granular, normalized, aggregate, calibrated threshold, accordingly, prompt refinement, evaluation loop |
 | 149 | B | X | 정답 A. Risk-based Human Review / Semantic Validation: prioritize low-confidence and ambiguous or contradictory source evidence under 5% review capacity; schema validity is not factual accuracy; combine observable signals and business impact in production | unstructured documents, extraction pipeline, reviewer capacity, approximately, low confidence, ambiguous, contradictory, regardless of, randomly sample, edge case, semantic error, risk-based triage, human-in-the-loop |
 | 150 | A | O | Persistent External Memory / Scratchpad: maintain structured project-local findings and retrieve relevant entries for subsequent questions; verify changed sources | developer productivity, unfamiliar codebase, boilerplate code, extended exploration, inconsistent, scratchpad, key findings, subsequent, uncontaminated, accumulated, compressed representation, persistent memory, transient context, workspace-level memory |
-| 151 | — | — | — | — |
+| 151 | C | O | Plan Mode vs Direct Execution / Architectural Trade-offs: explore existing architecture and evaluate WebSockets, SSE, polling and infrastructure constraints; team approval before implementation; compare Q141 | accelerate, real-time updates, be tasked with, complexity, browser support, infrastructure requirements, explore the architecture, evaluate trade-offs, team approval, direct execution, architectural implications, refactor, maintainability |
 | 152 | — | — | — | — |
 | 153 | — | — | — | — |
 | 154 | — | — | — | — |
@@ -381,3 +381,5 @@
 - 12/16 Q149 신규 오답 B→A: Risk-based Human Review / Semantic Validation. 제한된 5% 검토 용량은 낮은 확신도와 원본 모호성·상충 근거 등 오류 위험에 집중; 구조적 스키마 통과와 의미 정확성 구분. 중요 엔터티 일괄 검토·사후 장애 기반 검토·무작위 표본보다 표적 검토가 적절하며 실제 운영에서는 영향도와 객관적 근거 신호도 결합. 누적 89/149 (59.7%), 다음 Q150, 남은 20문항.
 
 - 12/16 Q150 신규 정답 A: Persistent External Memory / Scratchpad. 장시간 탐색 중 확인한 모듈·의존성·파일 경로·결정·미해결 항목을 외부 파일에 갱신하고 후속 질문 시 Read/Grep으로 조회. 정기 컨텍스트 초기화·모델 용량 확대·전체 사전 요약보다 지속적 지식 보존에 적합. 변경된 소스는 재검증; Q147 데이터 최신성과 구분. 누적 90/150 (60.0%), 다음 Q151, 남은 19문항.
+
+- 12/16 Q151 신규 정답 C: Plan Mode vs Direct Execution / Architectural Trade-offs. 실시간 통신 WebSockets·SSE·Polling 대안 및 인프라·연결 규모·인증·프록시 영향 분석, 팀 검토 및 승인 후 구현. Q141 국소 조건문 직접 실행과 비교. 누적 91/151 (60.3%), 다음 Q152, 남은 18문항.
