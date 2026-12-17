@@ -36,6 +36,7 @@
 |---|---|---|---|---|---|---|---|
 | 1 | **12/15 (화)** | [랜덤 20문항 × 3](mock-exams/2026-12-15-set.json) | [11/20](mock-exams/2026-12-15-batch-01-result.md) | [12/20](mock-exams/2026-12-15-batch-02-result.md) | [14/20](mock-exams/2026-12-15-batch-03-result.md) | [**37/60 (61.7%)**](mock-exams/2026-12-15-exam-result.md) | 완료 (12/16) |
 | 2 | **12/16 (수)** | [랜덤 20문항 × 3](mock-exams/2026-12-16-set.json) | [13/20](mock-exams/2026-12-16-batch-01-result.md) | [10/20](mock-exams/2026-12-16-batch-02-result.md) | [12/20](mock-exams/2026-12-16-batch-03-result.md) | [**35/60 (58.3%)**](mock-exams/2026-12-16-exam-result.md) | 완료 (12/17) |
+| 3 | **12/17 (목)** | [랜덤 20문항 × 3](mock-exams/2026-12-17-set.json) | [10/20](mock-exams/2026-12-17-batch-01-result.md) | 미응시 | 미응시 | 미확정 (10/20 응시) | 진행 중 |
 
 **오답 중심 보충 강의(2026-12-17):** [1·2차 모의고사 영어 단서 → 정답 판단 쪽집게 노트](review/mock-exam-keyword-cram-2026-12-17.md). 세트별 오답 해설은 **영어 문제·선택지 전체 → 그 아래 한국어 해설 → 영어 단서/정답 판단** 순서로 제공한다. 1·2차 원점수(37/60, 35/60)는 변경하지 않는다.
 
@@ -100,6 +101,12 @@
 ### 2026-12-17 시험 직전 최종 쪽집게 자료
 
 - [1·2차 오답 48문항 — 영어 키워드 및 38개 정답 판단 공식](mock-exams/2026-12-17-final-cram-guide.md) 작성 완료. 실제 학습 완료 및 재시험 응시는 아직 기록하지 않음.
+
+### 2026-12-17 3차 모의고사 1세트 결과
+
+- [3차 1세트 상세 채점·오답 영어 원문·쪽집게](mock-exams/2026-12-17-batch-01-result.md): **10/20 (50%)**, 10개 오답. 과거 모의고사와 동일 번호 반복 오답 81/103/114/54, 과거 정답→오답 131/148/61/111, 과거 오답→정답 16/34/26. 동일 20개 순차 11/20→10/20. 정규 1·2차 72/120 유지, 3차는 별도 진행 중.
+- 우선 복습: detection vs filtering, trust boundary, MCP prompts vs tools, varied few-shot, risk-based human review, uncertainty preservation, explicit confirmation, detected_pattern, open vocabulary, output partitioning.
+- 다음: 3차 2세트 20문항, 동일 JSON 고정 순서 유지. 3차 목표 48/60까지 남은 40개 중 최소 38개 정답 필요.
 
 ## 지속 복습이 필요한 개념
 
