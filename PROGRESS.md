@@ -108,6 +108,10 @@
 - 우선 복습: detection vs filtering, trust boundary, MCP prompts vs tools, varied few-shot, risk-based human review, uncertainty preservation, explicit confirmation, detected_pattern, open vocabulary, output partitioning.
 - 다음: 3차 2세트 20문항, 동일 JSON 고정 순서 유지. 3차 목표 48/60까지 남은 40개 중 최소 38개 정답 필요.
 
+### 2026-12-17 3차 모의고사 1세트 오답 재시험 1회
+
+- [오답 10문항 재시험 상세](mock-exams/2026-12-17-batch-01-retest-01-result.md) **9/10 (90%)**. 개선 81/149/131/103/53/148/114/61/54. 반복 오답 111 (최초 D→재시험 C, 정답 A): max_tokens truncated JSON → 작업 분할 + 완결 검증 + 배열 병합. 정규 1세트 10/20 유지, 재시험 별도 기록.
+
 ## 지속 복습이 필요한 개념
 
 ### 01강 지속 복습
