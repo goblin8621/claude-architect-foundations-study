@@ -19,6 +19,7 @@
 | [question-bank/](./question-bank/README.md) | **첨부 원문 169문항(EN/KO) + 순차 풀이 진도** |
 | [mock-exams/](./mock-exams/) | **12/15·12/16 랜덤 60문항 모의시험 세트·기록** |
 | [review/](./review/) | 오답 노트 및 영어·한국어 핵심 키워드 |
+| [영어 단서 쪽집게 강의](./review/mock-exam-keyword-cram-2026-12-17.md) | **1·2차 모의고사 오답만 기준으로 영어 표현 → 정답 판단 공식 정리** |
 
 ## 학습 원칙
 
