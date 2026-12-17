@@ -36,7 +36,7 @@
 |---|---|---|---|---|---|---|---|
 | 1 | **12/15 (화)** | [랜덤 20문항 × 3](mock-exams/2026-12-15-set.json) | [11/20](mock-exams/2026-12-15-batch-01-result.md) | [12/20](mock-exams/2026-12-15-batch-02-result.md) | [14/20](mock-exams/2026-12-15-batch-03-result.md) | [**37/60 (61.7%)**](mock-exams/2026-12-15-exam-result.md) | 완료 (12/16) |
 | 2 | **12/16 (수)** | [랜덤 20문항 × 3](mock-exams/2026-12-16-set.json) | [13/20](mock-exams/2026-12-16-batch-01-result.md) | [10/20](mock-exams/2026-12-16-batch-02-result.md) | [12/20](mock-exams/2026-12-16-batch-03-result.md) | [**35/60 (58.3%)**](mock-exams/2026-12-16-exam-result.md) | 완료 (12/17) |
-| 3 | **12/17 (목)** | [랜덤 20문항 × 3](mock-exams/2026-12-17-set.json) | [10/20](mock-exams/2026-12-17-batch-01-result.md) | 미응시 | 미응시 | 미확정 (10/20 응시) | 진행 중 |
+| 3 | **12/17 (목)** | [랜덤 20문항 × 3](mock-exams/2026-12-17-set.json) | [10/20](mock-exams/2026-12-17-batch-01-result.md) | [12/20](mock-exams/2026-12-17-batch-02-result.md) | 미응시 | 미확정 (22/40 응시) | 진행 중 |
 
 **오답 중심 보충 강의(2026-12-17):** [1·2차 모의고사 영어 단서 → 정답 판단 쪽집게 노트](review/mock-exam-keyword-cram-2026-12-17.md). 세트별 오답 해설은 **영어 문제·선택지 전체 → 그 아래 한국어 해설 → 영어 단서/정답 판단** 순서로 제공한다. 1·2차 원점수(37/60, 35/60)는 변경하지 않는다.
 
@@ -111,6 +111,12 @@
 ### 2026-12-17 3차 모의고사 1세트 오답 재시험 1회
 
 - [오답 10문항 재시험 상세](mock-exams/2026-12-17-batch-01-retest-01-result.md) **9/10 (90%)**. 개선 81/149/131/103/53/148/114/61/54. 반복 오답 111 (최초 D→재시험 C, 정답 A): max_tokens truncated JSON → 작업 분할 + 완결 검증 + 배열 병합. 정규 1세트 10/20 유지, 재시험 별도 기록.
+
+### 2026-12-17 3차 모의고사 2세트 결과
+
+- [2세트 영어 원문 오답·채점·쪽집게](mock-exams/2026-12-17-batch-02-result.md) **12/20 (60%)**, 8개 오답. 3차 누적 **22/40 (55%)**, 3세트 미응시. 학습 목표 48/60 미달 확정(최종 최대 42/60).
+- 이전 정규 모의 오답 반복 44/76, 개선 65/129, 이전 정답→오답 35/62/153. 동일 순차 10/20→12/20. 집중 복습: temporal provenance, in-the-first-place test standards, targeted few-shot, host-level terminal outcome check, actionability vs confidence, explicit context passing, failed-only batch chunk/retry.
+- 1세트 정규 10/20과 재시험 9/10 별도 유지. 다음: 3차 3세트 20문항 고정 순서.
 
 ## 지속 복습이 필요한 개념
 
