@@ -118,6 +118,10 @@
 - 이전 정규 모의 오답 반복 44/76, 개선 65/129, 이전 정답→오답 35/62/153. 동일 순차 10/20→12/20. 집중 복습: temporal provenance, in-the-first-place test standards, targeted few-shot, host-level terminal outcome check, actionability vs confidence, explicit context passing, failed-only batch chunk/retry.
 - 1세트 정규 10/20과 재시험 9/10 별도 유지. 다음: 3차 3세트 20문항 고정 순서.
 
+### 2026-12-17 3차 모의고사 2세트 오답 재시험 1회
+
+- [오답 8문항 재시험 상세](mock-exams/2026-12-17-batch-02-retest-01-result.md) **6/8 (75%)**. 개선 35/142/62/59/44/153. 남은 오답 46(D→B, 정답 A: explicit reporting criteria), 76(A→A, 정답 B: explicit context passing). 76 최우선 반복 오답. 정규 2세트 12/20, 누적 22/40 유지.
+
 ## 지속 복습이 필요한 개념
 
 ### 01강 지속 복습
